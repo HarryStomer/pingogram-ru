@@ -39,6 +39,7 @@ so keep headings exactly in the form `## [X.Y.Z] - YYYY-MM-DD`.
   files on their way opens it, and so does Settings → Data and storage → Downloads, which says how many files are
   downloading and how many are downloaded, and a Downloads button in the Chats header, which shows while files
   download, with their progress in a ring, and a check for a few seconds once they are done.
+- A sticker set's sheet has "Copy link" beside "Share", for the set's link.
 
 ### Changed
 
