@@ -11,6 +11,8 @@ so keep headings exactly in the form `## [X.Y.Z] - YYYY-MM-DD`.
 
 ### Added
 
+- Settings → Chat folders → Folder tabs → "Include muted chats", off by default: on, each folder tab's unread
+  counter includes muted chats too.
 - Pasting an image, GIF or file into the message field opens the attach preview to send it.
 - Search has a Channels tab. Before you type it lists the channels you're in, archived ones too; as you type it
   finds them under "Your channels", then public channels under "Global search".
