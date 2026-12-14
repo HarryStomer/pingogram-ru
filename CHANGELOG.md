@@ -11,6 +11,7 @@ so keep headings exactly in the form `## [X.Y.Z] - YYYY-MM-DD`.
 
 ### Added
 
+- Touch and hold Mentions & replies in the Chats header to mark every unread mention as read.
 - Settings → Chat folders → Folder tabs → "Include muted chats", off by default: on, each folder tab's unread
   counter includes muted chats too.
 - Pasting an image, GIF or file into the message field opens the attach preview to send it.
