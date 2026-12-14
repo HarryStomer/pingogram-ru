@@ -318,36 +318,60 @@ class ChatBotButtonsTest : ChatViewModelHarness() {
     @Nested
     inner class Links {
         @Test
-        fun `a Telegram link, or one shown as its text, opens at once`() =
+        fun `a Telegram link, an e-mail address and a phone number open at once`() =
             runViewModelTest {
                 val viewModel =
                     botConversation(
                         button("Channel", InlineKeyboardButtonType.Url("https://t.me/material")),
-                        button("https://example.org", InlineKeyboardButtonType.Url("https://example.org")),
+                        button("Write", InlineKeyboardButtonType.Url("mailto:bot@example.org")),
+                        button("Call", InlineKeyboardButtonType.Url("tel:+15550100")),
                     )
 
                 viewModel.effects.test {
                     press(viewModel, row = 0)
                     assertEquals(ChatEffect.OpenUrl("https://t.me/material"), awaitItem())
                     press(viewModel, row = 1)
-                    assertEquals(ChatEffect.OpenUrl("https://example.org"), awaitItem())
+                    assertEquals(ChatEffect.OpenUrl("mailto:bot@example.org"), awaitItem())
+                    press(viewModel, row = 2)
+                    assertEquals(ChatEffect.OpenUrl("tel:+15550100"), awaitItem())
                 }
                 assertNull(viewModel.dialog)
             }
 
         @Test
-        fun `a link its text hides opens only once confirmed`() =
+        fun `any other link opens only once confirmed, even one shown as its text`() =
             runViewModelTest {
                 val viewModel =
-                    botConversation(button("Claim prize", InlineKeyboardButtonType.Url("https://x.example")))
+                    botConversation(
+                        button("Claim prize", InlineKeyboardButtonType.Url("https://x.example")),
+                        button("https://example.org", InlineKeyboardButtonType.Url("https://example.org")),
+                    )
 
-                press(viewModel)
+                press(viewModel, row = 1)
+                assertEquals(BotButtonDialog.OpenLink("https://example.org"), viewModel.dialog)
+                send(viewModel, BotButtonEvent.DismissDialog)
+                press(viewModel, row = 0)
                 assertEquals(BotButtonDialog.OpenLink("https://x.example"), viewModel.dialog)
 
                 viewModel.effects.test {
                     send(viewModel, BotButtonEvent.OpenLink)
 
                     assertEquals(ChatEffect.OpenUrl("https://x.example"), awaitItem())
+                }
+                assertNull(viewModel.dialog)
+            }
+
+        @Test
+        fun `copy link copies the link it asks about, and closes the question`() =
+            runViewModelTest {
+                val viewModel =
+                    botConversation(button("Claim prize", InlineKeyboardButtonType.Url("https://x.example")))
+
+                press(viewModel)
+                viewModel.effects.test {
+                    send(viewModel, BotButtonEvent.CopyLink)
+
+                    assertEquals(ReplyEffect.CopyLink("https://x.example"), awaitItem())
                 }
                 assertNull(viewModel.dialog)
             }
