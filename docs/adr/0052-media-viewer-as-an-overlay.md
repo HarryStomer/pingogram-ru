@@ -119,8 +119,8 @@ The clip is a fourth problem, separate from timing: the photo is cut to the mess
 
 | PR | Change | Size | Expected |
 |---|---|---|---|
-| 1 | Opening: first state from the bubble, before TDLib answers | about 350 lines | 3 frames before the transform; the transform runs its full length |
-| 1b | Opening: the transition starts in the frame after the first composition; the neighbouring photos join once the way in settles | about 150 lines | tap → first transform frame within 2 frames |
+| 1 | Opening: first state from the bubble, before TDLib answers; the neighbouring photos join once the way in settles (moved from 1b, as without it they arrived in the transform's first frames) | about 550 lines, about two thirds tests | 3 frames before the transform; frames −1 to 4 no worse than main's; the transform runs its full length |
+| 1b | Opening: the transition starts in the frame after the first composition | about 150 lines | tap → first transform frame within 2 frames |
 | 2 | Closing: alpha 0 instead of unplaced | about 80 lines | back → first transform frame ≤ 17 ms; frame 0 ≤ 8.3 ms |
 | 3 | The clip follows the scrim | about 80 lines | no frame of the photo over a bar (unit test of the clip, the owner's eye) |
 | 4 | Springs settle at half a pixel; full size after the way in | about 80 lines | `overlayEnter` and `overlayExit` ≤ 600 ms |
@@ -181,8 +181,9 @@ If the measures after PR 4 still show a freeze, (b) can be weighed again with th
   controls after the transform starts, as the bottom bar already is; that is a PR after 1b.
 - **Recorded in the docs.** `docs/PERFORMANCE.md` §9 records the before and after of each PR. Once the after numbers
   hold, `OpenMediaBenchmark` gets budgets for the open and close sections (it has none yet).
-- **The query.** The gaps query (`media-viewer-gaps.sql`, run one `SELECT` at a time, since `trace_processor`'s `-q`
-  prints only the last) goes into `tools/perfetto/` with PR 1, so every PR is measured the same way.
+- **The query.** The gaps query (`media-viewer-gaps.sql`) went into `tools/perfetto/` on its own, ahead of PR 1
+  (#1593), so every PR is measured the same way; #1603 made each numbered query run alone after its setup, with
+  `summarize.py` or with `trace_processor`'s `-q`, which accepts one query that returns rows.
 - **Smaller issues, recorded now and fixed only if the measures show them.**
   - The chat list recomposes under a conversation when `LocalAnimationsPaused` flips.
   - `OpenMediaBenchmark`'s P50 is 17–21% over v2.5.0's baseline; this is checked again after PR 4, as the long tail
