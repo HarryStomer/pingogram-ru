@@ -166,6 +166,7 @@ so keep headings exactly in the form `## [X.Y.Z] - YYYY-MM-DD`.
 
 ### Fixed
 
+- A photo, video or GIF closing back into the conversation no longer shows a block of the bubble's colour where it lands, also when you scroll right after closing it.
 - Closing a photo or video with its controls hidden, by swiping down or with back, no longer moves the conversation
   up after the photo lands, and back now closes it on the first swipe instead of first bringing back the system bars.
 - Forum topics stay cached when you leave and return, and no longer get stuck loading on a slow network.
