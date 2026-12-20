@@ -22,6 +22,8 @@ so keep headings exactly in the form `## [X.Y.Z] - YYYY-MM-DD`.
   is set to another language; a keyboard that does not say its language leaves them in your languages, as before.
 - Scheduled messages: a tapped link that leaves Pingogram asks first with its full address, as in the chat, and a
   long press on a link shows its own menu.
+- Text in Japanese, Chinese, Korean, Arabic, Tamil, Hindi, Thai, Cyrillic, Greek and other scripts beyond Latin is
+  spaced as Material intends for them, in the app and in your messages and chat list.
 - A profile's header takes the color nearest the profile color its owner chose, also for colors Telegram adds
   later, rather than one picked by the color's number.
 
