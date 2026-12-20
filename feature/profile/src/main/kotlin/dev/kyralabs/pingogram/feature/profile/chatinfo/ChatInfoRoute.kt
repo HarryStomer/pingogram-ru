@@ -63,6 +63,7 @@ internal fun ChatInfoRoute(
         }
     ChatInfoEffects(viewModel.effects, snackbarHostState, navigation)
     ProvideProfileHeader((state as? ChatInfoUiState.Content)?.header) {
+        LoadMemberEmojiStatuses((state as? ChatInfoUiState.Content)?.members?.items)
         ChatInfoScreen(
             state = state,
             media = media,
