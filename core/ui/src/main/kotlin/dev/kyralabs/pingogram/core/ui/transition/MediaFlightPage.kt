@@ -130,12 +130,14 @@ internal class MediaFlightPageNode(
             drawContent()
         } else {
             flight.page = this@MediaFlightPageNode
-            // The still goes once this page has a picture in its place; told after the draw, not inside it.
-            if (flight.still != null && handOver == null && takesOver()) {
+            // The still goes once this page has a picture in its place; told after the draw, not inside it. Not once
+            // it has landed: from there the bubble's own picture flies, and this page draws nothing.
+            val waits = flight.still != null && !flight.landed
+            if (waits && handOver == null && takesOver()) {
                 handOver =
                     coroutineScope.launch {
                         handOver = null
-                        if (flight.page === this@MediaFlightPageNode) flight.still = null
+                        if (flight.page === this@MediaFlightPageNode && !flight.landed) flight.still = null
                     }
             }
             if (flight.still == null) drawFollowing(flight)

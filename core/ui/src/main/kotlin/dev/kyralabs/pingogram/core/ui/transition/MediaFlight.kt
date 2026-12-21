@@ -196,7 +196,12 @@ class MediaFlight {
                 } else {
                     val spring = mediaFlightSpec(specs.spatial, travel)
                     progress.animateTo(0f, spring, progress.velocity + initialVelocity) {
-                        if (value <= 0f) landed = true
+                        if (value <= 0f && !landed) {
+                            // From here the bubble's very picture flies, where it has one: the flight's last frames
+                            // and the bubble, which draws its own again, are the same pixels.
+                            landed = true
+                            away?.let(::originPicture)?.let { still = it }
+                        }
                     }
                 }
             }
