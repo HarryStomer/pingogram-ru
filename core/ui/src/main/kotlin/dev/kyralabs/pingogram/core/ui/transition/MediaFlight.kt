@@ -7,6 +7,7 @@ import androidx.compose.runtime.Stable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.graphics.ImageBitmap
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.NonCancellable
 import kotlinx.coroutines.coroutineScope
@@ -57,6 +58,13 @@ class MediaFlight {
 
     var phase by mutableStateOf(MediaFlightPhase.Idle)
         private set
+
+    /**
+     * The picture the host's stand-in draws along the flight while no page does: the bubble's own decoded copy, set
+     * before a flight opens and again at the landing; null while the viewer's page draws the media itself, and once
+     * the flight has ended, so no decoded picture is held between flights.
+     */
+    var still by mutableStateOf<ImageBitmap?>(null)
 
     /** The finger's hold on the viewer's photo; a closing flight leaves from it. */
     var hold by mutableStateOf(MediaFlightHold.None)
@@ -151,13 +159,14 @@ class MediaFlight {
         }
     }
 
-    /** At rest at the bubble with no scrim: idle. */
+    /** At rest at the bubble with no scrim and no still: idle. */
     private suspend fun rest() {
         progress.snapTo(0f)
         scrimAlpha.snapTo(0f)
         phase = MediaFlightPhase.Idle
         hold = MediaFlightHold.None
         landed = false
+        still = null
     }
 
     /**
