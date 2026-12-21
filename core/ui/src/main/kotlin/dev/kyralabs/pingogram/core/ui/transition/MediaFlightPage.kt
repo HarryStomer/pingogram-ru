@@ -174,6 +174,7 @@ internal class MediaFlightPageNode(
                         }
                     }
                 }
+                ride(flight)
             }
         }
     }
