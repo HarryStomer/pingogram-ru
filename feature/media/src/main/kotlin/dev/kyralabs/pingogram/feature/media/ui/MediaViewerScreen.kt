@@ -131,7 +131,7 @@ internal fun MediaViewerScreen(
         val chrome = rememberSaveable(saver = ChromeState.Saver) { ChromeState() }
         val touchExploration = rememberTouchExploration()
         SideEffect { chrome.keptShown = touchExploration }
-        val dismiss = rememberDismissState()
+        val dismiss = rememberViewerDismissState()
         // Every way out closes the viewer once, however quickly the next one follows (DismissState.dismiss).
         val leave = remember(dismiss, onBack) { { dismiss.dismiss(onBack) } }
         PredictiveBackDismiss(dismiss, onBack)
@@ -330,11 +330,11 @@ internal fun Chrome(
     visibleState.targetState = visible
     AnimatedVisibility(
         visibleState = visibleState,
-        // With a media on its flight, the bars come in with the flight's scrim, each of their draws at its alpha: a
-        // buffer the size of a bar is not rendered in every frame of the flight.
+        // With a media on its flight, the bars come and go with the flight's scrim, the finger's hold included, each
+        // of their draws at its alpha: a buffer the size of a bar is not rendered in every frame of the flight.
         modifier =
             modifier.graphicsLayer {
-                alpha = (1f - dismiss.fraction(height)) * (flight?.fade ?: 1f)
+                alpha = if (dismiss.flown) flight?.fade ?: 1f else 1f - dismiss.fraction(height)
                 if (flight != null) compositingStrategy = CompositingStrategy.ModulateAlpha
             },
         enter = fadeIn(motionScheme.defaultEffectsSpec()),
