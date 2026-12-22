@@ -7,6 +7,7 @@
     <string name="suggested_post_declined">Recusada.</string>
     <plurals name="suggested_post_offers_stars">
         <item quantity="one">Oferece %1$d Telegram Star.</item>
+        <item quantity="many">Oferece %1$d Telegram Stars.</item>
         <item quantity="other">Oferece %1$d Telegram Stars.</item>
     </plurals>
     <string name="suggested_post_offers_toncoin">Oferece %1$s TON.</string>

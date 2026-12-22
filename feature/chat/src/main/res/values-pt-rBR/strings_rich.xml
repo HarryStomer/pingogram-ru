@@ -14,6 +14,7 @@
     <string name="rich_item_unchecked">Não concluído: %1$s</string>
     <plurals name="rich_table_rows">
         <item quantity="one">Tabela, %1$d linha</item>
+        <item quantity="many">Tabela, %1$d linhas</item>
         <item quantity="other">Tabela, %1$d linhas</item>
     </plurals>
 </resources>

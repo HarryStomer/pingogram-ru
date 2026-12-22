@@ -39,6 +39,7 @@
     <string name="chat_export_running">Exportando %1$s</string>
     <plurals name="chat_export_messages_read">
         <item quantity="one">%s mensagem até agora</item>
+        <item quantity="many">%s mensagens até agora</item>
         <item quantity="other">%s mensagens até agora</item>
     </plurals>
     <string name="chat_export_flood_wait">O Telegram pediu para aguardar %d s</string>
@@ -48,14 +49,17 @@
     <string name="chat_export_done_title">Conversa exportada</string>
     <plurals name="chat_export_done_messages">
         <item quantity="one">%s mensagem</item>
+        <item quantity="many">%s mensagens</item>
         <item quantity="other">%s mensagens</item>
     </plurals>
     <plurals name="chat_export_done_media">
         <item quantity="one">%s arquivo copiado</item>
+        <item quantity="many">%s arquivos copiados</item>
         <item quantity="other">%s arquivos copiados</item>
     </plurals>
     <plurals name="chat_export_done_skipped">
         <item quantity="one">%s arquivo não incluído, listado na exportação</item>
+        <item quantity="many">%s arquivos não incluídos, listados na exportação</item>
         <item quantity="other">%s arquivos não incluídos, listados na exportação</item>
     </plurals>
     <string name="chat_export_open_folder">Abrir pasta</string>

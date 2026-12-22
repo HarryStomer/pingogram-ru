@@ -2,6 +2,7 @@
 <resources>
     <plurals name="topics_subtitle">
         <item quantity="one">%d tópico</item>
+        <item quantity="many">%d tópicos</item>
         <item quantity="other">%d tópicos</item>
     </plurals>
     <string name="topics_subtitle_forum">Tópicos</string>
@@ -14,10 +15,12 @@
     <string name="topic_muted">Silenciado</string>
     <plurals name="topic_unread">
         <item quantity="one">%1$d mensagem não lida</item>
+        <item quantity="many">%1$d mensagens não lidas</item>
         <item quantity="other">%1$d mensagens não lidas</item>
     </plurals>
     <plurals name="topic_mentions">
         <item quantity="one">%1$d menção</item>
+        <item quantity="many">%1$d menções</item>
         <item quantity="other">%1$d menções</item>
     </plurals>
     <string name="composer_topic_closed">Somente administradores podem escrever neste tópico fechado</string>

@@ -41,6 +41,7 @@
     <string name="profile_note_counter">%1$d / %2$d</string>
     <plurals name="profile_note_counter_description">
         <item quantity="one">%1$d de %2$d caractere</item>
+        <item quantity="many">%1$d de %2$d caracteres</item>
         <item quantity="other">%1$d de %2$d caracteres</item>
     </plurals>
     <string name="profile_note_cancel">Cancelar</string>
@@ -69,6 +70,7 @@
     <string name="profile_stranger_no_groups">Nenhum grupo em comum</string>
     <plurals name="profile_stranger_groups">
         <item quantity="one">%d grupo em comum</item>
+        <item quantity="many">%d grupos em comum</item>
         <item quantity="other">%d grupos em comum</item>
     </plurals>
     <string name="profile_stranger_block">Bloquear</string>
@@ -89,7 +91,7 @@
     <string name="profile_secret_chat_confirm">Iniciar</string>
     <string name="profile_report_title">Denunciar</string>
     <string name="profile_report_comment_title">Conte mais ao Telegram</string>
-    <string name="profile_report_comment_body">Os moderadores do Telegram leem o que você escreve.</string>
+    <string name="profile_report_comment_body">Os moderadores do Telegram vão ler o que você escreve.</string>
     <string name="profile_report_comment_label">Comentário</string>
     <string name="profile_report_comment_label_optional">Comentário (opcional)</string>
     <string name="profile_report_send">Enviar denúncia</string>
@@ -129,10 +131,12 @@
     <string name="chat_info_status">%1$s · %2$s</string>
     <plurals name="chat_info_members">
         <item quantity="one">%1$s membro</item>
+        <item quantity="many">%1$s membros</item>
         <item quantity="other">%1$s membros</item>
     </plurals>
     <plurals name="chat_info_subscribers">
         <item quantity="one">%1$s assinante</item>
+        <item quantity="many">%1$s assinantes</item>
         <item quantity="other">%1$s assinantes</item>
     </plurals>
     <string name="chat_info_action_voice_chat">Bate-papo por voz</string>
@@ -152,10 +156,12 @@
     <string name="chat_info_section_subscribers">Inscritos</string>
     <plurals name="chat_info_all_members">
         <item quantity="one">Ver %1$s membro</item>
+        <item quantity="many">Ver todos os %1$s membros</item>
         <item quantity="other">Ver todos os %1$s membros</item>
     </plurals>
     <plurals name="chat_info_all_subscribers">
         <item quantity="one">Ver %1$s inscrito</item>
+        <item quantity="many">Ver todos os %1$s inscritos</item>
         <item quantity="other">Ver todos os %1$s inscritos</item>
     </plurals>
     <string name="chat_info_members_hidden">Somente admins podem ver os membros deste grupo.</string>
@@ -181,6 +187,7 @@
     <string name="community_role_admin">Comunidade · você é admin</string>
     <plurals name="community_chats">
         <item quantity="one">%1$s bate-papo nesta comunidade</item>
+        <item quantity="many">%1$s bate-papos nesta comunidade</item>
         <item quantity="other">%1$s bate-papos nesta comunidade</item>
     </plurals>
     <string name="community_footer">Bate-papos ocultos aparecem somente para os administradores da comunidade.</string>
@@ -198,10 +205,12 @@
     <string name="community_kind_chat">Bate-papo</string>
     <plurals name="community_group_members">
         <item quantity="one">Grupo · %1$s membro</item>
+        <item quantity="many">Grupo · %1$s membros</item>
         <item quantity="other">Grupo · %1$s membros</item>
     </plurals>
     <plurals name="community_channel_subscribers">
         <item quantity="one">Canal · %1$s inscrito</item>
+        <item quantity="many">Canal · %1$s inscritos</item>
         <item quantity="other">Canal · %1$s inscritos</item>
     </plurals>
     <string name="community_options">Opções da comunidade</string>
@@ -231,6 +240,7 @@
     <string name="community_chat_removed">Chat removido da comunidade</string>
     <plurals name="community_requests">
         <item quantity="one">%1$s solicitação para adicionar um chat</item>
+        <item quantity="many">%1$s solicitações para adicionar um chat</item>
         <item quantity="other">%1$s solicitações para adicionar um chat</item>
     </plurals>
     <string name="community_request_from">Sugerido por %1$s</string>
@@ -251,12 +261,15 @@
     <string name="community_add_suggest">Sugerir</string>
     <plurals name="community_chats_added">
         <item quantity="one">%1$d chat adicionado à comunidade</item>
+        <item quantity="many">%1$d chats adicionados à comunidade</item>
         <item quantity="other">%1$d chats adicionados à comunidade</item>
     </plurals>
     <plurals name="community_chats_suggested">
-        <item quantity="one">Solicitação enviada aos administradores da comunidade</item>
+        <item quantity="one">%1$d solicitação enviada aos administradores da comunidade</item>
+        <item quantity="many">%1$d solicitações enviadas aos administradores da comunidade</item>
         <item quantity="other">%1$d solicitações enviadas aos administradores da comunidade</item>
     </plurals>
+    <string name="community_chats_suggested_one">Solicitação enviada aos administradores da comunidade</string>
     <string name="chat_info_tag_title">Definir etiqueta</string>
     <string name="chat_info_tag_title_own">Sua etiqueta</string>
     <string name="chat_info_tag_for">%1$s · %2$s</string>
@@ -266,6 +279,7 @@
     <string name="chat_info_tag_counter">%1$d / %2$d</string>
     <plurals name="chat_info_tag_counter_description">
         <item quantity="one">%1$d de %2$d caractere</item>
+        <item quantity="many">%1$d de %2$d caracteres</item>
         <item quantity="other">%1$d de %2$d caracteres</item>
     </plurals>
     <string name="chat_info_tag_preview">Prévia</string>
@@ -360,16 +374,21 @@
     <string name="chat_info_slow_mode_off">Desativado</string>
     <plurals name="chat_info_slow_mode_seconds">
         <item quantity="one">A cada %1$d segundo</item>
+        <item quantity="many">A cada %1$d segundos</item>
         <item quantity="other">A cada %1$d segundos</item>
     </plurals>
     <plurals name="chat_info_slow_mode_minutes">
-        <item quantity="one">A cada minuto</item>
+        <item quantity="one">A cada %1$d minuto</item>
+        <item quantity="many">A cada %1$d minutos</item>
         <item quantity="other">A cada %1$d minutos</item>
     </plurals>
+    <string name="chat_info_slow_mode_minutes_one">A cada minuto</string>
     <plurals name="chat_info_slow_mode_hours">
-        <item quantity="one">A cada hora</item>
+        <item quantity="one">A cada %1$d hora</item>
+        <item quantity="many">A cada %1$d horas</item>
         <item quantity="other">A cada %1$d horas</item>
     </plurals>
+    <string name="chat_info_slow_mode_hours_one">A cada hora</string>
     <string name="chat_info_primary_link">Link principal</string>
     <string name="chat_info_your_links">Seus links</string>
     <string name="chat_info_revoked_links">Links revogados</string>
@@ -383,10 +402,12 @@
     <string name="chat_info_links_delete_all">Excluir todos os links revogados</string>
     <plurals name="chat_info_link_joined">
         <item quantity="one">%1$d entrou</item>
+        <item quantity="many">%1$d entraram</item>
         <item quantity="other">%1$d entraram</item>
     </plurals>
     <plurals name="chat_info_link_requests">
         <item quantity="one">%1$d aguardando aprovação</item>
+        <item quantity="many">%1$d aguardando aprovação</item>
         <item quantity="other">%1$d aguardando aprovação</item>
     </plurals>
     <string name="chat_info_link_detail">%1$s · %2$s</string>
@@ -418,6 +439,7 @@
     <string name="chat_info_link_no_limit">Sem limite</string>
     <plurals name="chat_info_link_limit">
         <item quantity="one">%1$s pessoa</item>
+        <item quantity="many">%1$s pessoas</item>
         <item quantity="other">%1$s pessoas</item>
     </plurals>
     <string name="chat_info_link_requests_switch">Solicitar aprovação do administrador</string>
@@ -479,10 +501,12 @@
     <string name="boost_level">Nível %1$s</string>
     <plurals name="boost_count">
         <item quantity="one">%1$s impulso</item>
+        <item quantity="many">%1$s impulsos</item>
         <item quantity="other">%1$s impulsos</item>
     </plurals>
     <plurals name="boost_to_next_level">
         <item quantity="one">Mais %1$s impulso para chegar ao nível %2$s</item>
+        <item quantity="many">Mais %1$s impulsos para chegar ao nível %2$s</item>
         <item quantity="other">Mais %1$s impulsos para chegar ao nível %2$s</item>
     </plurals>
     <string name="boost_max_level">O nível máximo foi alcançado</string>
@@ -497,6 +521,7 @@
     <string name="boost_note_group">Membros com Telegram Premium podem impulsionar um grupo para desbloquear recursos. O Pingogram exibe os impulsos, mas não pode concedê-los.</string>
     <plurals name="boost_unused">
         <item quantity="one">Você tem %1$s impulso sem uso.</item>
+        <item quantity="many">Você tem %1$s impulsos sem uso.</item>
         <item quantity="other">Você tem %1$s impulsos sem uso.</item>
     </plurals>
     <string name="profile_action_share">Compartilhar</string>
@@ -646,6 +671,7 @@
     <string name="poll_statistics_results">Resultados · %1$s</string>
     <plurals name="poll_statistics_votes">
         <item quantity="one">%1$d voto</item>
+        <item quantity="many">%1$d votos</item>
         <item quantity="other">%1$d votos</item>
     </plurals>
     <string name="statistics_period">%1$s, segundo a contagem do Telegram</string>
@@ -653,6 +679,7 @@
     <string name="statistics_top_members">Principais membros</string>
     <plurals name="statistics_messages_count">
         <item quantity="one">%1$d mensagem</item>
+        <item quantity="many">%1$d mensagens</item>
         <item quantity="other">%1$d mensagens</item>
     </plurals>
     <string name="statistics_members">Membros</string>

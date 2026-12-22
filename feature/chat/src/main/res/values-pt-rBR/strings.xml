@@ -646,10 +646,11 @@
     <string name="bot_phone_text">%1$s receberá seu número de telefone, %2$s, e seu nome como contato nesta conversa.</string>
     <string name="bot_phone_share">Compartilhar</string>
     <plurals name="bot_share_users_title">
-        <item quantity="one">Escolha uma pessoa</item>
+        <item quantity="one">Escolha até %1$d pessoa</item>
         <item quantity="many">Escolha até %1$d pessoas</item>
         <item quantity="other">Escolha até %1$d pessoas</item>
     </plurals>
+    <string name="bot_share_users_title_one">Escolha uma pessoa</string>
     <string name="bot_share_group_title">Escolha um grupo</string>
     <string name="bot_share_channel_title">Escolha um canal</string>
     <string name="bot_share_users_note">%1$s receberá as pessoas que você escolher, com nomes, nomes de usuário e fotos, conforme elas os exibirem.</string>

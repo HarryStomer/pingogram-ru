@@ -151,10 +151,11 @@
         <item quantity="other">Adicionar %d</item>
     </plurals>
     <plurals name="call_invite_sent">
-        <item quantity="one">Convite enviado</item>
+        <item quantity="one">%d convite enviado</item>
         <item quantity="many">%d convites enviados</item>
         <item quantity="other">%d convites enviados</item>
     </plurals>
+    <string name="call_invite_sent_one">Convite enviado</string>
     <plurals name="call_invite_refused">
         <item quantity="one">Não foi possível convidar %d pessoa.</item>
         <item quantity="many">Não foi possível convidar %d pessoas.</item>

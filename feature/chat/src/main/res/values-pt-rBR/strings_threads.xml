@@ -3,10 +3,12 @@
     <string name="thread_comments_none">Deixe um comentário</string>
     <plurals name="thread_comments">
         <item quantity="one">%d comentário</item>
+        <item quantity="many">%d comentários</item>
         <item quantity="other">%d comentários</item>
     </plurals>
     <plurals name="thread_replies">
         <item quantity="one">%d resposta</item>
+        <item quantity="many">%d respostas</item>
         <item quantity="other">%d respostas</item>
     </plurals>
     <string name="thread_open_comments">Abrir comentários</string>

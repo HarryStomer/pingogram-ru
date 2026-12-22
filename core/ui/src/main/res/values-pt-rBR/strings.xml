@@ -60,14 +60,17 @@
     <string name="error_not_available_in_demo">É preciso ter uma conta do Telegram para fazer isso. A demonstração não permite.</string>
     <plurals name="duration_seconds">
         <item quantity="one">%d segundo</item>
+        <item quantity="many">%d segundos</item>
         <item quantity="other">%d segundos</item>
     </plurals>
     <plurals name="duration_minutes">
         <item quantity="one">%d minuto</item>
+        <item quantity="many">%d minutos</item>
         <item quantity="other">%d minutos</item>
     </plurals>
     <plurals name="duration_hours">
         <item quantity="one">%d hora</item>
+        <item quantity="many">%d horas</item>
         <item quantity="other">%d horas</item>
     </plurals>
     <string name="user_deleted_account">Conta excluída</string>
@@ -79,6 +82,7 @@
     <string name="user_status_last_seen_just_now">visto(a) agora mesmo</string>
     <plurals name="user_status_last_seen_minutes">
         <item quantity="one">visto(a) há %d minuto</item>
+        <item quantity="many">visto(a) há %d minutos</item>
         <item quantity="other">visto(a) há %d minutos</item>
     </plurals>
     <string name="user_status_last_seen_today">visto(a) hoje às %1$s</string>
@@ -147,10 +151,12 @@
     <string name="preview_added_you">%1$s adicionou você</string>
     <plurals name="preview_added_members">
         <item quantity="one">%1$s adicionou %2$d membro</item>
+        <item quantity="many">%1$s adicionou %2$d membros</item>
         <item quantity="other">%1$s adicionou %2$d membros</item>
     </plurals>
     <plurals name="preview_you_added_members">
         <item quantity="one">Você adicionou %1$d membro</item>
+        <item quantity="many">Você adicionou %1$d membros</item>
         <item quantity="other">Você adicionou %1$d membros</item>
     </plurals>
     <string name="preview_removed_member">%1$s removeu %2$s</string>
@@ -210,34 +216,42 @@
     <string name="preview_you_invited_to_video_chat">Você convidou membros para a videochamada</string>
     <plurals name="preview_marked_tasks_done">
         <item quantity="one">%1$s marcou %2$d tarefa como concluída</item>
+        <item quantity="many">%1$s marcou %2$d tarefas como concluídas</item>
         <item quantity="other">%1$s marcou %2$d tarefas como concluídas</item>
     </plurals>
     <plurals name="preview_you_marked_tasks_done">
         <item quantity="one">Você marcou %1$d tarefa como concluída</item>
+        <item quantity="many">Você marcou %1$d tarefas como concluídas</item>
         <item quantity="other">Você marcou %1$d tarefas como concluídas</item>
     </plurals>
     <plurals name="preview_marked_tasks_not_done">
         <item quantity="one">%1$s marcou %2$d tarefa como não concluída</item>
+        <item quantity="many">%1$s marcou %2$d tarefas como não concluídas</item>
         <item quantity="other">%1$s marcou %2$d tarefas como não concluídas</item>
     </plurals>
     <plurals name="preview_you_marked_tasks_not_done">
         <item quantity="one">Você marcou %1$d tarefa como não concluída</item>
+        <item quantity="many">Você marcou %1$d tarefas como não concluídas</item>
         <item quantity="other">Você marcou %1$d tarefas como não concluídas</item>
     </plurals>
     <plurals name="preview_changed_tasks">
         <item quantity="one">%1$s alterou %2$d tarefa da lista</item>
+        <item quantity="many">%1$s alterou %2$d tarefas da lista</item>
         <item quantity="other">%1$s alterou %2$d tarefas da lista</item>
     </plurals>
     <plurals name="preview_you_changed_tasks">
         <item quantity="one">Você alterou %1$d tarefa da lista</item>
+        <item quantity="many">Você alterou %1$d tarefas da lista</item>
         <item quantity="other">Você alterou %1$d tarefas da lista</item>
     </plurals>
     <plurals name="preview_added_tasks">
         <item quantity="one">%1$s adicionou %2$d tarefa à lista</item>
+        <item quantity="many">%1$s adicionou %2$d tarefas à lista</item>
         <item quantity="other">%1$s adicionou %2$d tarefas à lista</item>
     </plurals>
     <plurals name="preview_you_added_tasks">
         <item quantity="one">Você adicionou %1$d tarefa à lista</item>
+        <item quantity="many">Você adicionou %1$d tarefas à lista</item>
         <item quantity="other">Você adicionou %1$d tarefas à lista</item>
     </plurals>
     <string name="action_typing">digitando…</string>
@@ -271,6 +285,7 @@
     <string name="typing_two">%1$s e %2$s estão digitando…</string>
     <plurals name="typing_many">
         <item quantity="one">%d pessoa está digitando…</item>
+        <item quantity="many">%d pessoas estão digitando…</item>
         <item quantity="other">%d pessoas estão digitando…</item>
     </plurals>
     <string name="contact_sync_rationale_title">Encontre seus contatos no Telegram</string>
@@ -300,10 +315,12 @@
     <string name="voice_chat_bar_live_stream">Transmissão ao vivo</string>
     <plurals name="voice_chat_bar_participants">
         <item quantity="one">%s participante</item>
+        <item quantity="many">%s participantes</item>
         <item quantity="other">%s participantes</item>
     </plurals>
     <plurals name="voice_chat_bar_watching">
         <item quantity="one">%s assistindo</item>
+        <item quantity="many">%s assistindo</item>
         <item quantity="other">%s assistindo</item>
     </plurals>
     <string name="voice_chat_bar_join">Participar</string>
@@ -326,6 +343,7 @@
     <string name="login_code_sent_flash_call">Estamos ligando para %1$s. Digite o número que está ligando para você.</string>
     <plurals name="login_code_sent_missed_call">
         <item quantity="one">Estamos ligando para %1$s de um número que começa com %2$s. Digite o último %3$d dígito.</item>
+        <item quantity="many">Estamos ligando para %1$s de um número que começa com %2$s. Digite os últimos %3$d dígitos.</item>
         <item quantity="other">Estamos ligando para %1$s de um número que começa com %2$s. Digite os últimos %3$d dígitos.</item>
     </plurals>
     <string name="login_code_sent_fragment">Obtenha o código no Fragment, onde %1$s foi comprado.</string>
@@ -363,6 +381,7 @@
     <string name="delete_chat_leave_channel_title">Sair do canal?</string>
     <plurals name="delete_chat_many_title">
         <item quantity="one">Excluir %d conversa?</item>
+        <item quantity="many">Excluir %d conversas?</item>
         <item quantity="other">Excluir %d conversas?</item>
     </plurals>
     <string name="delete_chat_body">%1$s será removido da sua lista de conversas.</string>

@@ -30,14 +30,17 @@
     <string name="content_playback_failed">Não é possível reproduzir</string>
     <plurals name="content_album_photos">
         <item quantity="one">%1$d foto</item>
+        <item quantity="many">%1$d fotos</item>
         <item quantity="other">%1$d fotos</item>
     </plurals>
     <plurals name="content_album_videos">
         <item quantity="one">%1$d vídeo</item>
+        <item quantity="many">%1$d vídeos</item>
         <item quantity="other">%1$d vídeos</item>
     </plurals>
     <plurals name="content_album_media">
         <item quantity="one">%1$d foto ou vídeo</item>
+        <item quantity="many">%1$d fotos e vídeos</item>
         <item quantity="other">%1$d fotos e vídeos</item>
     </plurals>
     <string name="content_size_bytes">%1$s B</string>
@@ -62,10 +65,12 @@
     <string name="content_quiz_no_answers">Ainda sem respostas</string>
     <plurals name="content_poll_votes">
         <item quantity="one">%1$s voto</item>
+        <item quantity="many">%1$s votos</item>
         <item quantity="other">%1$s votos</item>
     </plurals>
     <plurals name="content_quiz_answers">
         <item quantity="one">%1$s resposta</item>
+        <item quantity="many">%1$s respostas</item>
         <item quantity="other">%1$s respostas</item>
     </plurals>
     <string name="message_action_sticker_set">Ver conjunto de figurinhas</string>

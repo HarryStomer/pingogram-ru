@@ -7,6 +7,7 @@
     <string name="poll_uncheck">Desmarcar %1$s</string>
     <plurals name="poll_option_share">
         <item quantity="one">%1$d%%, %2$s voto</item>
+        <item quantity="many">%1$d%%, %2$s votos</item>
         <item quantity="other">%1$d%%, %2$s votos</item>
     </plurals>
     <string name="poll_option_checked">selecionado</string>
@@ -36,18 +37,22 @@
     <string name="content_poll_tag_public">Pública</string>
     <plurals name="content_quiz_tag_correct">
         <item quantity="one">%1$d resposta correta</item>
+        <item quantity="many">%1$d respostas corretas</item>
         <item quantity="other">%1$d respostas corretas</item>
     </plurals>
     <plurals name="poll_ends_in_minutes">
         <item quantity="one">Termina em %1$d min</item>
+        <item quantity="many">Termina em %1$d min</item>
         <item quantity="other">Termina em %1$d min</item>
     </plurals>
     <plurals name="poll_ends_in_hours">
         <item quantity="one">Termina em %1$d h</item>
+        <item quantity="many">Termina em %1$d h</item>
         <item quantity="other">Termina em %1$d h</item>
     </plurals>
     <plurals name="poll_ends_in_days">
         <item quantity="one">Termina em %1$d dia</item>
+        <item quantity="many">Termina em %1$d dias</item>
         <item quantity="other">Termina em %1$d dias</item>
     </plurals>
     <string name="poll_results_hidden">Resultados ocultos até o fim</string>

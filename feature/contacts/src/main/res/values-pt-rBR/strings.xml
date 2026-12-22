@@ -23,6 +23,7 @@
     <string name="contacts_status_just_now">visto por último agora</string>
     <plurals name="contacts_status_minutes">
         <item quantity="one">visto por último há %d minuto</item>
+        <item quantity="many">visto por último há %d minutos</item>
         <item quantity="other">visto por último há %d minutos</item>
     </plurals>
     <string name="contacts_status_today">visto por último hoje às %1$s</string>
@@ -46,6 +47,7 @@
     <string name="contacts_note_counter">%1$d / %2$d</string>
     <plurals name="contacts_note_counter_description">
         <item quantity="one">%1$d de %2$d caractere</item>
+        <item quantity="many">%1$d de %2$d caracteres</item>
         <item quantity="other">%1$d de %2$d caracteres</item>
     </plurals>
     <string name="contacts_phone_number">Número de telefone</string>
@@ -87,6 +89,7 @@
     <string name="contacts_sync_last_just_now">Sincronizado agora mesmo</string>
     <plurals name="contacts_sync_last_minutes">
         <item quantity="one">Sincronizado há %d minuto</item>
+        <item quantity="many">Sincronizado há %d minutos</item>
         <item quantity="other">Sincronizado há %d minutos</item>
     </plurals>
     <string name="contacts_sync_last_today">Sincronizado hoje às %1$s</string>
@@ -97,11 +100,13 @@
     <string name="contacts_recent_calls">Chamadas recentes</string>
     <plurals name="contacts_count">
         <item quantity="one">%1$d no Telegram</item>
+        <item quantity="many">%1$d no Telegram</item>
         <item quantity="other">%1$d no Telegram</item>
     </plurals>
     <string name="contacts_status_separator">" · "</string>
     <plurals name="contacts_online_count">
         <item quantity="one">%1$d online</item>
+        <item quantity="many">%1$d online</item>
         <item quantity="other">%1$d online</item>
     </plurals>
     <string name="contacts_actions">Ações do contato</string>
@@ -118,6 +123,7 @@
     <string name="birthdays_past">Recentemente</string>
     <plurals name="birthdays_date_turns">
         <item quantity="one">%1$s · fará %2$d anos</item>
+        <item quantity="many">%1$s · fará %2$d anos</item>
         <item quantity="other">%1$s · fará %2$d anos</item>
     </plurals>
     <string name="birthdays_remind_me">Lembre-me do aniversário de %1$s</string>
@@ -130,6 +136,7 @@
     <string name="birthdays_row_two">%1$s e %2$s</string>
     <plurals name="birthdays_row_more">
         <item quantity="one">%1$s, %2$s e mais %3$d</item>
+        <item quantity="many">%1$s, %2$s e mais %3$d</item>
         <item quantity="other">%1$s, %2$s e mais %3$d</item>
     </plurals>
 </resources>

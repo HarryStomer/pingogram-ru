@@ -8,14 +8,17 @@
     <string name="interactions_tab_all">Todos</string>
     <plurals name="interactions_tab_seen_count">
         <item quantity="one">Visto por %1$d pessoa</item>
+        <item quantity="many">Visto por %1$d pessoas</item>
         <item quantity="other">Visto por %1$d pessoas</item>
     </plurals>
     <plurals name="interactions_tab_all_count">
         <item quantity="one">Todas as reações, %1$d</item>
+        <item quantity="many">Todas as reações, %1$d</item>
         <item quantity="other">Todas as reações, %1$d</item>
     </plurals>
     <plurals name="interactions_tab_reaction_count">
         <item quantity="one">%1$s, %2$d reação</item>
+        <item quantity="many">%1$s, %2$d reações</item>
         <item quantity="other">%1$s, %2$d reações</item>
     </plurals>
     <string name="interactions_seen_today">Visto às %1$s</string>

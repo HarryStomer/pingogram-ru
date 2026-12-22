@@ -9,6 +9,7 @@
     <string name="saved_tags_title">Mensagens salvas</string>
     <plurals name="saved_tags_tagged">
         <item quantity="one">%1$d marcada com “%2$s”</item>
+        <item quantity="many">%1$d marcadas com “%2$s”</item>
         <item quantity="other">%1$d marcadas com “%2$s”</item>
     </plurals>
     <string name="saved_tags_show_all">Mostrar todas as mensagens salvas</string>

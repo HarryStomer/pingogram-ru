@@ -6,10 +6,12 @@
     <string name="chat_list_title">Conversas</string>
     <plurals name="chat_list_status_unread">
         <item quantity="one">%d não lida</item>
+        <item quantity="many">%d não lidas</item>
         <item quantity="other">%d não lidas</item>
     </plurals>
     <plurals name="chat_list_status_mentions">
         <item quantity="one">%d menção</item>
+        <item quantity="many">%d menções</item>
         <item quantity="other">%d menções</item>
     </plurals>
     <string name="chat_list_pinned">Fixado</string>
@@ -51,29 +53,35 @@
     <string name="chat_list_a11y_reaction">Reação não lida</string>
     <plurals name="chat_list_a11y_unread">
         <item quantity="one">%d mensagem não lida</item>
+        <item quantity="many">%d mensagens não lidas</item>
         <item quantity="other">%d mensagens não lidas</item>
     </plurals>
     <string name="chat_list_a11y_topics">Tópicos: %1$s</string>
     <string name="chat_list_open_topic">Abrir %1$s</string>
     <plurals name="chat_list_a11y_unread_topics">
         <item quantity="one">%d tópico com mensagens não lidas</item>
+        <item quantity="many">%d tópicos com mensagens não lidas</item>
         <item quantity="other">%d tópicos com mensagens não lidas</item>
     </plurals>
     <plurals name="chat_list_a11y_unread_community_chats">
         <item quantity="one">%d conversa com mensagens não lidas</item>
+        <item quantity="many">%d conversas com mensagens não lidas</item>
         <item quantity="other">%d conversas com mensagens não lidas</item>
     </plurals>
     <string name="chat_list_a11y_tab">%1$s, %2$s</string>
     <plurals name="chat_list_a11y_unread_chats">
         <item quantity="one">%d conversa não lida</item>
+        <item quantity="many">%d conversas não lidas</item>
         <item quantity="other">%d conversas não lidas</item>
     </plurals>
     <plurals name="chat_list_community_chats">
         <item quantity="one">Comunidade · %s conversa da qual você participa</item>
+        <item quantity="many">Comunidade · %s conversas das quais você participa</item>
         <item quantity="other">Comunidade · %s conversas das quais você participa</item>
     </plurals>
     <plurals name="chat_list_community_chats_muted">
         <item quantity="one">Comunidade · %s conversa · silenciada</item>
+        <item quantity="many">Comunidade · %s conversas · silenciadas</item>
         <item quantity="other">Comunidade · %s conversas · silenciadas</item>
     </plurals>
     <string name="chat_list_community_expanded">Expandida</string>
@@ -94,11 +102,13 @@
     <string name="chat_list_archived_one">Conversa arquivada</string>
     <plurals name="chat_list_archived_many">
         <item quantity="one">%d conversa arquivada</item>
+        <item quantity="many">%d conversas arquivadas</item>
         <item quantity="other">%d conversas arquivadas</item>
     </plurals>
     <string name="chat_list_undo">Desfazer</string>
     <plurals name="chat_list_selected">
         <item quantity="one">%d selecionada</item>
+        <item quantity="many">%d selecionadas</item>
         <item quantity="other">%d selecionadas</item>
     </plurals>
     <string name="chat_list_clear_selection">Limpar seleção</string>
@@ -108,6 +118,7 @@
     <string name="chat_list_locked_chats_summary">Abra com sua senha</string>
     <plurals name="chat_list_archive_chat_count">
         <item quantity="one">%d conversa</item>
+        <item quantity="many">%d conversas</item>
         <item quantity="other">%d conversas</item>
     </plurals>
     <string name="chat_list_archive_back">Voltar</string>
@@ -161,26 +172,32 @@
     <string name="search_posts_title">Buscar publicações em canais públicos</string>
     <plurals name="search_posts_offer">
         <item quantity="one">Cada busca usa uma das suas buscas gratuitas do dia. Restam %1$d de %2$d.</item>
+        <item quantity="many">Cada busca usa uma das suas buscas gratuitas do dia. Restam %1$d de %2$d.</item>
         <item quantity="other">Cada busca usa uma das suas buscas gratuitas do dia. Restam %1$d de %2$d.</item>
     </plurals>
     <string name="search_posts_search">Buscar publicações</string>
     <plurals name="search_posts_exhausted_title">
-        <item quantity="one">Você usou a busca gratuita de hoje</item>
+        <item quantity="one">Você usou %1$d busca gratuita hoje</item>
+        <item quantity="many">Você usou as %1$d buscas gratuitas de hoje</item>
         <item quantity="other">Você usou as %1$d buscas gratuitas de hoje</item>
     </plurals>
+    <string name="search_posts_exhausted_title_one">Você usou a busca gratuita de hoje</string>
     <string name="search_posts_exhausted_body">Sua próxima busca gratuita será às %1$s. O Telegram oferece mais buscas em troca de Telegram Stars, que o Pingogram não pode pagar.</string>
     <plurals name="search_posts_left">
         <item quantity="one">Restam %1$d de %2$d buscas gratuitas hoje</item>
+        <item quantity="many">Restam %1$d de %2$d buscas gratuitas hoje</item>
         <item quantity="other">Restam %1$d de %2$d buscas gratuitas hoje</item>
     </plurals>
     <string name="search_clear_recents">Limpar tudo</string>
     <string name="search_remove_recent">Remover %1$s das buscas recentes</string>
     <plurals name="search_members">
         <item quantity="one">%1$s membro</item>
+        <item quantity="many">%1$s membros</item>
         <item quantity="other">%1$s membros</item>
     </plurals>
     <plurals name="search_subscribers">
         <item quantity="one">%1$s inscrito</item>
+        <item quantity="many">%1$s inscritos</item>
         <item quantity="other">%1$s inscritos</item>
     </plurals>
     <string name="search_hint_title">Encontre qualquer coisa</string>
@@ -197,6 +214,7 @@
     <string name="search_no_contacts_body">As pessoas que você adicionar aos contatos aparecerão aqui.</string>
     <plurals name="search_a11y_results">
         <item quantity="one">%d resultado</item>
+        <item quantity="many">%d resultados</item>
         <item quantity="other">%d resultados</item>
     </plurals>
     <string name="search_a11y_no_results">Nenhum resultado</string>
@@ -212,6 +230,7 @@
     <string name="mentions_mark_all_as_read">Marcar todas as menções como lidas</string>
     <plurals name="mentions_a11y_unread_chats">
         <item quantity="one">%d conversa com menções não lidas</item>
+        <item quantity="many">%d conversas com menções não lidas</item>
         <item quantity="other">%d conversas com menções não lidas</item>
     </plurals>
     <string name="mentions_unread">Não lidas</string>
@@ -239,6 +258,7 @@
     <string name="downloads_header_done">%1$s, concluído</string>
     <plurals name="downloads_header_files">
         <item quantity="one">%d arquivo</item>
+        <item quantity="many">%d arquivos</item>
         <item quantity="other">%d arquivos</item>
     </plurals>
     <string name="downloads_back">Voltar</string>
@@ -274,6 +294,7 @@
     <string name="downloads_resume">Retomar</string>
     <plurals name="downloads_removed">
         <item quantity="one">%d arquivo removido</item>
+        <item quantity="many">%d arquivos removidos</item>
         <item quantity="other">%d arquivos removidos</item>
     </plurals>
     <string name="downloads_freed">%1$s liberados</string>
@@ -283,14 +304,21 @@
     <string name="downloads_delete_from_phone">Excluir do celular</string>
     <plurals name="downloads_remove_title">
         <item quantity="one">Remover %d arquivo dos downloads?</item>
+        <item quantity="many">Remover %d arquivos dos downloads?</item>
         <item quantity="other">Remover %d arquivos dos downloads?</item>
     </plurals>
+    <string name="downloads_remove_body_file">Ele continuará neste celular (%1$s) e na conversa.</string>
+    <string name="downloads_remove_body_files">Eles continuarão neste celular (%1$s) e nas conversas.</string>
     <plurals name="downloads_delete_title">
         <item quantity="one">Excluir %d arquivo deste celular?</item>
+        <item quantity="many">Excluir %d arquivos deste celular?</item>
         <item quantity="other">Excluir %d arquivos deste celular?</item>
     </plurals>
+    <string name="downloads_delete_body_file">Libera %1$s. Ele continua na conversa e pode ser baixado novamente.</string>
+    <string name="downloads_delete_body_files">Libera %1$s. Eles continuam nas conversas e podem ser baixados novamente.</string>
     <plurals name="downloads_clear_title">
         <item quantity="one">Limpar %d arquivo baixado?</item>
+        <item quantity="many">Limpar %d arquivos baixados?</item>
         <item quantity="other">Limpar %d arquivos baixados?</item>
     </plurals>
     <string name="downloads_clear_keep">Manter os arquivos neste celular</string>
@@ -300,6 +328,7 @@
     <string name="downloads_cancel">Cancelar</string>
     <plurals name="downloads_selected">
         <item quantity="one">%d selecionado</item>
+        <item quantity="many">%d selecionados</item>
         <item quantity="other">%d selecionados</item>
     </plurals>
     <string name="downloads_select">Selecionar</string>
@@ -323,6 +352,7 @@
     <string name="create_no_results">Nenhum contato corresponde à sua busca.</string>
     <plurals name="create_too_many_members">
         <item quantity="one">Você pode adicionar até %d pessoa agora. Convide mais pessoas depois com um link.</item>
+        <item quantity="many">Você pode adicionar até %d pessoas agora. Convide mais pessoas depois com um link.</item>
         <item quantity="other">Você pode adicionar até %d pessoas agora. Convide mais pessoas depois com um link.</item>
     </plurals>
     <string name="create_photo_remove">Remover foto</string>
@@ -333,6 +363,7 @@
     <string name="create_group_no_members">Só você por enquanto. Você pode adicionar pessoas depois.</string>
     <plurals name="create_group_members">
         <item quantity="one">%d pessoa será adicionada.</item>
+        <item quantity="many">%d pessoas serão adicionadas.</item>
         <item quantity="other">%d pessoas serão adicionadas.</item>
     </plurals>
     <string name="create_auto_delete">Apagar mensagens automaticamente</string>
@@ -359,10 +390,12 @@
     <string name="create_link_check_failed">Não foi possível verificar este link. Você ainda pode tentar usá-lo.</string>
     <plurals name="create_link_too_short">
         <item quantity="one">O link precisa ter pelo menos %d caractere.</item>
+        <item quantity="many">O link precisa ter pelo menos %d caracteres.</item>
         <item quantity="other">O link precisa ter pelo menos %d caracteres.</item>
     </plurals>
     <plurals name="create_link_too_long">
         <item quantity="one">O link pode ter no máximo %d caractere.</item>
+        <item quantity="many">O link pode ter no máximo %d caracteres.</item>
         <item quantity="other">O link pode ter no máximo %d caracteres.</item>
     </plurals>
     <string name="create_link_characters">Use apenas a–z, 0–9 e sublinhados.</string>
@@ -382,6 +415,7 @@
     <string name="add_members_title">Adicionar membros</string>
     <plurals name="create_not_added_title">
         <item quantity="one">%d pessoa não foi adicionada</item>
+        <item quantity="many">%d pessoas não foram adicionadas</item>
         <item quantity="other">%d pessoas não foram adicionadas</item>
     </plurals>
     <string name="create_not_added_text">As configurações de privacidade delas não permitem que você as adicione a grupos. Você pode enviar um link de convite.</string>
@@ -394,13 +428,17 @@
     <string name="stories_posting">Publicando…</string>
     <string name="stories_not_posted">Não publicado</string>
     <plurals name="stories_upload_title">
-        <item quantity="one">Publicando seu story</item>
+        <item quantity="one">Publicando %1$d story</item>
+        <item quantity="many">Publicando %1$d stories</item>
         <item quantity="other">Publicando %1$d stories</item>
     </plurals>
+    <string name="stories_upload_title_one">Publicando seu story</string>
     <plurals name="stories_upload_failed_title">
-        <item quantity="one">Seu story não foi publicado</item>
+        <item quantity="one">%1$d story não foi publicado</item>
+        <item quantity="many">%1$d stories não foram publicados</item>
         <item quantity="other">%1$d stories não foram publicados</item>
     </plurals>
+    <string name="stories_upload_failed_title_one">Seu story não foi publicado</string>
     <string name="stories_upload_sent">%1$d%% enviado</string>
     <string name="stories_upload_waiting">Aguardando envio</string>
     <string name="stories_upload_note">Continue usando o Pingogram enquanto publica. Ao interromper, o que ainda não foi publicado será excluído.</string>
@@ -409,6 +447,7 @@
     <string name="stories_upload_view">Ver seu story</string>
     <plurals name="stories_count">
         <item quantity="one">%d story</item>
+        <item quantity="many">%d stories</item>
         <item quantity="other">%d stories</item>
     </plurals>
     <string name="stories_a11y_unseen">não visto</string>
@@ -432,10 +471,12 @@
     <string name="chat_list_focus_keep_off">Até eu desativar</string>
     <plurals name="catch_up_chip">
         <item quantity="one">Colocar em dia · %d conversa</item>
+        <item quantity="many">Colocar em dia · %d conversas</item>
         <item quantity="other">Colocar em dia · %d conversas</item>
     </plurals>
     <plurals name="catch_up_chip_description">
         <item quantity="one">Colocar em dia, %d conversa não lida</item>
+        <item quantity="many">Colocar em dia, %d conversas não lidas</item>
         <item quantity="other">Colocar em dia, %d conversas não lidas</item>
     </plurals>
     <string name="catch_up_title">Colocar em dia</string>
@@ -444,25 +485,30 @@
     <string name="catch_up_position">%1$d de %2$d · %3$s</string>
     <plurals name="catch_up_minutes_left">
         <item quantity="one">restam cerca de %d min</item>
+        <item quantity="many">restam cerca de %d min</item>
         <item quantity="other">restam cerca de %d min</item>
     </plurals>
     <string name="catch_up_progress">Conversa %1$d de %2$d</string>
     <plurals name="catch_up_card">
         <item quantity="one">%1$s, %2$d não lidas</item>
+        <item quantity="many">%1$s, %2$d não lidas</item>
         <item quantity="other">%1$s, %2$d não lidas</item>
     </plurals>
     <plurals name="catch_up_unread">
         <item quantity="one">%d não lida</item>
+        <item quantity="many">%d não lidas</item>
         <item quantity="other">%d não lidas</item>
     </plurals>
     <plurals name="catch_up_mentions">
         <item quantity="one">%d menção</item>
+        <item quantity="many">%d menções</item>
         <item quantity="other">%d menções</item>
     </plurals>
     <string name="catch_up_since">desde %s</string>
     <string name="catch_up_separator">" · "</string>
     <plurals name="catch_up_earlier">
         <item quantity="one">%d mensagem anterior</item>
+        <item quantity="many">%d mensagens anteriores</item>
         <item quantity="other">%d mensagens anteriores</item>
     </plurals>
     <string name="catch_up_mark_as_read">Marcar como lida</string>
@@ -481,27 +527,33 @@
     <string name="catch_up_done_title">Tudo em dia</string>
     <plurals name="catch_up_done_summary">
         <item quantity="one">%1$d conversa em %2$s. Boa.</item>
+        <item quantity="many">%1$d conversas em %2$s. Boa.</item>
         <item quantity="other">%1$d conversas em %2$s. Boa.</item>
     </plurals>
     <plurals name="catch_up_done_minutes">
         <item quantity="one">%d minuto</item>
+        <item quantity="many">%d minutos</item>
         <item quantity="other">%d minutos</item>
     </plurals>
     <plurals name="catch_up_done_read">
-        <item quantity="one">lida</item>
-        <item quantity="other">lidas</item>
+        <item quantity="one">%1$d lida</item>
+        <item quantity="many">%1$d lidas</item>
+        <item quantity="other">%1$d lidas</item>
     </plurals>
     <plurals name="catch_up_done_replied">
-        <item quantity="one">respondida</item>
-        <item quantity="other">respondidas</item>
+        <item quantity="one">%1$d respondida</item>
+        <item quantity="many">%1$d respondidas</item>
+        <item quantity="other">%1$d respondidas</item>
     </plurals>
     <plurals name="catch_up_done_skipped">
-        <item quantity="one">pulada</item>
-        <item quantity="other">puladas</item>
+        <item quantity="one">%1$d pulada</item>
+        <item quantity="many">%1$d puladas</item>
+        <item quantity="other">%1$d puladas</item>
     </plurals>
     <string name="catch_up_back">Voltar para as conversas</string>
     <plurals name="catch_up_review_skipped">
         <item quantity="one">Revisar %d conversa pulada</item>
+        <item quantity="many">Revisar %d conversas puladas</item>
         <item quantity="other">Revisar %d conversas puladas</item>
     </plurals>
     <string name="catch_up_empty_title">Nada para colocar em dia</string>

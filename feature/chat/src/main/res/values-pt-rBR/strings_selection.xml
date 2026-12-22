@@ -8,6 +8,7 @@
     <string name="selection_action_copy">Copiar texto</string>
     <plurals name="selection_count">
         <item quantity="one">%d selecionado</item>
+        <item quantity="many">%d selecionados</item>
         <item quantity="other">%d selecionados</item>
     </plurals>
     <string name="selection_clear">Limpar seleção</string>
@@ -26,29 +27,35 @@
     <string name="save_done">Salvo em Downloads</string>
     <plurals name="save_done_many">
         <item quantity="one">%d arquivo salvo em Downloads</item>
+        <item quantity="many">%d arquivos salvos em Downloads</item>
         <item quantity="other">%d arquivos salvos em Downloads</item>
     </plurals>
     <string name="save_open">Abrir</string>
     <string name="save_failed">Não foi possível salvar em Downloads</string>
     <plurals name="save_done_partial">
         <item quantity="one">%1$d de %2$d arquivo salvo em Downloads</item>
+        <item quantity="many">%1$d de %2$d arquivos salvos em Downloads</item>
         <item quantity="other">%1$d de %2$d arquivos salvos em Downloads</item>
     </plurals>
     <string name="save_fell_back">Não foi possível acessar %1$s; salvo em Download/Pingogram</string>
     <plurals name="save_fell_back_many">
         <item quantity="one">Não foi possível acessar %1$s; %2$d arquivo salvo em Download/Pingogram</item>
+        <item quantity="many">Não foi possível acessar %1$s; %2$d arquivos salvos em Download/Pingogram</item>
         <item quantity="other">Não foi possível acessar %1$s; %2$d arquivos salvos em Download/Pingogram</item>
     </plurals>
     <plurals name="save_fell_back_partial">
         <item quantity="one">Não foi possível acessar %1$s; %2$d de %3$d arquivo salvo em Download/Pingogram</item>
+        <item quantity="many">Não foi possível acessar %1$s; %2$d de %3$d arquivos salvos em Download/Pingogram</item>
         <item quantity="other">Não foi possível acessar %1$s; %2$d de %3$d arquivos salvos em Download/Pingogram</item>
     </plurals>
     <plurals name="save_gallery_done">
         <item quantity="one">%d foto ou vídeo salvo na galeria</item>
+        <item quantity="many">%d fotos e vídeos salvos na galeria</item>
         <item quantity="other">%d fotos e vídeos salvos na galeria</item>
     </plurals>
     <plurals name="save_gallery_partial">
         <item quantity="one">%1$d de %2$d foto ou vídeo salvo na galeria</item>
+        <item quantity="many">%1$d de %2$d fotos e vídeos salvos na galeria</item>
         <item quantity="other">%1$d de %2$d fotos e vídeos salvos na galeria</item>
     </plurals>
     <string name="save_gallery_failed">Não foi possível salvar na galeria</string>

@@ -162,10 +162,12 @@
     <string name="settings_downloads_counts">%1$s · %2$s</string>
     <plurals name="settings_downloads_downloading">
         <item quantity="one">%d baixando</item>
+        <item quantity="many">%d baixando</item>
         <item quantity="other">%d baixando</item>
     </plurals>
     <plurals name="settings_downloads_downloaded">
         <item quantity="one">%d baixado</item>
+        <item quantity="many">%d baixados</item>
         <item quantity="other">%d baixados</item>
     </plurals>
     <string name="settings_downloads_none">Nenhum download ainda</string>
@@ -239,6 +241,7 @@
     <string name="settings_privacy_checkup">Verificação de privacidade</string>
     <plurals name="settings_privacy_checkup_what">
         <item quantity="one">%1$d informação que qualquer pessoa no Telegram pode ver</item>
+        <item quantity="many">%1$d informações que qualquer pessoa no Telegram pode ver</item>
         <item quantity="other">%1$d informações que qualquer pessoa no Telegram pode ver</item>
     </plurals>
     <string name="settings_privacy_checkup_review">Revisar</string>
@@ -292,11 +295,13 @@
     <string name="settings_blocked_users_none">Ninguém está bloqueado</string>
     <plurals name="settings_blocked_users_count">
         <item quantity="one">%1$s bloqueado</item>
+        <item quantity="many">%1$s bloqueados</item>
         <item quantity="other">%1$s bloqueados</item>
     </plurals>
     <string name="settings_active_sessions">Dispositivos</string>
     <plurals name="settings_active_sessions_count">
         <item quantity="one">%1$s sessão, este dispositivo</item>
+        <item quantity="many">%1$s sessões, incluindo este dispositivo</item>
         <item quantity="other">%1$s sessões, incluindo este dispositivo</item>
     </plurals>
     <string name="settings_two_step_verification">Verificação em duas etapas</string>
@@ -395,6 +400,7 @@
     <string name="settings_privacy_new_chats_note">Pessoas que não estão nos seus contatos só podem iniciar uma conversa com você se você permitir. Assinantes do Telegram Premium sempre podem enviar a primeira mensagem. As conversas existentes continuam normalmente.</string>
     <plurals name="settings_privacy_new_chats_paid">
         <item quantity="one">Quem não está nos seus contatos paga %1$s Telegram Star por mensagem, conforme definido em outro app.</item>
+        <item quantity="many">Quem não está nos seus contatos paga %1$s Telegram Stars por mensagem, conforme definido em outro app.</item>
         <item quantity="other">Quem não está nos seus contatos paga %1$s Telegram Stars por mensagem, conforme definido em outro app.</item>
     </plurals>
     <string name="settings_privacy_read_time">Mostrar meu horário de leitura</string>
@@ -410,10 +416,12 @@
     <string name="settings_privacy_never_allowed">Nunca permitido</string>
     <plurals name="settings_privacy_user_count">
         <item quantity="one">%1$s usuário</item>
+        <item quantity="many">%1$s usuários</item>
         <item quantity="other">%1$s usuários</item>
     </plurals>
     <plurals name="settings_privacy_group_count">
         <item quantity="one">membros de %1$s grupo</item>
+        <item quantity="many">membros de %1$s grupos</item>
         <item quantity="other">membros de %1$s grupos</item>
     </plurals>
     <string name="settings_privacy_premium_users">Assinantes do Telegram Premium</string>
@@ -423,6 +431,7 @@
     <string name="settings_blocked_users_empty_body">Usuários e chats bloqueados não podem enviar mensagens para você nem ver quando você está online.</string>
     <plurals name="settings_blocked_users_header">
         <item quantity="one">%1$s usuário ou chat bloqueado</item>
+        <item quantity="many">%1$s usuários e chats bloqueados</item>
         <item quantity="other">%1$s usuários e chats bloqueados</item>
     </plurals>
     <string name="settings_unblock">Desbloquear %1$s</string>
@@ -454,18 +463,22 @@
     <string name="settings_session_swipe_end">Encerrar sessão</string>
     <plurals name="settings_sessions_ttl_days">
         <item quantity="one">%1$d dia</item>
+        <item quantity="many">%1$d dias</item>
         <item quantity="other">%1$d dias</item>
     </plurals>
     <plurals name="settings_sessions_ttl_months">
         <item quantity="one">%1$d mês</item>
+        <item quantity="many">%1$d meses</item>
         <item quantity="other">%1$d meses</item>
     </plurals>
     <plurals name="settings_sessions_ttl_weeks">
         <item quantity="one">%1$d semana</item>
+        <item quantity="many">%1$d semanas</item>
         <item quantity="other">%1$d semanas</item>
     </plurals>
     <plurals name="settings_sessions_ttl_years">
         <item quantity="one">%1$d ano</item>
+        <item quantity="many">%1$d anos</item>
         <item quantity="other">%1$d anos</item>
     </plurals>
     <string name="settings_terminate_session_dialog_title">Encerrar esta sessão?</string>
@@ -496,6 +509,7 @@
     <string name="settings_licenses_loading">Carregando licenças</string>
     <plurals name="settings_licenses_header">
         <item quantity="one">%1$s biblioteca</item>
+        <item quantity="many">%1$s bibliotecas</item>
         <item quantity="other">%1$s bibliotecas</item>
     </plurals>
     <string name="settings_licenses_library_summary">%1$s · %2$s</string>
@@ -522,10 +536,12 @@
     <string name="settings_profile_counter">%1$d/%2$d</string>
     <plurals name="settings_profile_counter_description">
         <item quantity="one">%1$d de %2$d caractere</item>
+        <item quantity="many">%1$d de %2$d caracteres</item>
         <item quantity="other">%1$d de %2$d caracteres</item>
     </plurals>
     <plurals name="settings_profile_too_long">
         <item quantity="one">Use no máximo %d caractere.</item>
+        <item quantity="many">Use no máximo %d caracteres.</item>
         <item quantity="other">Use no máximo %d caracteres.</item>
     </plurals>
     <string name="settings_section_profile_username">Nome de usuário</string>
@@ -541,10 +557,12 @@
     <string name="settings_profile_username_removed">Seu nome de usuário será removido.</string>
     <plurals name="settings_profile_username_too_short">
         <item quantity="one">Um nome de usuário precisa ter pelo menos %d caractere.</item>
+        <item quantity="many">Um nome de usuário precisa ter pelo menos %d caracteres.</item>
         <item quantity="other">Um nome de usuário precisa ter pelo menos %d caracteres.</item>
     </plurals>
     <plurals name="settings_profile_username_too_long">
         <item quantity="one">Um nome de usuário pode ter no máximo %d caractere.</item>
+        <item quantity="many">Um nome de usuário pode ter no máximo %d caracteres.</item>
         <item quantity="other">Um nome de usuário pode ter no máximo %d caracteres.</item>
     </plurals>
     <string name="settings_profile_username_invalid_character">Use apenas a–z, 0–9 e sublinhados.</string>
@@ -641,6 +659,7 @@
     <string name="settings_exceptions_loading">Carregando exceções</string>
     <plurals name="settings_exceptions_header">
         <item quantity="one">%1$s conversa</item>
+        <item quantity="many">%1$s conversas</item>
         <item quantity="other">%1$s conversas</item>
     </plurals>
     <string name="settings_exceptions_empty_title">Nenhuma exceção</string>
@@ -653,10 +672,12 @@
     <string name="settings_exception_changing">Alterando as notificações de %1$s</string>
     <plurals name="settings_mute_for_hours">
         <item quantity="one">Silenciar por %d hora</item>
+        <item quantity="many">Silenciar por %d horas</item>
         <item quantity="other">Silenciar por %d horas</item>
     </plurals>
     <plurals name="settings_mute_for_days">
         <item quantity="one">Silenciar por %d dia</item>
+        <item quantity="many">Silenciar por %d dias</item>
         <item quantity="other">Silenciar por %d dias</item>
     </plurals>
     <string name="settings_mute_forever">Silenciar para sempre</string>
@@ -711,6 +732,7 @@
     <string name="settings_passcode_wait">Muitas tentativas. Tente novamente em %1$s.</string>
     <plurals name="settings_passcode_digits_entered">
         <item quantity="one">%1$d dígito inserido</item>
+        <item quantity="many">%1$d dígitos inseridos</item>
         <item quantity="other">%1$d dígitos inseridos</item>
     </plurals>
     <string name="settings_passcode_no_digits">Nenhum dígito inserido</string>
@@ -732,6 +754,7 @@
     <string name="locked_chats_unlock_label">Desbloquear %1$s</string>
     <plurals name="locked_chats_unread">
         <item quantity="one">%d mensagem não lida</item>
+        <item quantity="many">%d mensagens não lidas</item>
         <item quantity="other">%d mensagens não lidas</item>
     </plurals>
     <string name="settings_locked_chats_summary">Mantenha as conversas protegidas pelo seu código de acesso</string>
@@ -764,10 +787,12 @@
     <string name="settings_my_qr_set_username">Definir nome de usuário</string>
     <plurals name="settings_my_qr_temporary_minutes">
         <item quantity="one">Sem um nome de usuário, este código funciona por mais %1$s minuto.</item>
+        <item quantity="many">Sem um nome de usuário, este código funciona por mais %1$s minutos.</item>
         <item quantity="other">Sem um nome de usuário, este código funciona por mais %1$s minutos.</item>
     </plurals>
     <plurals name="settings_my_qr_temporary_hours">
         <item quantity="one">Sem um nome de usuário, este código funciona por mais %1$s hora.</item>
+        <item quantity="many">Sem um nome de usuário, este código funciona por mais %1$s horas.</item>
         <item quantity="other">Sem um nome de usuário, este código funciona por mais %1$s horas.</item>
     </plurals>
     <string name="settings_login_email">E-mail de login</string>
@@ -793,6 +818,7 @@
     <string name="settings_auto_delete_month">1 mês</string>
     <plurals name="settings_auto_delete_days">
         <item quantity="one">%s dia</item>
+        <item quantity="many">%s dias</item>
         <item quantity="other">%s dias</item>
     </plurals>
     <string name="settings_account_flow_busy">Aguardando o Telegram</string>
@@ -824,10 +850,12 @@
     <string name="settings_delete_account_ttl_footer">Se você não ficar online pelo menos uma vez nesse período, o Telegram excluirá sua conta e tudo o que há nela.</string>
     <plurals name="settings_delete_account_ttl_months">
         <item quantity="one">%1$s mês</item>
+        <item quantity="many">%1$s meses</item>
         <item quantity="other">%1$s meses</item>
     </plurals>
     <plurals name="settings_delete_account_ttl_days">
         <item quantity="one">%1$s dia</item>
+        <item quantity="many">%1$s dias</item>
         <item quantity="other">%1$s dias</item>
     </plurals>
     <string name="settings_delete_account_section_now">Excluir agora</string>
@@ -856,6 +884,7 @@
     <string name="settings_chat_folders_move_down">Mover para baixo</string>
     <plurals name="settings_chat_folders_chat_count">
         <item quantity="one">%1$s conversa</item>
+        <item quantity="many">%1$s conversas</item>
         <item quantity="other">%1$s conversas</item>
     </plurals>
     <string name="settings_chat_folders_type_contacts">Contatos</string>
@@ -907,6 +936,7 @@
     <string name="folder_invite_text_added">Você está em todas as conversas desta pasta.</string>
     <plurals name="folder_invite_new_chats">
         <item quantity="one">%1$d conversa para entrar</item>
+        <item quantity="many">%1$d conversas para entrar</item>
         <item quantity="other">%1$d conversas para entrar</item>
     </plurals>
     <string name="folder_invite_joined_chats">Conversas das quais você participa</string>
@@ -941,16 +971,19 @@
     <string name="settings_stickers_trending_summary">Conjuntos populares no Telegram</string>
     <plurals name="settings_stickers_trending_new">
         <item quantity="one">%1$s novo conjunto</item>
+        <item quantity="many">%1$s novos conjuntos</item>
         <item quantity="other">%1$s novos conjuntos</item>
     </plurals>
     <string name="settings_stickers_archived">Figurinhas arquivadas</string>
     <string name="settings_stickers_archived_summary">Nenhum pacote arquivado</string>
     <plurals name="settings_stickers_set_count">
         <item quantity="one">%1$s pacote</item>
+        <item quantity="many">%1$s pacotes</item>
         <item quantity="other">%1$s pacotes</item>
     </plurals>
     <plurals name="settings_stickers_sticker_count">
         <item quantity="one">%1$s figurinha</item>
+        <item quantity="many">%1$s figurinhas</item>
         <item quantity="other">%1$s figurinhas</item>
     </plurals>
     <string name="settings_stickers_section_yours">Seus pacotes de figurinhas</string>
@@ -1006,6 +1039,7 @@
     <string name="settings_emoji_archived">Emojis arquivados</string>
     <plurals name="settings_emoji_count">
         <item quantity="one">%1$s emoji</item>
+        <item quantity="many">%1$s emojis</item>
         <item quantity="other">%1$s emojis</item>
     </plurals>
     <string name="settings_emoji_section_yours">Seus pacotes de emoji</string>
@@ -1062,10 +1096,12 @@
     <string name="settings_proxy_paste_none">Não há links de proxy na área de transferência</string>
     <plurals name="settings_proxy_pasted">
         <item quantity="one">%1$d proxy adicionado</item>
+        <item quantity="many">%1$d proxies adicionados</item>
         <item quantity="other">%1$d proxies adicionados</item>
     </plurals>
     <plurals name="settings_proxy_pasted_known">
         <item quantity="one">%1$d já estava na sua lista</item>
+        <item quantity="many">%1$d já estavam na sua lista</item>
         <item quantity="other">%1$d já estavam na sua lista</item>
     </plurals>
     <string name="settings_proxy_pasted_both">%1$s · %2$s</string>
@@ -1228,6 +1264,7 @@
     <string name="settings_passkeys_off">Desativado</string>
     <plurals name="settings_passkeys_on">
         <item quantity="one">Ativado · %1$s chave de acesso</item>
+        <item quantity="many">Ativado · %1$s chaves de acesso</item>
         <item quantity="other">Ativado · %1$s chaves de acesso</item>
     </plurals>
     <string name="settings_section_passkeys">Suas chaves de acesso</string>
@@ -1297,6 +1334,7 @@
     <string name="settings_cleanup_months">Não abertas há</string>
     <plurals name="settings_cleanup_months_choice">
         <item quantity="one">%d mês</item>
+        <item quantity="many">%d meses</item>
         <item quantity="other">%d meses</item>
     </plurals>
     <string name="settings_cleanup_suggestion">Sugerida</string>
@@ -1304,6 +1342,7 @@
     <string name="settings_cleanup_not_opened_since">Não aberta desde %1$s</string>
     <plurals name="settings_cleanup_remaining">
         <item quantity="one">mais %d depois desta</item>
+        <item quantity="many">mais %d depois desta</item>
         <item quantity="other">mais %d depois desta</item>
     </plurals>
     <string name="settings_cleanup_mute">Silenciar</string>
@@ -1326,6 +1365,7 @@
     <string name="settings_unanswered_after_summary">Quanto tempo uma conversa privada espera sua resposta antes de aparecer ali</string>
     <plurals name="settings_unanswered_days">
         <item quantity="one">%d dia</item>
+        <item quantity="many">%d dias</item>
         <item quantity="other">%d dias</item>
     </plurals>
     <string name="settings_compact_chat_list">Lista compacta de conversas</string>
@@ -1399,6 +1439,7 @@
     <string name="settings_snippets_move_down">Mover para baixo</string>
     <plurals name="settings_snippets_footer">
         <item quantity="one">Digite / e um nome no campo de mensagem para inserir o texto; nada será enviado até você tocar em Enviar. Até %1$d snippet fica neste dispositivo.</item>
+        <item quantity="many">Digite / e um nome no campo de mensagem para inserir o texto; nada será enviado até você tocar em Enviar. Até %1$d snippets ficam neste dispositivo.</item>
         <item quantity="other">Digite / e um nome no campo de mensagem para inserir o texto; nada será enviado até você tocar em Enviar. Até %1$d snippets ficam neste dispositivo.</item>
     </plurals>
     <string name="shown_first_title">Conversas exibidas primeiro</string>
@@ -1409,10 +1450,12 @@
     <string name="shown_first_remove_label">Remover %1$s</string>
     <plurals name="shown_first_footer">
         <item quantity="one">Até %1$d conversa aparece primeiro ao encaminhar ou compartilhar, logo depois de Mensagens Salvas, nesta ordem. Elas ficam neste dispositivo.</item>
+        <item quantity="many">Até %1$d conversas aparecem primeiro ao encaminhar ou compartilhar, logo depois de Mensagens Salvas, nesta ordem. Elas ficam neste dispositivo.</item>
         <item quantity="other">Até %1$d conversas aparecem primeiro ao encaminhar ou compartilhar, logo depois de Mensagens Salvas, nesta ordem. Elas ficam neste dispositivo.</item>
     </plurals>
     <plurals name="shown_first_picker_title">
         <item quantity="one">Escolha até %1$d conversa</item>
+        <item quantity="many">Escolha até %1$d conversas</item>
         <item quantity="other">Escolha até %1$d conversas</item>
     </plurals>
     <string name="settings_leave_demo">Sair da demonstração</string>
@@ -1430,6 +1473,7 @@
     <string name="settings_reminders_summary">Mensagens para consultar depois</string>
     <plurals name="settings_reminders_upcoming">
         <item quantity="one">%1$s próximos</item>
+        <item quantity="many">%1$s próximos</item>
         <item quantity="other">%1$s próximos</item>
     </plurals>
     <string name="reminders_title">Lembretes</string>
@@ -1456,6 +1500,7 @@
     <string name="settings_home_devices_summary">Sessões conectadas à sua conta</string>
     <plurals name="settings_home_devices_count">
         <item quantity="one">%1$s sessão ativa</item>
+        <item quantity="many">%1$s sessões ativas</item>
         <item quantity="other">%1$s sessões ativas</item>
     </plurals>
     <string name="settings_home_qr_code">Código QR</string>
@@ -1486,6 +1531,7 @@
     <string name="settings_new_sticker_set_next">Avançar</string>
     <plurals name="settings_new_sticker_set_step_stickers">
         <item quantity="one">Etapa 2 de 2 · %1$s figurinha</item>
+        <item quantity="many">Etapa 2 de 2 · %1$s figurinhas</item>
         <item quantity="other">Etapa 2 de 2 · %1$s figurinhas</item>
     </plurals>
     <string name="settings_new_sticker_set_stickers_text">Toque em uma figurinha para mudar o emoji. Toque e segure para movê-la ou removê-la.</string>
@@ -1501,6 +1547,7 @@
     <string name="settings_new_sticker_set_published_title">%1$s já está disponível</string>
     <plurals name="settings_new_sticker_set_published_text">
         <item quantity="one">%1$s figurinha · %2$s</item>
+        <item quantity="many">%1$s figurinhas · %2$s</item>
         <item quantity="other">%1$s figurinhas · %2$s</item>
     </plurals>
     <string name="settings_new_sticker_set_share">Compartilhar link</string>
@@ -1577,10 +1624,12 @@
     <string name="settings_focus_weekends">Fins de semana</string>
     <plurals name="settings_focus_folders">
         <item quantity="one">%d pasta</item>
+        <item quantity="many">%d pastas</item>
         <item quantity="other">%d pastas</item>
     </plurals>
     <plurals name="settings_focus_chats">
         <item quantity="one">%d conversa</item>
+        <item quantity="many">%d conversas</item>
         <item quantity="other">%d conversas</item>
     </plurals>
     <string name="settings_focus_calls_from_contacts">chamadas de contatos</string>
@@ -1637,11 +1686,13 @@
     <string name="settings_keyword_alerts_add">Adicionar</string>
     <plurals name="settings_keyword_alerts_full">
         <item quantity="one">Você pode manter até %1$d palavra. Remova-a para adicionar outra.</item>
+        <item quantity="many">Você pode manter até %1$d palavras. Remova uma para adicionar outra.</item>
         <item quantity="other">Você pode manter até %1$d palavras. Remova uma para adicionar outra.</item>
     </plurals>
     <string name="settings_keyword_alerts_remove">%1$s, remover</string>
     <plurals name="settings_keyword_alerts_remove_matches">
         <item quantity="one">%1$s, %2$d ocorrência, remover</item>
+        <item quantity="many">%1$s, %2$d ocorrências, remover</item>
         <item quantity="other">%1$s, %2$d ocorrências, remover</item>
     </plurals>
     <string name="settings_keyword_alerts_matching">Detecta palavras inteiras, sem diferenciar maiúsculas de minúsculas e com ou sem acentos. Os números mostram as ocorrências desta semana que você ainda não leu, contadas neste celular.</string>
@@ -1711,18 +1762,22 @@
     <string name="backup_restore_confirm">Restaurar</string>
     <plurals name="backup_restore_bookmarks">
         <item quantity="one">%d favorito</item>
+        <item quantity="many">%d favoritos</item>
         <item quantity="other">%d favoritos</item>
     </plurals>
     <plurals name="backup_restore_reminders">
         <item quantity="one">%d lembrete</item>
+        <item quantity="many">%d lembretes</item>
         <item quantity="other">%d lembretes</item>
     </plurals>
     <plurals name="backup_restore_keyword_hits">
         <item quantity="one">%d alerta de palavra-chave</item>
+        <item quantity="many">%d alertas de palavras-chave</item>
         <item quantity="other">%d alertas de palavras-chave</item>
     </plurals>
     <plurals name="backup_restore_snippets">
         <item quantity="one">%d trecho</item>
+        <item quantity="many">%d trechos</item>
         <item quantity="other">%d trechos</item>
     </plurals>
     <string name="backup_restored">Restaurado</string>
