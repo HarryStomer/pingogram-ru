@@ -58,6 +58,7 @@ so keep headings exactly in the form `## [X.Y.Z] - YYYY-MM-DD`.
   icons now do.
 - Where you choose chats in Settings, a picked chat's row changes shape and color smoothly, and chats fade in as you
   scroll and slide as you search.
+- A message changes smoothly to its translation or summary, and back to its own text.
 
 ### Fixed
 
