@@ -97,6 +97,8 @@ so keep headings exactly in the form `## [X.Y.Z] - YYYY-MM-DD`.
   privacy and notification exceptions, "Chats shown first" and blocked users, nor where you choose chats for them.
 - A photo of yours set as the wallpaper, for one chat or for all of them, shows as soon as it is set; before, only the
   colors changed until you restarted the app.
+- Scrolling a chat no longer closes the app now and then, when a message on screen changes at that very moment, such as
+  a sticker that starts to move.
 
 ## [2.8.0] - 2026-12-19
 
