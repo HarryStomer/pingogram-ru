@@ -7,11 +7,13 @@ import dev.kyralabs.pingogram.core.data.di.AccountScoped
 import dev.kyralabs.pingogram.core.data.mapper.toReactionType
 import dev.kyralabs.pingogram.core.data.mapper.toSticker
 import dev.kyralabs.pingogram.core.data.mapper.toTdFormattedText
+import dev.kyralabs.pingogram.core.data.mapper.toTdLinkPreviewOptions
 import dev.kyralabs.pingogram.core.data.mapper.toTdReactionType
 import dev.kyralabs.pingogram.core.domain.model.AvailableReactions
 import dev.kyralabs.pingogram.core.domain.model.ChatReportResult
 import dev.kyralabs.pingogram.core.domain.model.FormattedText
 import dev.kyralabs.pingogram.core.domain.model.ForwardOptions
+import dev.kyralabs.pingogram.core.domain.model.LinkPreviewOptions
 import dev.kyralabs.pingogram.core.domain.model.MessageLink
 import dev.kyralabs.pingogram.core.domain.model.MessageProperties
 import dev.kyralabs.pingogram.core.domain.model.ReactionType
@@ -45,7 +47,11 @@ class TdlibMessageActionRepository
         private val client: TdlibClient,
         // Null where texts go as written; the app always has one.
         private val outgoingLinks: OutgoingLinkCleaner? = null,
+        // Null where no chat is a secret one; the app always has one.
+        private val linkPreviews: SecretChatLinkPreviews? = null,
     ) : MessageActionRepository {
+        private val editedPreviews = EditedLinkPreview(client)
+
         override suspend fun properties(
             chatId: Long,
             messageId: Long,
@@ -130,15 +136,19 @@ class TdlibMessageActionRepository
         }
 
         /**
-         * `editMessageText` with an `inputMessageText` and TDLib's default link preview; nothing to do with drafts. The
-         * text loses its links' tracking as a sent one does ([OutgoingLinkCleaner]).
+         * `editMessageText` with an `inputMessageText` that carries the message's own link preview options
+         * ([linkPreview]) while the link they are about is still in [text] ([EditedLinkPreview]); null ones would
+         * bring back a preview its sender removed. The text loses its links' tracking as a sent one does.
          */
         override suspend fun editText(
             chatId: Long,
             messageId: Long,
             text: FormattedText,
+            linkPreview: LinkPreviewOptions?,
         ): Outcome<Unit> {
-            val content = TdApi.InputMessageText(text.cleaned().toTdFormattedText(), null, false)
+            val kept = linkPreview?.let { editedPreviews.optionsFor(chatId, messageId, text, it) }
+            val options = kept?.let { outgoingLinks?.clean(it) ?: it }?.toTdLinkPreviewOptions()
+            val content = TdApi.InputMessageText(text.cleaned().toTdFormattedText(), options, false)
             return client.request(TdApi.EditMessageText(chatId, messageId, null, content)).map {}
         }
 
@@ -211,8 +221,9 @@ class TdlibMessageActionRepository
 
         /**
          * The comment as `sendMessage` of an `inputMessageText` that keeps the target chat's draft (`clear_draft`
-         * false: the user wrote the comment in the forward sheet, not in that chat), then `forwardMessages` of the
-         * messages in increasing order, as td_api.tl requires, to the chat itself (no topic), sent now with a sound.
+         * false: the user wrote the comment in the forward sheet, not in that chat) and makes no link preview in a
+         * secret chat unless allowed ([SecretChatLinkPreviews]), then `forwardMessages` of the messages in increasing
+         * order, as td_api.tl requires, to the chat itself (no topic), sent now with a sound.
          * TDLib answers with null for each message it does not forward.
          */
         override suspend fun forward(
@@ -223,7 +234,8 @@ class TdlibMessageActionRepository
             options: ForwardOptions,
         ): Outcome<Unit> {
             if (comment != null) {
-                val content = TdApi.InputMessageText(comment.toTdFormattedText(), null, false)
+                val preview = linkPreviews?.optionsFor(toChatId)
+                val content = TdApi.InputMessageText(comment.toTdFormattedText(), preview, false)
                 val sent = client.request(TdApi.SendMessage(toChatId, null, null, NOW, null, content))
                 if (sent is Outcome.Failure) return sent
             }
