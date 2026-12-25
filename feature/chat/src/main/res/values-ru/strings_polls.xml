@@ -1,3 +1,66 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+<string name="poll_vote">Проголосовать</string>
+<string name="poll_view_votes">Посмотреть голоса</string>
+<string name="poll_vote_for">Проголосовать за вариант «%1$s»</string>
+<string name="poll_check">Выбрать «%1$s»</string>
+<string name="poll_uncheck">Снять выбор с «%1$s»</string>
+<plurals name="poll_option_share">
+<item quantity="one">%1$d%%, %2$s голос</item><item quantity="few">%1$d%%, %2$s голоса</item><item quantity="many">%1$d%%, %2$s голосов</item><item quantity="other">%1$d%%, %2$s голоса</item>
+</plurals>
+<string name="poll_option_checked">выбрано</string>
+<string name="poll_option_sending">отправка вашего голоса</string>
+<string name="poll_restricted_members">Голосовать могут только участники и подписчики</string>
+<string name="poll_restricted_country">Голосование недоступно в вашей стране или регионе</string>
+<string name="poll_restricted_scheduled">Голосование начнётся после отправки сообщения</string>
+<string name="poll_restricted_other">Вы не можете голосовать в этом опросе</string>
+<string name="poll_explanation">Пояснение</string>
+<string name="message_action_retract_vote">Отменить голос</string>
+<string name="message_action_stop_poll">Завершить опрос</string>
+<string name="message_action_poll_statistics">Статистика</string>
+<string name="poll_stop_title">Завершить опрос?</string>
+<string name="poll_stop_text">Голосовать больше никто не сможет, а все участники увидят итоговые результаты. Возобновить опрос нельзя.</string>
+<string name="poll_stop_confirm">Завершить опрос</string>
+<string name="poll_stop_cancel">Отмена</string>
+<string name="poll_voters_title">Голоса</string>
+<string name="poll_voters_more">Показать ещё</string>
+<string name="poll_voters_error">Не удалось загрузить голоса</string>
+<string name="poll_voters_retry">Повторить</string>
+<string name="content_poll_kicker">%1$s · %2$s</string>
+<string name="content_poll_kind">Опрос</string>
+<string name="content_quiz_kind">Викторина</string>
+<string name="content_poll_tag_closed">Завершён</string>
+<string name="content_poll_tag_multiple">Несколько ответов</string>
+<string name="content_poll_tag_anonymous">Анонимный</string>
+<string name="content_poll_tag_public">Публичный</string>
+<plurals name="content_quiz_tag_correct">
+<item quantity="one">%1$d правильный ответ</item><item quantity="few">%1$d правильных ответа</item><item quantity="many">%1$d правильных ответов</item><item quantity="other">%1$d правильного ответа</item>
+</plurals>
+<plurals name="poll_ends_in_minutes">
+<item quantity="one">Завершится через %1$d мин</item><item quantity="few">Завершится через %1$d мин</item><item quantity="many">Завершится через %1$d мин</item><item quantity="other">Завершится через %1$d мин</item>
+</plurals>
+<plurals name="poll_ends_in_hours">
+<item quantity="one">Завершится через %1$d ч</item><item quantity="few">Завершится через %1$d ч</item><item quantity="many">Завершится через %1$d ч</item><item quantity="other">Завершится через %1$d ч</item>
+</plurals>
+<plurals name="poll_ends_in_days">
+<item quantity="one">Завершится через %1$d день</item><item quantity="few">Завершится через %1$d дня</item><item quantity="many">Завершится через %1$d дней</item><item quantity="other">Завершится через %1$d дня</item>
+</plurals>
+<string name="poll_results_hidden">Результаты скрыты до окончания опроса</string>
+<string name="content_quiz_your_correct">Ваш ответ · правильно</string>
+<string name="content_quiz_your_wrong">Ваш ответ · неправильно</string>
+<string name="content_quiz_missed">Правильно · пропущено</string>
+<string name="content_quiz_score">Правильных ответов: %1$d из %2$d</string>
+<string name="poll_open_photo">Открыть фотографию опроса</string>
+<string name="poll_open_link">Открыть ссылку %1$s</string>
+<string name="poll_link_named">ссылка: %1$s</string>
+<string name="poll_new_option">Новый вариант</string>
+<string name="poll_add_option_confirm">Добавить вариант</string>
+<string name="poll_add_option_cancel">Отменить добавление варианта</string>
+<string name="poll_voters">Кто может голосовать</string>
+<string name="poll_voters_everyone">Все</string>
+<string name="poll_voters_subscribers">Только подписчики</string>
+<string name="poll_voters_countries">Только в некоторых странах</string>
+<string name="poll_country_add">Добавить страну</string>
+<string name="poll_country_remove">Удалить %1$s</string>
+<string name="poll_country_none">Выберите хотя бы одну страну или регион.</string>
 </resources>
