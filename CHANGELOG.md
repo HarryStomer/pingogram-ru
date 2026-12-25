@@ -71,6 +71,8 @@ so keep headings exactly in the form `## [X.Y.Z] - YYYY-MM-DD`.
 
 ### Fixed
 
+- A message a group in slow mode refused because it did not come alone says so ("Not sent · Slow mode allows one
+  message at a time") rather than just "Not sent".
 - Screen readers no longer offer "Send again" on a failed message that can't be sent again.
 - Forwarding or sharing into a group in slow mode no longer ends in "Not sent": before anything is sent, the sheet
   says which group can't take it and why (one message at a time, or how long to wait), and keeps your picks.
