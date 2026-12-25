@@ -1,3 +1,160 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="chat_list_title">Чаты</string>
+    <plurals name="chat_list_status_unread">
+        <item quantity="one">%d непрочитанный чат</item>
+        <item quantity="few">%d непрочитанных чата</item>
+        <item quantity="many">%d непрочитанных чатов</item>
+        <item quantity="other">%d непрочитанного чата</item>
+    </plurals>
+    <plurals name="chat_list_status_mentions">
+        <item quantity="one">%d упоминание</item>
+        <item quantity="few">%d упоминания</item>
+        <item quantity="many">%d упоминаний</item>
+        <item quantity="other">%d упоминания</item>
+    </plurals>
+    <string name="chat_list_pinned">Закреплённые</string>
+    <string name="chat_list_search">Поиск</string>
+    <string name="chat_list_your_profile">Ваш профиль</string>
+    <string name="chat_list_proxy_on">Прокси включён</string>
+    <string name="chat_list_proxy_open">Открыть настройки прокси</string>
+    <string name="chat_list_waiting_for_network">Ожидание сети…</string>
+    <string name="chat_list_connecting_to_proxy">Подключение к прокси…</string>
+    <string name="chat_list_connecting">Подключение…</string>
+    <string name="chat_list_updating">Обновление…</string>
+    <string name="chat_list_connected">Подключено</string>
+    <string name="chat_list_loading">Загрузка чатов</string>
+    <string name="chat_list_all_chats">Все чаты</string>
+    <string name="chat_list_keyword_alerts">Уведомления по ключевым словам</string>
+    <string name="chat_list_a11y_keyword">Ключевое слово: %1$s</string>
+    <string name="chat_list_empty_title">Пока нет чатов</string>
+    <string name="chat_list_empty_body">Когда вы начнёте переписку или вступите в группу, она появится здесь.</string>
+    <string name="chat_list_folder_empty_title">В этой папке пока нет чатов</string>
+    <string name="chat_list_folder_empty_body">Здесь отображаются чаты, добавленные в эту папку.</string>
+    <string name="chat_list_error_title">Не удалось загрузить чаты</string>
+    <string name="chat_list_retry">Повторить</string>
+    <string name="chat_list_sender">%1$s:</string>
+    <string name="chat_list_a11y_sender_text">%1$s %2$s</string>
+    <string name="chat_list_draft">Черновик:</string>
+    <string name="chat_list_badge_scam">Мошенничество</string>
+    <string name="chat_list_badge_fake">Подделка</string>
+    <string name="chat_list_unread_count">%1$d</string>
+    <string name="chat_list_unread_overflow">%1$d+</string>
+    <string name="chat_list_a11y_verified">Подтверждён</string>
+    <string name="chat_list_a11y_secret">Секретный чат</string>
+    <string name="chat_list_a11y_online">В сети</string>
+    <string name="chat_list_a11y_muted">Без уведомлений</string>
+    <string name="chat_list_a11y_pinned">Закреплён</string>
+    <string name="chat_list_a11y_pending">Отправляется</string>
+    <string name="chat_list_a11y_failed">Не отправлено</string>
+    <string name="chat_list_a11y_sent">Отправлено</string>
+    <string name="chat_list_a11y_read">Прочитано</string>
+    <string name="chat_list_a11y_marked_unread">Отмечено как непрочитанное</string>
+    <string name="chat_list_a11y_mention">Непрочитанное упоминание</string>
+    <string name="chat_list_a11y_reaction">Непрочитанная реакция</string>
+    <plurals name="chat_list_a11y_unread">
+        <item quantity="one">%d непрочитанное сообщение</item>
+        <item quantity="few">%d непрочитанных сообщения</item>
+        <item quantity="many">%d непрочитанных сообщений</item>
+        <item quantity="other">%d непрочитанного сообщения</item>
+    </plurals>
+    <string name="chat_list_a11y_topics">Темы: %1$s</string>
+    <string name="chat_list_open_topic">Открыть %1$s</string>
+    <plurals name="chat_list_a11y_unread_topics">
+        <item quantity="one">%d тема с непрочитанными сообщениями</item>
+        <item quantity="few">%d темы с непрочитанными сообщениями</item>
+        <item quantity="many">%d тем с непрочитанными сообщениями</item>
+        <item quantity="other">%d темы с непрочитанными сообщениями</item>
+    </plurals>
+    <plurals name="chat_list_a11y_unread_community_chats">
+        <item quantity="one">%d чат с непрочитанными сообщениями</item>
+        <item quantity="few">%d чата с непрочитанными сообщениями</item>
+        <item quantity="many">%d чатов с непрочитанными сообщениями</item>
+        <item quantity="other">%d чата с непрочитанными сообщениями</item>
+    </plurals>
+    <string name="chat_list_a11y_tab">%1$s, %2$s</string>
+    <plurals name="chat_list_a11y_unread_chats">
+        <item quantity="one">%d непрочитанный чат</item>
+        <item quantity="few">%d непрочитанных чата</item>
+        <item quantity="many">%d непрочитанных чатов</item>
+        <item quantity="other">%d непрочитанного чата</item>
+    </plurals>
+    <plurals name="chat_list_community_chats">
+        <item quantity="one">Сообщество · %s чат, в котором вы состоите</item>
+        <item quantity="few">Сообщество · %s чата, в которых вы состоите</item>
+        <item quantity="many">Сообщество · %s чатов, в которых вы состоите</item>
+        <item quantity="other">Сообщество · %s чата, в которых вы состоите</item>
+    </plurals>
+    <plurals name="chat_list_community_chats_muted">
+        <item quantity="one">Сообщество · %s чат · без уведомлений</item>
+        <item quantity="few">Сообщество · %s чата · без уведомлений</item>
+        <item quantity="many">Сообщество · %s чатов · без уведомлений</item>
+        <item quantity="other">Сообщество · %s чата · без уведомлений</item>
+    </plurals>
+    <string name="chat_list_community_expanded">Развёрнуто</string>
+    <string name="chat_list_community_collapsed">Свёрнуто</string>
+    <string name="chat_list_community_menu">Открыть меню сообщества</string>
+    <string name="chat_list_community_separately">Показывать чаты отдельно</string>
+    <string name="chat_list_action_mark_read">Отметить как прочитанное</string>
+    <string name="chat_list_action_mark_unread">Отметить как непрочитанное</string>
+    <string name="chat_list_action_archive">В архив</string>
+    <string name="chat_list_action_unarchive">Из архива</string>
+    <string name="chat_list_action_pin">Закрепить</string>
+    <string name="chat_list_action_unpin">Открепить</string>
+    <string name="chat_list_action_mute">Отключить уведомления</string>
+    <string name="chat_list_action_unmute">Включить уведомления</string>
+    <string name="chat_list_action_delete">Удалить</string>
+    <string name="chat_list_swipe_read">Прочитано</string>
+    <string name="chat_list_swipe_unread">Не прочитано</string>
+    <string name="chat_list_archived_one">Чат перемещён в архив</string>
+    <plurals name="chat_list_archived_many">
+        <item quantity="one">%d чат перемещён в архив</item>
+        <item quantity="few">%d чата перемещено в архив</item>
+        <item quantity="many">%d чатов перемещено в архив</item>
+        <item quantity="other">%d чата перемещено в архив</item>
+    </plurals>
+    <string name="chat_list_undo">Отменить</string>
+    <string name="chat_list_action_add_to_folder">Добавить в папку</string>
+    <string name="chat_list_folder_done">Уже в этой папке</string>
+    <string name="chat_list_folder_full">В папке больше нет места</string>
+    <string name="chat_list_folder_added_one">Чат добавлен в папку «%1$s»</string>
+    <plurals name="chat_list_folder_added_many">
+        <item quantity="one">В папку «%2$s» добавлен %1$d чат</item>
+        <item quantity="few">В папку «%2$s» добавлено %1$d чата</item>
+        <item quantity="many">В папку «%2$s» добавлено %1$d чатов</item>
+        <item quantity="other">В папку «%2$s» добавлено %1$d чата</item>
+    </plurals>
+    <plurals name="chat_list_folder_added_some">
+        <item quantity="one">В папку «%3$s» добавлен %1$d из %2$d чата. %4$s</item>
+        <item quantity="few">В папку «%3$s» добавлено %1$d из %2$d чатов. %4$s</item>
+        <item quantity="many">В папку «%3$s» добавлено %1$d из %2$d чатов. %4$s</item>
+        <item quantity="other">В папку «%3$s» добавлено %1$d из %2$d чата. %4$s</item>
+    </plurals>
+    <plurals name="chat_list_selected">
+        <item quantity="one">Выбран %d чат</item>
+        <item quantity="few">Выбрано %d чата</item>
+        <item quantity="many">Выбрано %d чатов</item>
+        <item quantity="other">Выбрано %d чата</item>
+    </plurals>
+    <string name="chat_list_clear_selection">Снять выделение</string>
+    <string name="chat_list_select">Выбрать</string>
+    <string name="chat_list_archived_chats">Архивированные чаты</string>
+    <string name="chat_list_locked_chats">Заблокированные чаты</string>
+    <string name="chat_list_locked_chats_summary">Открыть с помощью код-пароля</string>
+    <plurals name="chat_list_archive_chat_count">
+        <item quantity="one">%d чат</item>
+        <item quantity="few">%d чата</item>
+        <item quantity="many">%d чатов</item>
+        <item quantity="other">%d чата</item>
+    </plurals>
+    <string name="chat_list_archive_back">Назад</string>
+    <string name="chat_list_archive_empty_title">В архиве пока нет чатов</string>
+    <string name="chat_list_archive_empty_body">Здесь находятся чаты, которые вы переместили в архив.</string>
+    <string name="chat_list_archive_row_menu">Показать параметры</string>
+    <string name="chat_list_archive_row_hide">Скрыть из списка чатов</string>
+    <string name="chat_list_archive_row_swipe_hide">Скрыть</string>
+    <string name="chat_list_archive_row_hidden">Архив скрыт. Откройте его с верхней панели.</string>
+    <string name="chat_list_edit_folder">Изменить папку</string>
+    <string name="chat_list_edit_folders">Изменить папки</string>
+    <string name="chat_list_mark_all_as_read">Отметить всё как прочитанное</string>
 </resources>
