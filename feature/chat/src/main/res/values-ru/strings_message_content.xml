@@ -1,3 +1,68 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+<string name="content_open">Открыть</string>
+<string name="content_duration_and_size">%1$s · %2$s</string>
+<string name="content_kind_and_details">%1$s, %2$s</string>
+<string name="content_live_label">LIVE</string>
+<string name="content_live_photo">Живое фото</string>
+<string name="content_progress_of">%1$s / %2$s</string>
+<string name="content_play">Воспроизвести</string>
+<string name="content_pause">Пауза</string>
+<string name="content_round_video_message">Кружок</string>
+<string name="content_playing">Воспроизводится</string>
+<string name="content_paused">Приостановлено</string>
+<string name="content_speed_value">%1$s×</string>
+<string name="content_speed">Скорость воспроизведения: %1$s×</string>
+<string name="content_speed_normal">Обычная скорость воспроизведения</string>
+<string name="content_change_speed">Изменить скорость</string>
+<string name="content_not_played">Ещё не воспроизводилось</string>
+<string name="content_download">Скачать</string>
+<string name="content_cancel_download">Отменить загрузку</string>
+<string name="content_pause_download">Приостановить загрузку</string>
+<string name="content_resume_download">Возобновить загрузку</string>
+<string name="content_progress_paused">%1$s / %2$s · Приостановлено</string>
+<string name="content_open_with">Открыть с помощью</string>
+<string name="content_no_app_for_file">Нет приложения, которое может открыть этот файл</string>
+<string name="content_file_unavailable">Этот файл недоступен</string>
+<string name="content_no_maps_app">На этом устройстве нет приложения для просмотра местоположения на карте</string>
+<string name="content_unsupported_body">Эта версия Pingogram пока не поддерживает отображение данного сообщения.</string>
+<string name="content_update_app">Обновить Pingogram</string>
+<string name="content_playback_failed">Не удалось воспроизвести</string>
+<plurals name="content_album_photos">
+<item quantity="one">%1$d фотография</item><item quantity="few">%1$d фотографии</item><item quantity="many">%1$d фотографий</item><item quantity="other">%1$d фотографии</item>
+</plurals>
+<plurals name="content_album_videos">
+<item quantity="one">%1$d видео</item><item quantity="few">%1$d видео</item><item quantity="many">%1$d видео</item><item quantity="other">%1$d видео</item>
+</plurals>
+<plurals name="content_album_media">
+<item quantity="one">%1$d фото или видео</item><item quantity="few">%1$d фото или видео</item><item quantity="many">%1$d фото или видео</item><item quantity="other">%1$d фото или видео</item>
+</plurals>
+<string name="content_size_bytes">%1$s Б</string>
+<string name="content_size_kilobytes">%1$s КБ</string>
+<string name="content_size_megabytes">%1$s МБ</string>
+<string name="content_size_gigabytes">%1$s ГБ</string>
+<string name="content_coordinates">%1$s, %2$s</string>
+<string name="content_latitude_north">%1$s° с. ш.</string>
+<string name="content_latitude_south">%1$s° ю. ш.</string>
+<string name="content_longitude_east">%1$s° в. д.</string>
+<string name="content_longitude_west">%1$s° з. д.</string>
+<string name="content_poll_anonymous">Анонимный опрос</string>
+<string name="content_poll_public">Публичный опрос</string>
+<string name="content_quiz_anonymous">Анонимная викторина</string>
+<string name="content_quiz_public">Публичная викторина</string>
+<string name="content_poll_closed">Итоговые результаты</string>
+<string name="content_poll_percentage">%1$d%%</string>
+<string name="content_poll_chosen">Ваш ответ</string>
+<string name="content_quiz_correct">Правильный ответ</string>
+<string name="content_quiz_wrong">Неправильный ответ</string>
+<string name="content_poll_no_votes">Пока нет голосов</string>
+<string name="content_quiz_no_answers">Пока нет ответов</string>
+<plurals name="content_poll_votes">
+<item quantity="one">%1$s голос</item><item quantity="few">%1$s голоса</item><item quantity="many">%1$s голосов</item><item quantity="other">%1$s голоса</item>
+</plurals>
+<plurals name="content_quiz_answers">
+<item quantity="one">%1$s ответ</item><item quantity="few">%1$s ответа</item><item quantity="many">%1$s ответов</item><item quantity="other">%1$s ответа</item>
+</plurals>
+<string name="message_action_sticker_set">Посмотреть набор стикеров</string>
+<string name="message_action_play_effect">Воспроизвести эффект</string>
 </resources>
