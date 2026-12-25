@@ -1,3 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="sponsored_label">Реклама</string>
+    <string name="sponsored_label_recommended">Рекомендуем</string>
+    <string name="sponsored_about">Об этой рекламе</string>
+    <string name="sponsored_about_recommended">Об этой рекомендации</string>
+    <string name="sponsored_about_text">Telegram показывает рекламные сообщения в некоторых каналах и ботах. Pingogram отображает их такими, какими их отправляет Telegram: приложение не выбирает и не изменяет рекламу.</string>
+    <string name="sponsored_advertiser">Рекламодатель</string>
+    <string name="sponsored_additional_info">Подробнее об этой рекламе</string>
+    <string name="sponsored_report">Пожаловаться на рекламу</string>
+    <string name="sponsored_report_back">Назад</string>
+    <string name="sponsored_reported">Спасибо, жалоба на рекламу отправлена</string>
+    <string name="sponsored_ads_hidden">Рекламные сообщения скрыты</string>
+    <string name="sponsored_premium_required">Скрывать рекламу могут только подписчики Telegram Premium</string>
+    <string name="sponsored_report_failed">Не удалось пожаловаться на рекламу</string>
+    <string name="sponsored_premium_note">Подписчики Telegram Premium могут отключить рекламные сообщения.</string>
+    <string name="sponsored_no_app">Нет приложения для открытия этой ссылки</string>
 </resources>
