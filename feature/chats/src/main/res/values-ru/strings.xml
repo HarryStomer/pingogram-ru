@@ -226,7 +226,6 @@
     <string name="search_remove_recent">Удалить «%1$s» из недавних запросов</string>
     <string name="search_open_app">Открыть</string>
     <string name="search_open_app_description">Открыть %1$s</string>
-    <string name="search_username" translatable="false">\@%1$s</string>
     <plurals name="search_members">
         <item quantity="one">%1$s участник</item>
         <item quantity="few">%1$s участника</item>
