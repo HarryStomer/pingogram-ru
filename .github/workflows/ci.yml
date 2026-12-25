@@ -128,7 +128,7 @@ jobs:
             **/build/test-results/**
           retention-days: 7
 
-  # The debug APK, beside the checks. The resulting APK of a fork's PR cannot log in, which is fine for CI.
+  # The debug APK, beside the checks. Push builds run only for the explicit [build-ru-apk] marker after localization review.
   debug-apk:
     if: github.event_name != 'push' || contains(github.event.head_commit.message, '[build-ru-apk]')
     name: debug apk
@@ -221,7 +221,7 @@ jobs:
   debug-channel:
     name: debug channel
     needs: build
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 40
     continue-on-error: true
