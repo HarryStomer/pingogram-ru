@@ -1,3 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+<string name="message_action_translate">Перевести</string>
+<string name="message_action_show_original">Показать оригинал</string>
+<string name="translation_from">Переведено с языка: %1$s</string>
+<string name="translation_translated">Переведено</string>
+<string name="translation_translating">Перевод…</string>
+<string name="translation_bar_translate">Перевести на %1$s</string>
+<string name="translation_bar_show_original">Показать оригинал</string>
+<string name="translation_bar_from">Язык чата: %1$s</string>
+<string name="translation_bar_translated">Сообщения переведены с помощью Telegram</string>
+<string name="translation_bar_close">Закрыть панель перевода</string>
+<string name="translation_failed">Telegram не удалось перевести это сообщение</string>
+<string name="translation_bar_hidden">Панель перевода закрыта. Вы по-прежнему можете переводить сообщения через меню.</string>
+<string name="message_action_summarize">Краткое содержание</string>
+<string name="message_action_show_full_text">Показать полный текст</string>
+<string name="summary_by_telegram">Краткое содержание от Telegram</string>
+<string name="summary_summarizing">Создание краткого содержания…</string>
+<string name="summary_failed">Telegram не удалось создать краткое содержание этого сообщения</string>
 </resources>
