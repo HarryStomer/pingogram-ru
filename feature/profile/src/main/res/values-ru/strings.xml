@@ -141,4 +141,148 @@
     <string name="chat_info_invite_link">Ссылка-приглашение</string>
     <string name="chat_info_qr_code">QR-код</string>
     <string name="chat_info_share_link">Поделиться ссылкой</string>
+    <string name="chat_info_link_copied">Ссылка скопирована</string>
+    <string name="chat_info_qr_title">QR-код</string>
+    <string name="chat_info_qr_description">QR-код ссылки</string>
+    <string name="chat_info_media_empty_body">Здесь отображается то, чем участники делятся в чате.</string>
+    <string name="chat_info_section_members">Участники</string>
+    <string name="chat_info_section_subscribers">Подписчики</string>
+    <plurals name="chat_info_all_members">
+        <item quantity="one">Посмотреть %1$s участника</item><item quantity="few">Посмотреть всех участников: %1$s</item><item quantity="many">Посмотреть всех участников: %1$s</item><item quantity="other">Посмотреть всех участников: %1$s</item>
+    </plurals>
+    <plurals name="chat_info_all_subscribers">
+        <item quantity="one">Посмотреть %1$s подписчика</item><item quantity="few">Посмотреть всех подписчиков: %1$s</item><item quantity="many">Посмотреть всех подписчиков: %1$s</item><item quantity="other">Посмотреть всех подписчиков: %1$s</item>
+    </plurals>
+    <string name="chat_info_members_hidden">Только администраторы могут видеть участников этой группы.</string>
+    <string name="chat_info_role_owner">Владелец</string>
+    <string name="chat_info_role_admin">Администратор</string>
+    <string name="chat_info_role_restricted">Ограничен</string>
+    <string name="chat_info_role_removed">Удалён</string>
+    <string name="chat_info_member_menu">Показать действия</string>
+    <string name="chat_info_member_promote">Назначить администратором</string>
+    <string name="chat_info_member_edit_rights">Изменить права администратора</string>
+    <string name="chat_info_member_dismiss">Снять права администратора</string>
+    <string name="chat_info_member_restrict">Ограничить</string>
+    <string name="chat_info_member_unrestrict">Снять ограничения</string>
+    <string name="chat_info_member_remove">Удалить</string>
+    <string name="chat_info_member_unban">Разрешить вернуться</string>
+    <string name="chat_info_member_set_tag">Назначить тег</string>
+    <string name="community_label">Сообщество</string>
+    <string name="community_title">Сообщество</string>
+    <string name="community_loading">Загрузка сообщества</string>
+    <string name="community_error_title">Не удалось загрузить сообщество</string>
+    <string name="community_kind">Сообщество</string>
+    <string name="community_role_owner">Сообщество · вы владелец</string>
+    <string name="community_role_admin">Сообщество · вы администратор</string>
+    <plurals name="community_chats">
+        <item quantity="one">%1$s чат в сообществе</item><item quantity="few">%1$s чата в сообществе</item><item quantity="many">%1$s чатов в сообществе</item><item quantity="other">%1$s чата в сообществе</item>
+    </plurals>
+    <string name="community_footer">Скрытые чаты видны только администраторам сообщества.</string>
+    <string name="community_no_chats">В этом сообществе нет доступных вам чатов.</string>
+    <string name="community_hidden">Скрыто · только для администраторов</string>
+    <string name="community_joined">Вы вступили</string>
+    <string name="community_join">Вступить</string>
+    <string name="community_join_chat">Вступить в «%1$s»</string>
+    <string name="community_join_requested">Запрос отправлен. Решение принимает администратор.</string>
+    <string name="community_join_bot">В этом чате новых участников проверяет мини-приложение, которое Pingogram пока не может открыть.</string>
+    <string name="community_join_declined">Telegram не разрешил вам вступить в этот чат.</string>
+    <string name="community_kind_group">Группа</string>
+    <string name="community_kind_channel">Канал</string>
+    <string name="community_kind_bot">Бот</string>
+    <string name="community_kind_chat">Чат</string>
+    <plurals name="community_group_members">
+        <item quantity="one">Группа · %1$s участник</item><item quantity="few">Группа · %1$s участника</item><item quantity="many">Группа · %1$s участников</item><item quantity="other">Группа · %1$s участника</item>
+    </plurals>
+    <plurals name="community_channel_subscribers">
+        <item quantity="one">Канал · %1$s подписчик</item><item quantity="few">Канал · %1$s подписчика</item><item quantity="many">Канал · %1$s подписчиков</item><item quantity="other">Канал · %1$s подписчика</item>
+    </plurals>
+    <string name="community_options">Настройки сообщества</string>
+    <string name="community_rename">Переименовать</string>
+    <string name="community_delete">Удалить сообщество</string>
+    <string name="community_rename_title">Переименовать сообщество</string>
+    <string name="community_name">Название</string>
+    <string name="community_cancel">Отмена</string>
+    <string name="community_save">Сохранить</string>
+    <string name="community_delete_title">Удалить «%1$s»?</string>
+    <string name="community_delete_text">Сообщество будет удалено для всех. Его чаты останутся без изменений.</string>
+    <string name="community_delete_confirm">Удалить</string>
+    <string name="community_add_chats">Добавить чаты</string>
+    <string name="community_suggest_chat">Предложить чат</string>
+    <string name="community_mute">Отключить уведомления</string>
+    <string name="community_unmute">Включить уведомления</string>
+    <string name="community_mute_description">Отключить уведомления чатов сообщества</string>
+    <string name="community_unmute_description">Включить уведомления чатов сообщества</string>
+    <string name="community_collapse">Показывать одной строкой в списке чатов</string>
+    <string name="community_expand">Показывать чаты отдельно</string>
+    <string name="community_collapsed_notice">В списке чатов сообщество отображается одной строкой.</string>
+    <string name="community_expanded_notice">В списке чатов чаты сообщества отображаются отдельно.</string>
+    <string name="community_remove_chat">Удалить из сообщества</string>
+    <string name="community_remove_title">Удалить «%1$s» из сообщества?</string>
+    <string name="community_remove_text">Чат останется без изменений. Его участники покинут сообщество, если не состоят в других его чатах.</string>
+    <string name="community_remove_confirm">Удалить</string>
+    <string name="community_chat_removed">Чат удалён из сообщества</string>
+    <plurals name="community_requests">
+        <item quantity="one">%1$s запрос на добавление чата</item><item quantity="few">%1$s запроса на добавление чата</item><item quantity="many">%1$s запросов на добавление чата</item><item quantity="other">%1$s запроса на добавление чата</item>
+    </plurals>
+    <string name="community_request_from">Предложено пользователем %1$s</string>
+    <string name="community_request_approve">Добавить</string>
+    <string name="community_request_approve_chat">Добавить «%1$s» в сообщество</string>
+    <string name="community_request_decline_chat">Отклонить предложение «%1$s»</string>
+    <string name="community_request_approved">Чат добавлен в сообщество</string>
+    <string name="community_request_declined">Запрос отклонён</string>
+    <string name="community_add_title">Добавить чаты</string>
+    <string name="community_suggest_title">Предложить чат</string>
+    <string name="community_add_text">Группы и каналы, которые можно добавить в сообщество. После этого их участники смогут видеть остальные чаты сообщества.</string>
+    <string name="community_suggest_text">Администраторы сообщества решают, добавлять ли предложенные вами чаты.</string>
+    <string name="community_add_hidden">Видно только администраторам</string>
+    <string name="community_add_hidden_text">Участники сообщества не увидят эти чаты в его списке.</string>
+    <string name="community_add_loading">Загрузка ваших чатов</string>
+    <string name="community_add_none">У вас нет групп или каналов, которые можно добавить.</string>
+    <string name="community_add_send">Добавить</string>
+    <string name="community_add_suggest">Предложить</string>
+    <plurals name="community_chats_added">
+        <item quantity="one">В сообщество добавлен %1$d чат</item><item quantity="few">В сообщество добавлено %1$d чата</item><item quantity="many">В сообщество добавлено %1$d чатов</item><item quantity="other">В сообщество добавлено %1$d чата</item>
+    </plurals>
+    <plurals name="community_chats_suggested">
+        <item quantity="one">Администраторам сообщества отправлен %1$d запрос</item><item quantity="few">Администраторам сообщества отправлено %1$d запроса</item><item quantity="many">Администраторам сообщества отправлено %1$d запросов</item><item quantity="other">Администраторам сообщества отправлено %1$d запроса</item>
+    </plurals>
+    <string name="community_chats_suggested_one">Запрос отправлен администраторам сообщества</string>
+    <string name="chat_info_tag_title">Назначить тег</string>
+    <string name="chat_info_tag_title_own">Ваш тег</string>
+    <string name="chat_info_tag_for">%1$s · %2$s</string>
+    <string name="chat_info_tag_label">Тег</string>
+    <string name="chat_info_tag_where">Отображается рядом с именем участника в этой группе</string>
+    <string name="chat_info_tag_where_own">Отображается рядом с вашим именем в этой группе</string>
+    <string name="chat_info_tag_counter">%1$d / %2$d</string>
+    <plurals name="chat_info_tag_counter_description">
+        <item quantity="one">%1$d из %2$d символа</item><item quantity="few">%1$d из %2$d символов</item><item quantity="many">%1$d из %2$d символов</item><item quantity="other">%1$d из %2$d символа</item>
+    </plurals>
+    <string name="chat_info_tag_preview">Предпросмотр</string>
+    <string name="chat_info_tag_preview_message">Всем привет!</string>
+    <string name="chat_info_tag_colors">Теги администраторов отображаются акцентным цветом, а теги участников — более спокойным.</string>
+    <string name="chat_info_tag_remove">Удалить тег</string>
+    <string name="chat_info_tag_save">Сохранить</string>
+    <string name="chat_info_tag_saved">Тег пользователя %1$s сохранён</string>
+    <string name="chat_info_tag_removed">Тег пользователя %1$s удалён</string>
+    <string name="chat_info_tag_spoken">тег %1$s</string>
+    <string name="chat_info_member_dismissed">%1$s больше не администратор</string>
+    <string name="chat_info_member_unrestricted">Ограничения для %1$s сняты</string>
+    <string name="chat_info_member_unbanned">%1$s снова может вступить</string>
+    <string name="chat_info_member_removed">%1$s удалён(а)</string>
+    <string name="chat_info_remove_title">Удалить %1$s?</string>
+    <string name="chat_info_remove_text">Пользователь будет удалён из группы и не сможет вступить снова, пока администратор не разрешит это.</string>
+    <string name="chat_info_remove_text_channel">Пользователь будет удалён из канала и не сможет подписаться снова, пока администратор не разрешит это.</string>
+    <string name="chat_info_members_search">Поиск участников</string>
+    <string name="chat_info_members_search_clear">Очистить поиск</string>
+    <string name="chat_info_members_loading">Загрузка участников</string>
+    <string name="chat_info_members_empty">Здесь никого нет</string>
+    <string name="chat_info_members_empty_body">В этом списке нет участников, соответствующих запросу.</string>
+    <string name="chat_info_members_none_found">Участники не найдены</string>
+    <string name="chat_info_members_none_found_body">Никто не соответствует запросу «%1$s».</string>
+    <string name="chat_info_members_error">Не удалось загрузить участников</string>
+    <string name="chat_info_filter_all">Все</string>
+    <string name="chat_info_filter_subscribers">Подписчики</string>
+    <string name="chat_info_filter_admins">Администраторы</string>
+    <string name="chat_info_filter_restricted">С ограничениями</string>
+    <string name="chat_info_filter_removed">Удалённые</string>
 </resources>
