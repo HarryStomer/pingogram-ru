@@ -153,4 +153,88 @@
     <string name="story_unsupported_body">Pingogram пока не поддерживает отображение историй этого типа.</string>
     <string name="story_unavailable_title">История недоступна</string>
     <string name="story_unavailable_body">История была удалена, срок её действия истёк или автор изменил настройки доступа. Переход к следующей истории…</string>
+    <string name="new_story_title">Новая история</string>
+    <string name="new_story_close">Закрыть</string>
+    <plurals name="new_story_selected">
+        <item quantity="one">Выбран %1$d элемент</item><item quantity="few">Выбрано %1$d элемента</item><item quantity="many">Выбрано %1$d элементов</item><item quantity="other">Выбрано %1$d элемента</item>
+    </plurals>
+    <string name="new_story_in_this_story">В этой истории</string>
+    <string name="new_story_drag_to_reorder">Перетащите, чтобы изменить порядок</string>
+    <string name="new_story_add_more">Добавить ещё</string>
+    <string name="new_story_camera">Камера</string>
+    <string name="new_story_next">Далее</string>
+    <string name="new_story_edit">Редактировать фото</string>
+    <string name="new_story_edited">Изменено</string>
+    <string name="new_story_remove">Удалить из истории</string>
+    <string name="new_story_move_earlier">Переместить выше</string>
+    <string name="new_story_move_later">Переместить ниже</string>
+    <string name="new_story_a11y_photo">Фото %1$d из %2$d</string>
+    <string name="new_story_a11y_edited">%1$s, изменено</string>
+    <string name="new_story_a11y_video">Видео %1$d из %2$d, %3$s</string>
+    <string name="new_story_a11y_preparing">Добавление фото или видео</string>
+    <plurals name="new_story_picker_note">
+        <item quantity="one">Выбрано с помощью системного средства выбора фотографий Android. Pingogram видит только этот %1$d элемент.</item>
+        <item quantity="few">Выбрано с помощью системного средства выбора фотографий Android. Pingogram видит только эти %1$d элемента.</item>
+        <item quantity="many">Выбрано с помощью системного средства выбора фотографий Android. Pingogram видит только эти %1$d элементов.</item>
+        <item quantity="other">Выбрано с помощью системного средства выбора фотографий Android. Pingogram видит только эти %1$d элемента.</item>
+    </plurals>
+    <string name="new_story_picker_note_one">Выбрано с помощью системного средства выбора фотографий Android. Pingogram видит только этот элемент.</string>
+    <string name="new_story_not_postable">В историю можно добавлять только фотографии и видео</string>
+    <string name="new_story_no_picker">На этом устройстве нет приложения для выбора фотографий</string>
+    <string name="new_story_no_camera_app">На этом устройстве нет приложения камеры для съёмки</string>
+    <string name="new_story_back_to_picking">Вернуться к выбору</string>
+    <string name="new_story_caption">Подпись</string>
+    <string name="new_story_formatting">Форматирование</string>
+    <string name="new_story_bold">Полужирный</string>
+    <string name="new_story_italic">Курсив</string>
+    <string name="new_story_link">Ссылка</string>
+    <string name="new_story_spoiler">Спойлер</string>
+    <string name="new_story_link_title">Ссылка</string>
+    <string name="new_story_link_address">Адрес</string>
+    <string name="new_story_link_apply">Применить</string>
+    <string name="new_story_link_remove">Удалить</string>
+    <string name="new_story_link_cancel">Отмена</string>
+    <string name="new_story_audience_everyone">Все</string>
+    <string name="new_story_audience_contacts">Контакты</string>
+    <string name="new_story_audience_close_friends">Близкие друзья</string>
+    <string name="new_story_audience_selected">Выбранные люди</string>
+    <plurals name="new_story_audience_people">
+        <item quantity="one">%1$d человек</item><item quantity="few">%1$d человека</item><item quantity="many">%1$d человек</item><item quantity="other">%1$d человека</item>
+    </plurals>
+    <string name="new_story_audience_a11y">Кто может видеть историю: %1$s</string>
+    <string name="new_story_stays">Останется на 24 часа</string>
+    <string name="new_story_post">Опубликовать</string>
+    <string name="new_story_posting">Публикация…</string>
+    <string name="new_story_shown_to_everyone">Видна всем</string>
+    <string name="new_story_shown_to_contacts">Видна вашим контактам</string>
+    <plurals name="new_story_shown_to_close_friends">
+        <item quantity="one">Видна %1$d близкому другу</item><item quantity="few">Видна %1$d близким друзьям</item><item quantity="many">Видна %1$d близким друзьям</item><item quantity="other">Видна %1$d близким друзьям</item>
+    </plurals>
+    <string name="new_story_shown_to_close_friends_unknown">Видна вашим близким друзьям</string>
+    <plurals name="new_story_shown_to_people">
+        <item quantity="one">Видна %1$d человеку</item><item quantity="few">Видна %1$d людям</item><item quantity="many">Видна %1$d людям</item><item quantity="other">Видна %1$d людям</item>
+    </plurals>
+    <string name="new_story_people_title">Кто может видеть эту историю</string>
+    <string name="new_story_people_text">Её увидят только выбранные вами люди. Telegram не покажет её никому другому.</string>
+    <string name="new_story_people_search">Поиск контактов</string>
+    <string name="new_story_people_clear">Очистить поиск</string>
+    <string name="new_story_people_cancel">Отмена</string>
+    <string name="new_story_people_done">Готово</string>
+    <plurals name="new_story_people_done_count">
+        <item quantity="one">Готово (%1$d)</item><item quantity="few">Готово (%1$d)</item><item quantity="many">Готово (%1$d)</item><item quantity="other">Готово (%1$d)</item>
+    </plurals>
+    <string name="new_story_people_no_matches">Подходящих контактов нет</string>
+    <string name="new_story_people_no_contacts">У вас пока нет контактов для выбора. Добавьте их на вкладке «Контакты».</string>
+    <string name="new_story_people_someone">Удалённый аккаунт</string>
+    <plurals name="new_story_item_of">
+        <item quantity="one">%1$d из %2$d элемента</item><item quantity="few">%1$d из %2$d элементов</item><item quantity="many">%1$d из %2$d элементов</item><item quantity="other">%1$d из %2$d элемента</item>
+    </plurals>
+    <string name="new_story_summary">%1$s · %2$s</string>
+    <string name="new_story_limit_active">У вас уже максимальное разрешённое Telegram количество активных историй. Опубликовать новую можно, когда истечёт срок одной из них.</string>
+    <string name="new_story_limit_weekly">Вы достигли недельного лимита историй. Следующую можно будет опубликовать через %1$s.</string>
+    <string name="new_story_limit_monthly">Вы достигли месячного лимита историй. Следующую можно будет опубликовать через %1$s.</string>
+    <string name="new_story_limit_premium">Telegram не разрешает этому аккаунту публиковать истории.</string>
+    <string name="new_story_limit_live">Ваша история в прямом эфире ещё активна. Опубликовать новую можно после её завершения.</string>
+    <string name="new_story_limit_other">Сейчас Telegram не разрешает вам публиковать истории.</string>
+    <string name="new_story_checking">Проверка возможности публикации…</string>
 </resources>
