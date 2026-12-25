@@ -327,4 +327,43 @@
     <string name="login_code_resend_sms_in">Повторная отправка кода по SMS через %1$s</string>
     <string name="login_code_resend_call_in">Звонок с кодом через %1$s</string>
     <string name="login_code_resend_telegram_in">Повторная отправка кода в Telegram через %1$s</string>
+    <string name="birthday_title">День рождения</string>
+    <string name="birthday_show_year">Показывать год</string>
+    <string name="birthday_remove">Удалить</string>
+    <string name="birthday_cancel">Отмена</string>
+    <string name="birthday_done">Готово</string>
+    <string name="dialog_cancel">Отмена</string>
+    <string name="birthday_suggestion_title">%1$s предложил(а) ваш день рождения</string>
+    <string name="birthday_suggestion_title_outgoing">Вы предложили день рождения пользователя %1$s</string>
+    <string name="birthday_suggestion_text">Если вы примете предложение, дата появится в вашем профиле. Кто сможет её видеть, зависит от настройки конфиденциальности дня рождения (%1$s).</string>
+    <string name="birthday_suggestion_text_no_privacy">Если вы примете предложение, дата появится в вашем профиле. Кто сможет её видеть, зависит от настройки конфиденциальности дня рождения.</string>
+    <string name="birthday_suggestion_text_outgoing">%1$s решит, сохранять ли дату и кому её показывать.</string>
+    <string name="birthday_suggestion_decline">Отклонить</string>
+    <string name="birthday_suggestion_accept">Принять</string>
+    <string name="birthday_suggestion_accepted">Добавлено в ваш профиль</string>
+    <string name="birthday_suggestion_declined">Отклонено</string>
+    <string name="chart_series">%1$s: от %2$s до %3$s, максимум %4$s</string>
+    <string name="photo_capture_permission_needed">Pingogram нужен доступ к камере, чтобы открыть приложение камеры</string>
+    <string name="photo_capture_settings">Настройки</string>
+    <string name="reminder_label_day_time">%1$s, %2$s</string>
+    <string name="reminder_label_today">Сегодня</string>
+    <string name="delete_chat_title">Удалить чат?</string>
+    <string name="delete_chat_leave_group_title">Покинуть группу?</string>
+    <string name="delete_chat_leave_channel_title">Покинуть канал?</string>
+    <plurals name="delete_chat_many_title">
+        <item quantity="one">Удалить %d чат?</item><item quantity="few">Удалить %d чата?</item><item quantity="many">Удалить %d чатов?</item><item quantity="other">Удалить %d чата?</item>
+    </plurals>
+    <string name="delete_chat_body">«%1$s» будет удалён из списка чатов.</string>
+    <string name="delete_chat_leave_body">Вы покинете «%1$s», и он будет удалён из списка чатов.</string>
+    <string name="delete_chat_many_body">Эти чаты будут удалены из списка, а группы и каналы среди них вы покинете.</string>
+    <string name="delete_chat_for_user">Также удалить у пользователя %1$s</string>
+    <string name="delete_chat_for_members">Удалить у всех участников</string>
+    <string name="delete_chat_for_subscribers">Удалить у всех подписчиков</string>
+    <string name="delete_chat_confirm">Удалить</string>
+    <string name="delete_chat_leave_confirm">Покинуть</string>
+    <string name="delete_chat_cancel">Отмена</string>
+    <string name="mini_apps_off">Мини-приложения выключены</string>
+    <string name="mini_apps_settings">Настройки</string>
+    <string name="mini_apps_webview_outdated">Обновите Android System WebView, чтобы открывать мини-приложения</string>
+    <string name="mini_apps_update_webview">Обновить</string>
 </resources>
