@@ -1,3 +1,52 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+<string name="message_action_select">Выбрать</string>
+<string name="message_action_report">Пожаловаться</string>
+<string name="message_action_save_to_downloads">Сохранить в загрузки</string>
+<string name="message_action_save_to_gallery">Сохранить в галерею</string>
+<string name="selection_action_save">Сохранить</string>
+<string name="selection_action_copy">Копировать текст</string>
+<plurals name="selection_count">
+<item quantity="one">Выбрано: %d</item><item quantity="few">Выбрано: %d</item><item quantity="many">Выбрано: %d</item><item quantity="other">Выбрано: %d</item>
+</plurals>
+<string name="selection_clear">Снять выделение</string>
+<string name="selection_select">Выбрать</string>
+<string name="selection_deselect">Снять выделение</string>
+<string name="selection_start">Выбрать сообщение</string>
+<string name="selection_copy_header">%1$s, [%2$s]</string>
+<string name="report_title">Жалоба</string>
+<string name="report_comment_title">Расскажите подробнее</string>
+<string name="report_comment_body">Модераторы увидят ваш комментарий вместе с сообщениями.</string>
+<string name="report_comment_label">Комментарий</string>
+<string name="report_comment_label_optional">Комментарий (необязательно)</string>
+<string name="report_send">Отправить жалобу</string>
+<string name="report_sent">Спасибо, жалоба отправлена</string>
+<string name="save_downloading">Загрузка для сохранения…</string>
+<string name="save_done">Сохранено в загрузки</string>
+<plurals name="save_done_many">
+<item quantity="one">%d файл сохранён в загрузки</item><item quantity="few">%d файла сохранено в загрузки</item><item quantity="many">%d файлов сохранено в загрузки</item><item quantity="other">%d файла сохранено в загрузки</item>
+</plurals>
+<string name="save_open">Открыть</string>
+<string name="save_failed">Не удалось сохранить в загрузки</string>
+<plurals name="save_done_partial">
+<item quantity="one">В загрузки сохранён %1$d из %2$d файлов</item><item quantity="few">В загрузки сохранено %1$d из %2$d файлов</item><item quantity="many">В загрузки сохранено %1$d из %2$d файлов</item><item quantity="other">В загрузки сохранено %1$d из %2$d файлов</item>
+</plurals>
+<string name="save_fell_back">Не удалось получить доступ к папке «%1$s»; файл сохранён в Download/Pingogram</string>
+<plurals name="save_fell_back_many">
+<item quantity="one">Не удалось получить доступ к папке «%1$s»; %2$d файл сохранён в Download/Pingogram</item><item quantity="few">Не удалось получить доступ к папке «%1$s»; %2$d файла сохранено в Download/Pingogram</item><item quantity="many">Не удалось получить доступ к папке «%1$s»; %2$d файлов сохранено в Download/Pingogram</item><item quantity="other">Не удалось получить доступ к папке «%1$s»; %2$d файла сохранено в Download/Pingogram</item>
+</plurals>
+<plurals name="save_fell_back_partial">
+<item quantity="one">Не удалось получить доступ к папке «%1$s»; в Download/Pingogram сохранён %2$d из %3$d файлов</item><item quantity="few">Не удалось получить доступ к папке «%1$s»; в Download/Pingogram сохранено %2$d из %3$d файлов</item><item quantity="many">Не удалось получить доступ к папке «%1$s»; в Download/Pingogram сохранено %2$d из %3$d файлов</item><item quantity="other">Не удалось получить доступ к папке «%1$s»; в Download/Pingogram сохранено %2$d из %3$d файлов</item>
+</plurals>
+<plurals name="save_gallery_done">
+<item quantity="one">В галерею сохранено %d фото или видео</item><item quantity="few">В галерею сохранено %d фото или видео</item><item quantity="many">В галерею сохранено %d фото или видео</item><item quantity="other">В галерею сохранено %d фото или видео</item>
+</plurals>
+<plurals name="save_gallery_partial">
+<item quantity="one">В галерею сохранено %1$d из %2$d фото или видео</item><item quantity="few">В галерею сохранено %1$d из %2$d фото или видео</item><item quantity="many">В галерею сохранено %1$d из %2$d фото или видео</item><item quantity="other">В галерею сохранено %1$d из %2$d фото или видео</item>
+</plurals>
+<string name="save_gallery_failed">Не удалось сохранить в галерею</string>
+<string name="save_storage_rationale">Чтобы сохранять файлы в загрузки, Pingogram нужен доступ к хранилищу.</string>
+<string name="save_storage_continue">Продолжить</string>
+<string name="save_storage_denied">Для сохранения в загрузки необходим доступ к хранилищу</string>
+<string name="save_storage_settings">Настройки</string>
 </resources>
