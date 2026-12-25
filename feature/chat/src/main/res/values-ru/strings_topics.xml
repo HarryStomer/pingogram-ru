@@ -1,3 +1,57 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+<plurals name="topics_subtitle">
+<item quantity="one">%d тема</item><item quantity="few">%d темы</item><item quantity="many">%d тем</item><item quantity="other">%d темы</item>
+</plurals>
+<string name="topics_subtitle_forum">Темы</string>
+<string name="topics_empty_title">Пока нет тем</string>
+<string name="topics_empty_body">Созданные темы будут отображаться здесь.</string>
+<string name="topics_error_title">Не удалось загрузить темы</string>
+<string name="topics_more_error">Не удалось загрузить остальные темы</string>
+<string name="topic_closed">Закрыта</string>
+<string name="topic_pinned">Закреплена</string>
+<string name="topic_muted">Без уведомлений</string>
+<plurals name="topic_unread">
+<item quantity="one">%1$d непрочитанное сообщение</item><item quantity="few">%1$d непрочитанных сообщения</item><item quantity="many">%1$d непрочитанных сообщений</item><item quantity="other">%1$d непрочитанного сообщения</item>
+</plurals>
+<plurals name="topic_mentions">
+<item quantity="one">%1$d упоминание</item><item quantity="few">%1$d упоминания</item><item quantity="many">%1$d упоминаний</item><item quantity="other">%1$d упоминания</item>
+</plurals>
+<string name="composer_topic_closed">В этой закрытой теме могут писать только администраторы</string>
+<string name="topics_new">Новая тема</string>
+<string name="topic_manage">Управление темой</string>
+<string name="topic_menu">Параметры темы</string>
+<string name="topic_edit">Изменить название</string>
+<string name="topic_close">Закрыть тему</string>
+<string name="topic_reopen">Открыть тему</string>
+<string name="topic_pin">Закрепить</string>
+<string name="topic_unpin">Открепить</string>
+<string name="topic_hide_general">Скрыть «Общее»</string>
+<string name="topic_show_general">Показать «Общее»</string>
+<string name="topic_delete">Удалить тему</string>
+<string name="topic_hidden">Скрыта</string>
+<string name="topic_move_up">Переместить вверх</string>
+<string name="topic_move_down">Переместить вниз</string>
+<string name="topic_editor_new_title">Новая тема</string>
+<string name="topic_editor_edit_title">Изменить тему</string>
+<string name="topic_editor_name">Название темы</string>
+<string name="topic_editor_counter">%1$d / %2$d</string>
+<string name="topic_editor_too_long">Слишком длинное название</string>
+<string name="topic_editor_color">Цвет</string>
+<string name="topic_editor_color_note">Здесь цвета тем отображаются в цветах вашей темы оформления. В других приложениях Telegram используются стандартные цвета Telegram.</string>
+<string name="topic_editor_color_fixed">Цвет темы нельзя изменить после её создания.</string>
+<string name="topic_editor_create">Создать</string>
+<string name="topic_editor_save">Сохранить</string>
+<string name="topic_editor_cancel">Отмена</string>
+<string name="topic_editor_preview">Значок темы, цвет: %1$s</string>
+<string name="topic_color_blue">Синий</string>
+<string name="topic_color_yellow">Жёлтый</string>
+<string name="topic_color_violet">Фиолетовый</string>
+<string name="topic_color_green">Зелёный</string>
+<string name="topic_color_rose">Розовый</string>
+<string name="topic_color_red">Красный</string>
+<string name="topic_delete_title">Удалить тему?</string>
+<string name="topic_delete_body">Тема «%1$s» и все её сообщения будут удалены у всех участников группы.</string>
+<string name="topic_delete_confirm">Удалить</string>
+<string name="topic_deleted">Тема удалена</string>
 </resources>
