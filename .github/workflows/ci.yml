@@ -199,7 +199,6 @@ jobs:
     name: build
     if: always() && (github.event_name != 'push' || contains(github.event.head_commit.message, '[build-ru-apk]'))
     needs: [quick-checks, check, debug-apk, apk-size]
-    if: always()
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
