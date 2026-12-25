@@ -233,4 +233,98 @@
     <plurals name="preview_you_added_tasks">
         <item quantity="one">Вы добавили %1$d задачу в список</item><item quantity="few">Вы добавили %1$d задачи в список</item><item quantity="many">Вы добавили %1$d задач в список</item><item quantity="other">Вы добавили %1$d задачи в список</item>
     </plurals>
+    <string name="action_typing">печатает…</string>
+    <string name="action_recording_voice">записывает голосовое сообщение…</string>
+    <string name="action_sending_voice">отправляет голосовое сообщение…</string>
+    <string name="action_recording_video">записывает видео…</string>
+    <string name="action_sending_video">отправляет видео…</string>
+    <string name="action_recording_video_message">записывает видеосообщение…</string>
+    <string name="action_sending_video_message">отправляет видеосообщение…</string>
+    <string name="action_sending_photo">отправляет фотографию…</string>
+    <string name="action_sending_file">отправляет файл…</string>
+    <string name="action_choosing_sticker">выбирает стикер…</string>
+    <string name="action_choosing_location">выбирает местоположение…</string>
+    <string name="action_choosing_contact">выбирает контакт…</string>
+    <string name="action_playing_game">играет…</string>
+    <string name="action_watching_animation">смотрит %1$s…</string>
+    <string name="named_action_typing">%1$s печатает…</string>
+    <string name="named_action_recording_voice">%1$s записывает голосовое сообщение…</string>
+    <string name="named_action_sending_voice">%1$s отправляет голосовое сообщение…</string>
+    <string name="named_action_recording_video">%1$s записывает видео…</string>
+    <string name="named_action_sending_video">%1$s отправляет видео…</string>
+    <string name="named_action_recording_video_message">%1$s записывает видеосообщение…</string>
+    <string name="named_action_sending_video_message">%1$s отправляет видеосообщение…</string>
+    <string name="named_action_sending_photo">%1$s отправляет фотографию…</string>
+    <string name="named_action_sending_file">%1$s отправляет файл…</string>
+    <string name="named_action_choosing_sticker">%1$s выбирает стикер…</string>
+    <string name="named_action_choosing_location">%1$s выбирает местоположение…</string>
+    <string name="named_action_choosing_contact">%1$s выбирает контакт…</string>
+    <string name="named_action_playing_game">%1$s играет…</string>
+    <string name="named_action_watching_animation">%1$s смотрит %2$s…</string>
+    <string name="typing_two">%1$s и %2$s печатают…</string>
+    <plurals name="typing_many">
+        <item quantity="one">%d человек печатает…</item><item quantity="few">%d человека печатают…</item><item quantity="many">%d человек печатают…</item><item quantity="other">%d человека печатают…</item>
+    </plurals>
+    <string name="contact_sync_rationale_title">Найдите свои контакты в Telegram</string>
+    <string name="contact_sync_rationale_what">Имена и номера телефонов из контактов вашего телефона отправляются в Telegram. Он определяет, кто из них пользуется Telegram, и добавляет этих людей в ваши контакты Telegram. Это собственный импорт контактов Telegram, такой же, как в официальных приложениях.</string>
+    <string name="contact_sync_rationale_when">Pingogram читает контакты только после включения этой функции, при открытии раздела «Контакты», пока она включена, и при нажатии «Синхронизировать сейчас». В фоновом режиме приложение никогда не читает контакты и не хранит их копию.</string>
+    <string name="contact_sync_rationale_off">Вы можете отключить синхронизацию в любое время в разделе «Настройки» → «Конфиденциальность». После этого Telegram удалит импортированные номера телефонов. Люди, уже добавленные в контакты Telegram, останутся там.</string>
+    <string name="contact_sync_not_now">Не сейчас</string>
+    <string name="contact_sync_continue">Продолжить</string>
+    <string name="contact_sync_turn_off_title">Отключить синхронизацию контактов?</string>
+    <string name="contact_sync_turn_off_text">Telegram удалит номера телефонов, импортированные из вашего телефона. Люди, уже добавленные в контакты Telegram, останутся там.</string>
+    <string name="contact_sync_turn_off">Отключить</string>
+    <string name="contact_sync_cancel">Отмена</string>
+    <string name="contact_sync_turned_off">Синхронизация контактов выключена. Вы также можете отозвать доступ к контактам в настройках Android.</string>
+    <string name="contact_sync_settings">Настройки</string>
+    <string name="photo_editor_set">Установить новую фотографию</string>
+    <string name="photo_editor_remove">Удалить фотографию</string>
+    <string name="photo_editor_preparing">Подготовка фотографии</string>
+    <string name="photo_editor_uploading">Загрузка фотографии</string>
+    <string name="photo_editor_removing">Удаление фотографии</string>
+    <string name="pane_extra_drag_handle">Изменить ширину боковой панели</string>
+    <string name="pane_extra_width_narrow">Узкая</string>
+    <string name="pane_extra_width_medium">Средняя</string>
+    <string name="pane_extra_width_wide">Широкая</string>
+    <string name="pane_extra_width_next">Изменить ширину</string>
+    <string name="list_separator">", "</string>
+    <string name="voice_chat_bar_title">Голосовой чат</string>
+    <string name="voice_chat_bar_live_stream">Прямой эфир</string>
+    <plurals name="voice_chat_bar_participants">
+        <item quantity="one">%s участник</item><item quantity="few">%s участника</item><item quantity="many">%s участников</item><item quantity="other">%s участника</item>
+    </plurals>
+    <plurals name="voice_chat_bar_watching">
+        <item quantity="one">%s зритель</item><item quantity="few">%s зрителя</item><item quantity="many">%s зрителей</item><item quantity="other">%s зрителя</item>
+    </plurals>
+    <string name="voice_chat_bar_join">Присоединиться</string>
+    <string name="voice_chat_bar_open">Открыть</string>
+    <string name="phone_country">Страна или регион</string>
+    <string name="phone_country_choose">Выберите страну или регион</string>
+    <string name="phone_country_search">Поиск стран и регионов</string>
+    <string name="phone_country_search_clear">Очистить поиск</string>
+    <string name="phone_country_none">Страны и регионы не найдены</string>
+    <string name="phone_calling_code">Код</string>
+    <string name="phone_number">Номер телефона</string>
+    <string name="login_code_label">Код</string>
+    <string name="login_code_sent_telegram">Откройте Telegram на устройстве, где вы уже вошли в аккаунт. Код находится в сообщении от Telegram.</string>
+    <string name="login_code_sent_sms">Мы отправили SMS с кодом на номер %1$s.</string>
+    <string name="login_code_sent_sms_word">Мы отправили SMS со словом-кодом на номер %1$s.</string>
+    <string name="login_code_sent_sms_phrase">Мы отправили SMS с фразой-кодом на номер %1$s.</string>
+    <string name="login_code_sent_sms_word_start">Мы отправили SMS со словом-кодом на номер %1$s. Оно начинается с «%2$s».</string>
+    <string name="login_code_sent_sms_phrase_start">Мы отправили SMS с фразой-кодом на номер %1$s. Она начинается со слова «%2$s».</string>
+    <string name="login_code_sent_call">Мы звоним на номер %1$s. Введите код, который услышите.</string>
+    <string name="login_code_sent_flash_call">Мы звоним на номер %1$s. Введите номер, с которого поступит звонок.</string>
+    <plurals name="login_code_sent_missed_call">
+        <item quantity="one">Мы звоним на номер %1$s с номера, начинающегося на %2$s. Введите последнюю %3$d цифру.</item><item quantity="few">Мы звоним на номер %1$s с номера, начинающегося на %2$s. Введите последние %3$d цифры.</item><item quantity="many">Мы звоним на номер %1$s с номера, начинающегося на %2$s. Введите последние %3$d цифр.</item><item quantity="other">Мы звоним на номер %1$s с номера, начинающегося на %2$s. Введите последние %3$d цифры.</item>
+    </plurals>
+    <string name="login_code_sent_fragment">Получите код на Fragment, где был приобретён номер %1$s.</string>
+    <string name="login_code_sent_unsupported">Этот код можно получить только в официальных приложениях Telegram. Запросите код другим способом.</string>
+    <string name="login_code_resend_sms">Отправить код по SMS</string>
+    <string name="login_code_resend_call">Позвонить мне и сообщить код</string>
+    <string name="login_code_resend_telegram">Отправить код в приложение Telegram</string>
+    <string name="login_code_resend_fragment">Получить код на Fragment</string>
+    <string name="login_code_resend_in">Новый код можно получить через %1$s.</string>
+    <string name="login_code_resend_sms_in">Повторная отправка кода по SMS через %1$s</string>
+    <string name="login_code_resend_call_in">Звонок с кодом через %1$s</string>
+    <string name="login_code_resend_telegram_in">Повторная отправка кода в Telegram через %1$s</string>
 </resources>
