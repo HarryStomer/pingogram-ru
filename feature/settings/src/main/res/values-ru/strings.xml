@@ -1719,7 +1719,6 @@
     </plurals>
     <string name="settings_downloads_none">Загрузок пока нет</string>
     <string name="settings_downloads_folder">Сохранять в папку загрузок</string>
-    <string name="settings_downloads_default_folder" translatable="false">Download/Pingogram</string>
     <string name="settings_downloads_folder_unreachable">Не удаётся получить доступ к этой папке</string>
     <string name="settings_downloads_use_default">Использовать Download/Pingogram</string>
     <string name="settings_downloads_keep_out_of_gallery">Не показывать в галерее</string>
