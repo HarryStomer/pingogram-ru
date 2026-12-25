@@ -96,5 +96,4 @@
     <string name="tile_focus_off">Выключено</string>
     <string name="tile_focus_until">%1$s включено до %2$s</string>
     <string name="tile_new_message">Новое сообщение</string>
-    <string name="app_name" translatable="false">Pingogram</string>
     <string name="demo_banner_separator" translatable="false">" · "</string></resources>
