@@ -169,6 +169,9 @@ jobs:
             "${TELEGRAM_API_ID:-0}" "${TELEGRAM_API_HASH:-00000000000000000000000000000000}" \
             > secrets.properties
 
+      - name: Report translation coverage
+        run: tools/ci/gradle-plugin-retry.sh -I tools/ci/maven-central-mirror.gradle :app:translationCoverage --stacktrace --no-daemon
+
       - name: Assemble debug APK
         run: tools/ci/gradle-plugin-retry.sh -I tools/ci/maven-central-mirror.gradle :app:assembleFossDebug --stacktrace --no-daemon
 
