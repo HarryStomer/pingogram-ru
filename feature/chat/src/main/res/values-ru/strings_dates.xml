@@ -1,3 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="date_time_zone">В вашем часовом поясе: %1$s</string>
+    <string name="date_time_add_to_calendar">Добавить в календарь</string>
+    <string name="date_time_copy">Копировать</string>
+    <string name="date_time_no_calendar">На этом устройстве нет приложения календаря</string>
 </resources>
