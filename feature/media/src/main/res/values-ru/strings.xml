@@ -330,7 +330,6 @@
     <string name="make_sticker_remove">Удалить</string>
     <string name="make_sticker_remove_text">Удалить текст %1$s</string>
     <string name="make_sticker_remove_emoji">Удалить эмодзи %1$s</string>
-    <string name="make_sticker_text_glyph" translatable="false">Aa</string>
     <string name="make_sticker_add_text">Добавить текст</string>
     <string name="make_sticker_add_emoji">Добавить эмодзи</string>
     <string name="make_sticker_outline">Обводка</string>
