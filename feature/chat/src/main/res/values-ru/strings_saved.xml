@@ -1,3 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+<string name="saved_tab_all">Все</string>
+<string name="saved_tab_my_notes">Мои заметки</string>
+<string name="saved_tab_author_hidden">Автор скрыт</string>
+<string name="saved_tab_unknown_chat">Удалённый чат</string>
+<string name="composer_saved_topic">Новые сообщения будут отправляться в раздел «Мои заметки»</string>
+<string name="forum_tab_all">Все</string>
+<string name="saved_tags_title">Избранное</string>
+<plurals name="saved_tags_tagged">
+<item quantity="one">%1$d сообщение с тегом «%2$s»</item><item quantity="few">%1$d сообщения с тегом «%2$s»</item><item quantity="many">%1$d сообщений с тегом «%2$s»</item><item quantity="other">%1$d сообщения с тегом «%2$s»</item>
+</plurals>
+<string name="saved_tags_show_all">Показать все сохранённые сообщения</string>
+<string name="saved_tags_rename">Переименовать тег</string>
+<string name="saved_tags_rename_title">Переименовать тег</string>
+<string name="saved_tags_label">Название</string>
+<string name="saved_tags_save">Сохранить</string>
+<string name="saved_tags_cancel">Отмена</string>
+<string name="saved_tags_retry">Повторить</string>
+<string name="saved_tags_empty">С этим тегом больше нет сохранённых сообщений.</string>
+<string name="saved_tags_renamed">Тег переименован</string>
+<string name="saved_tags_custom_emoji">Пользовательский эмодзи</string>
 </resources>
