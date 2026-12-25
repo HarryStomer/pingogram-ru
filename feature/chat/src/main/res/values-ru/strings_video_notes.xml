@@ -1,3 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+<string name="video_note_record">Записать видеосообщение</string>
+<string name="video_note_switch_to_video">Переключиться на видеосообщение</string>
+<string name="video_note_switch_to_voice">Переключиться на голосовое сообщение</string>
+<string name="video_note_send">Отправить видеосообщение</string>
+<string name="video_note_flip">Переключить камеру</string>
+<string name="video_note_stopped">Запись остановлена</string>
+<string name="video_note_preview">Видеосообщение: %1$s из %2$s</string>
+<string name="video_note_permission_title">Запись видеосообщений</string>
+<string name="video_note_permission_body">Для видеосообщений нужны камера и микрофон. Pingogram использует их только во время записи, а видео попадёт только в отправляемое вами сообщение.</string>
+<string name="video_note_permission_denied_body">Разрешите доступ к камере и микрофону в настройках, чтобы записывать видеосообщения.</string>
+<string name="video_note_permission_not_now">Не сейчас</string>
+<string name="video_note_permission_continue">Продолжить</string>
+<string name="video_note_permission_settings">Открыть настройки</string>
+<string name="video_note_recording_failed">Не удалось записать видео. Возможно, камера или микрофон используются другим приложением.</string>
+<string name="video_note_flip_failed">Не удалось переключить камеру</string>
 </resources>
