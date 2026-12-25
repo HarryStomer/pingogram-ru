@@ -1,3 +1,57 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+<string name="giveaway_prize_kicker">Приз розыгрыша</string>
+<string name="giveaway_prize_times">%1$d ×</string>
+<string name="giveaway_prize_premium">Telegram Premium</string>
+<string name="giveaway_prize_stars">Звёзды Telegram</string>
+<plurals name="giveaway_premium_months">
+<item quantity="one">на %1$d месяц</item><item quantity="few">на %1$d месяца</item><item quantity="many">на %1$d месяцев</item><item quantity="other">на %1$d месяца</item>
+</plurals>
+<plurals name="giveaway_stars_among">
+<item quantity="one">делятся между %1$d победителем</item><item quantity="few">делятся между %1$d победителями</item><item quantity="many">делятся между %1$d победителями</item><item quantity="other">делятся между %1$d победителями</item>
+</plurals>
+<string name="giveaway_channels">Участвующие каналы</string>
+<string name="giveaway_channel_unknown">Канал</string>
+<string name="giveaway_winners_date">Победители будут выбраны</string>
+<string name="giveaway_who_all_channel">Среди всех подписчиков этого канала</string>
+<string name="giveaway_who_all_channels">Среди всех подписчиков этих каналов</string>
+<string name="giveaway_who_new_channel">Среди новых подписчиков этого канала</string>
+<string name="giveaway_who_new_channels">Среди новых подписчиков этих каналов</string>
+<string name="giveaway_countries">Из стран: %1$s</string>
+<string name="giveaway_also">Дополнительно: %1$s</string>
+<string name="giveaway_learn_more">Подробнее</string>
+<string name="giveaway_winners_title">Победители розыгрыша</string>
+<plurals name="giveaway_winners_won">
+<item quantity="one">%1$d человек выиграл приз: %2$s</item><item quantity="few">%1$d человека выиграли приз: %2$s</item><item quantity="many">%1$d человек выиграли приз: %2$s</item><item quantity="other">%1$d человека выиграли приз: %2$s</item>
+</plurals>
+<string name="giveaway_premium_for">Telegram Premium %1$s</string>
+<plurals name="giveaway_stars_amount">
+<item quantity="one">%1$s звезда Telegram</item><item quantity="few">%1$s звезды Telegram</item><item quantity="many">%1$s звёзд Telegram</item><item quantity="other">%1$s звезды Telegram</item>
+</plurals>
+<string name="giveaway_refunded">Розыгрыш отменён, а бусты возвращены.</string>
+<plurals name="giveaway_unclaimed">
+<item quantity="one">%1$d приз не был получен.</item><item quantity="few">%1$d приза не были получены.</item><item quantity="many">%1$d призов не были получены.</item><item quantity="other">%1$d приза не были получены.</item>
+</plurals>
+<string name="giveaway_winners_private">Победителям сообщили о выигрыше лично.</string>
+<string name="giveaway_winner_unknown">Победитель</string>
+<string name="giveaway_open_channel">Открыть %1$s</string>
+<string name="giveaway_open_winner">Открыть профиль пользователя %1$s</string>
+<string name="giveaway_info_title">Об этом розыгрыше</string>
+<string name="giveaway_info_ended">Розыгрыш завершён. Telegram выбирает победителей.</string>
+<string name="giveaway_info_eligible">Подпишитесь на участвующие каналы, чтобы принять участие.</string>
+<string name="giveaway_info_participating">Вы участвуете в розыгрыше.</string>
+<string name="giveaway_info_was_member">Вы подписались до начала розыгрыша (%1$s), поэтому не участвуете.</string>
+<string name="giveaway_info_admin">Администраторы канала «%1$s» не участвуют.</string>
+<string name="giveaway_info_country">Пользователи из страны «%1$s» не участвуют.</string>
+<string name="giveaway_info_completed_date">Победители были выбраны %1$s.</string>
+<string name="giveaway_info_won_premium">Вы выиграли Telegram Premium. Ваш подарочный код: %1$s. Активируйте его в другом приложении Telegram.</string>
+<string name="giveaway_info_won_stars">Вы выиграли %1$s звёзд Telegram.</string>
+<string name="giveaway_info_lost">В этот раз вы не выиграли.</string>
+<plurals name="giveaway_info_activated">
+<item quantity="one">Приз получили %1$d из %2$d победителей.</item><item quantity="few">Призы получили %1$d из %2$d победителей.</item><item quantity="many">Призы получили %1$d из %2$d победителей.</item><item quantity="other">Призы получили %1$d из %2$d победителей.</item>
+</plurals>
+<string name="giveaway_info_note">Pingogram отображает розыгрыши, но не участвует в них и ничего не покупает за вас.</string>
+<string name="giveaway_info_error">Telegram не удалось получить информацию об этом розыгрыше.</string>
+<string name="giveaway_info_retry">Повторить</string>
+<string name="giveaway_info_close">Закрыть</string>
 </resources>
