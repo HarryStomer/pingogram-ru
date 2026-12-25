@@ -362,8 +362,4 @@
     <string name="delete_chat_confirm">Удалить</string>
     <string name="delete_chat_leave_confirm">Покинуть</string>
     <string name="delete_chat_cancel">Отмена</string>
-    <string name="mini_apps_off">Мини-приложения выключены</string>
-    <string name="mini_apps_settings">Настройки</string>
-    <string name="mini_apps_webview_outdated">Обновите Android System WebView, чтобы открывать мини-приложения</string>
-    <string name="mini_apps_update_webview">Обновить</string>
 </resources>
