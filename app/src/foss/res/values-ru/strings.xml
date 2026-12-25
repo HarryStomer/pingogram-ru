@@ -5,4 +5,7 @@
     <string name="keep_connected_notification_title">Подключен для получения новых сообщений</string>
     <string name="keep_connected_notification_text">Pingogram работает в фоновом режиме, поэтому сообщения приходят мгновенно</string>
     <string name="keep_connected_turn_off">Выключить</string>
+    <string name="unified_push_lost_title">Push-уведомления остановлены</string>
+    <string name="unified_push_lost_text">Приложение push-уведомлений завершило регистрацию Pingogram. Включите push-уведомления снова в разделе «Настройки» → «Уведомления» или используйте режим «Поддерживать подключение».</string>
+    <string name="unified_push_checking">Проверка новых сообщений</string>
 </resources>
