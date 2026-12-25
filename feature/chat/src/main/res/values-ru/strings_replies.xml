@@ -1,3 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+<string name="message_action_reply_elsewhere">Ответить в другом чате</string>
+<string name="message_action_copy_link">Копировать ссылку</string>
+<string name="message_action_copy_thread_link">Копировать ссылку на эту ветку</string>
+<string name="message_action_open_link">Открыть ссылку</string>
+<string name="message_action_add_to_calendar">Добавить в календарь</string>
+<string name="message_action_open_in_maps">Открыть на карте</string>
+<string name="message_no_calendar_app">На этом телефоне нет приложения календаря</string>
+<string name="message_no_maps_app">На этом телефоне нет карт</string>
+<string name="message_link_copied">Ссылка скопирована</string>
+<string name="quote_action">Цитировать</string>
+<string name="quote_unavailable">Выделите часть текста сообщения, чтобы процитировать её</string>
+<string name="quote_label">Цитата</string>
+<string name="chat_bubble_quote">Цитата из сообщения пользователя %1$s: %2$s</string>
+<string name="composer_reply_elsewhere">Ответ пользователю %1$s в чате «%2$s»</string>
+<string name="composer_reply_elsewhere_own">Ответ на ваше сообщение в чате «%1$s»</string>
+<string name="composer_reply_in">Ответить в чате «%1$s»</string>
+<string name="reply_chats_title">Ответить в другом чате</string>
+<string name="reply_chats_message">Ответ на сообщение: %1$s</string>
+<string name="reply_chats_none">Нет чатов для ответа</string>
+<string name="composer_replace_media">Заменить фото или видео</string>
+<string name="composer_replace_file">Заменить файл</string>
+<string name="attach_replace_title_media">Заменить на этот файл</string>
+<string name="attach_replace_title_file">Заменить на этот файл</string>
+<string name="attach_replace_note">Подпись останется такой, какой вы её отредактировали в сообщении.</string>
+<string name="attach_replace_choose">Выбрать другой</string>
+<string name="attach_replace_confirm">Заменить</string>
 </resources>
