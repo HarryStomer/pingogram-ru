@@ -440,7 +440,6 @@
     <string name="create_private_note">Присоединиться смогут только люди со ссылкой-приглашением.</string>
     <string name="create_public_note">Любой пользователь сможет найти канал через поиск и подписаться на него.</string>
     <string name="create_link">Ссылка</string>
-    <string name="create_link_prefix" translatable="false">t.me/</string>
     <string name="create_link_note">Этой ссылкой можно поделиться, чтобы люди могли найти ваш канал.</string>
     <string name="create_link_checking">Проверка…</string>
     <string name="create_link_check_failed">Не удалось проверить ссылку. Вы всё равно можете попробовать её использовать.</string>
