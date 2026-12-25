@@ -92,8 +92,8 @@ jobs:
             ~/.gradle/caches/modules-2
             !~/.gradle/caches/modules-2/*.lock
             ~/.gradle/wrapper/dists
-          key: gradle-deps-${{ runner.os }}-${{ github.job }}-${{ matrix.shard.name }}-${{ hashFiles('gradle/libs.versions.toml', 'gradle/wrapper/gradle-wrapper.properties', '**/*.gradle.kts', 'tools/ci/maven-central-mirror.gradle') }}
-          restore-keys: gradle-deps-${{ runner.os }}-${{ github.job }}-${{ matrix.shard.name }}-
+          key: gradle-deps-${{ runner.os }}-${{ github.job }}-${{ hashFiles('gradle/libs.versions.toml', 'gradle/wrapper/gradle-wrapper.properties', '**/*.gradle.kts', 'tools/ci/maven-central-mirror.gradle') }}
+          restore-keys: gradle-deps-${{ runner.os }}-${{ github.job }}-
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v6
@@ -158,8 +158,8 @@ jobs:
             ~/.gradle/caches/modules-2
             !~/.gradle/caches/modules-2/*.lock
             ~/.gradle/wrapper/dists
-          key: gradle-deps-${{ runner.os }}-${{ github.job }}-${{ matrix.shard.name }}-${{ hashFiles('gradle/libs.versions.toml', 'gradle/wrapper/gradle-wrapper.properties', '**/*.gradle.kts', 'tools/ci/maven-central-mirror.gradle') }}
-          restore-keys: gradle-deps-${{ runner.os }}-${{ github.job }}-${{ matrix.shard.name }}-
+          key: gradle-deps-${{ runner.os }}-${{ github.job }}-${{ hashFiles('gradle/libs.versions.toml', 'gradle/wrapper/gradle-wrapper.properties', '**/*.gradle.kts', 'tools/ci/maven-central-mirror.gradle') }}
+          restore-keys: gradle-deps-${{ runner.os }}-${{ github.job }}-
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v6
@@ -287,8 +287,8 @@ jobs:
             ~/.gradle/caches/modules-2
             !~/.gradle/caches/modules-2/*.lock
             ~/.gradle/wrapper/dists
-          key: gradle-deps-${{ runner.os }}-${{ github.job }}-${{ matrix.shard.name }}-${{ hashFiles('gradle/libs.versions.toml', 'gradle/wrapper/gradle-wrapper.properties', '**/*.gradle.kts', 'tools/ci/maven-central-mirror.gradle') }}
-          restore-keys: gradle-deps-${{ runner.os }}-${{ github.job }}-${{ matrix.shard.name }}-
+          key: gradle-deps-${{ runner.os }}-${{ github.job }}-${{ hashFiles('gradle/libs.versions.toml', 'gradle/wrapper/gradle-wrapper.properties', '**/*.gradle.kts', 'tools/ci/maven-central-mirror.gradle') }}
+          restore-keys: gradle-deps-${{ runner.os }}-${{ github.job }}-
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v6
