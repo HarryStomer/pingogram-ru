@@ -315,4 +315,64 @@
     <string name="profile_music_track_line">%1$s · %2$s</string>
     <string name="profile_music_play_song">Воспроизвести %1$s</string>
     <string name="profile_music_no_picker">На этом телефоне нет приложения для выбора песни</string>
+    <string name="make_sticker_title">Создать стикер</string>
+    <string name="make_sticker_close">Закрыть</string>
+    <string name="make_sticker_next">Далее</string>
+    <string name="make_sticker_writing">Создание стикера</string>
+    <string name="make_sticker_loading">Загрузка фотографии</string>
+    <string name="make_sticker_photo_failed">Не удалось загрузить фотографию</string>
+    <string name="make_sticker_retry">Повторить</string>
+    <string name="make_sticker_photo">Фотография для стикера. Перетаскивайте, чтобы переместить, и сводите пальцы, чтобы изменить масштаб.</string>
+    <string name="make_sticker_zoom_in">Увеличить</string>
+    <string name="make_sticker_zoom_out">Уменьшить</string>
+    <string name="make_sticker_layer_text">Текст: %1$s</string>
+    <string name="make_sticker_layer_emoji">Эмодзи: %1$s</string>
+    <string name="make_sticker_remove">Удалить</string>
+    <string name="make_sticker_remove_text">Удалить текст %1$s</string>
+    <string name="make_sticker_remove_emoji">Удалить эмодзи %1$s</string>
+    <string name="make_sticker_text_glyph" translatable="false">Aa</string>
+    <string name="make_sticker_add_text">Добавить текст</string>
+    <string name="make_sticker_add_emoji">Добавить эмодзи</string>
+    <string name="make_sticker_outline">Обводка</string>
+    <string name="make_sticker_hint">Перетаскивайте и масштабируйте фотографию, чтобы обрезать её. Перетаскивайте текст и эмодзи, чтобы разместить их.</string>
+    <string name="make_sticker_hint_layer">Перетащите, чтобы разместить.</string>
+    <string name="make_sticker_text_label">Текст</string>
+    <string name="make_sticker_cancel">Отмена</string>
+    <string name="make_sticker_add">Добавить</string>
+    <string name="make_sticker_emoji_title">Эмодзи стикера</string>
+    <string name="make_sticker_emoji_loading">Загрузка эмодзи</string>
+    <string name="make_sticker_emoji_smileys">Смайлы и эмоции</string>
+    <string name="make_sticker_emoji_people">Люди и тело</string>
+    <string name="make_sticker_emoji_animals">Животные и природа</string>
+    <string name="make_sticker_emoji_food">Еда и напитки</string>
+    <string name="make_sticker_emoji_travel">Путешествия и места</string>
+    <string name="make_sticker_emoji_activities">Занятия</string>
+    <string name="make_sticker_emoji_objects">Предметы</string>
+    <string name="make_sticker_emoji_symbols">Символы</string>
+    <string name="make_sticker_emoji_flags">Флаги</string>
+    <string name="make_sticker_add_to_set">Добавить в набор стикеров</string>
+    <string name="make_sticker_add_to_set_why">Выберите эмодзи, чтобы стикер появлялся в подсказках</string>
+    <string name="make_sticker_more_emoji">Другие эмодзи</string>
+    <string name="make_sticker_sets_loading">Загрузка ваших наборов стикеров</string>
+    <plurals name="make_sticker_set_size">
+        <item quantity="one">%1$d стикер</item><item quantity="few">%1$d стикера</item><item quantity="many">%1$d стикеров</item><item quantity="other">%1$d стикера</item>
+    </plurals>
+    <string name="make_sticker_new_set">Новый набор стикеров</string>
+    <string name="make_sticker_new_set_next">Название можно будет указать на следующем шаге</string>
+    <string name="make_sticker_add_to">Добавить в %1$s</string>
+    <string name="make_sticker_adding">Добавление стикера</string>
+    <string name="make_sticker_new_set_about">Ваш стикер станет первым в наборе. Telegram сделает набор общедоступным по ссылке, и любой пользователь сможет добавить его.</string>
+    <string name="make_sticker_set_title">Название</string>
+    <string name="make_sticker_set_link">Ссылка</string>
+    <string name="make_sticker_link_prefix" translatable="false">t.me/addstickers/</string>
+    <string name="make_sticker_link_checking">Проверка…</string>
+    <string name="make_sticker_link_free">Доступно</string>
+    <string name="make_sticker_link_taken">Эта ссылка уже занята другим набором</string>
+    <string name="make_sticker_link_invalid">Используйте от 5 до 64 букв, цифр и одиночных подчёркиваний. Первый символ должен быть буквой.</string>
+    <string name="make_sticker_create_set">Создать набор</string>
+    <string name="make_sticker_back">Назад</string>
+    <string name="make_sticker_added">Добавлено в %1$s</string>
+    <string name="make_sticker_share">Поделиться ссылкой</string>
+    <string name="make_sticker_done">Готово</string>
+    <string name="make_sticker_no_share">На этом телефоне нет приложения для отправки ссылки</string>
 </resources>
