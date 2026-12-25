@@ -1,3 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+<string name="suggested_post_title">Предложенная публикация</string>
+<string name="suggested_post_publishes_at">Будет опубликовано %1$s.</string>
+<string name="suggested_post_any_time">Будет опубликовано в выбранное администраторами канала время.</string>
+<string name="suggested_post_approved">Одобрено.</string>
+<string name="suggested_post_declined">Отклонено.</string>
+<plurals name="suggested_post_offers_stars">
+<item quantity="one">Предлагает %1$d звезду Telegram.</item><item quantity="few">Предлагает %1$d звезды Telegram.</item><item quantity="many">Предлагает %1$d звёзд Telegram.</item><item quantity="other">Предлагает %1$d звезды Telegram.</item>
+</plurals>
+<string name="suggested_post_offers_toncoin">Предлагает %1$s TON.</string>
+<string name="suggested_post_answer_elsewhere">Pingogram не поддерживает платежи: ответьте на это предложение в другом приложении Telegram.</string>
+<string name="suggested_post_approve">Одобрить</string>
+<string name="suggested_post_decline">Отклонить</string>
+<string name="suggested_post_approve_action">Одобрить предложенную публикацию</string>
+<string name="suggested_post_decline_action">Отклонить предложенную публикацию</string>
+<string name="suggested_post_approve_title">Опубликовать эту запись?</string>
+<string name="suggested_post_approve_text">Она появится в канале в указанное автором время или сразу.</string>
+<string name="suggested_post_decline_title">Отклонить эту публикацию?</string>
+<string name="suggested_post_decline_text">Автор получит уведомление. Вы можете указать причину.</string>
+<string name="suggested_post_comment">Комментарий (необязательно)</string>
+<string name="suggested_post_publish">Опубликовать</string>
+<string name="suggested_post_cancel">Отмена</string>
+<string name="composer_suggest_post">Предложить публикацию</string>
 </resources>
