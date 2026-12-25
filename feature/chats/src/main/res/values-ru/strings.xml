@@ -426,4 +426,222 @@
     <string name="create_auto_delete_day">1 день</string>
     <string name="create_auto_delete_week">1 неделя</string>
     <string name="create_auto_delete_month">1 месяц</string>
+
+    <string name="create_auto_delete_off_note">Сообщения останутся в чате, пока кто-нибудь не удалит их.</string>
+    <string name="create_auto_delete_note">Новые сообщения будут автоматически удаляться у всех по истечении этого времени.</string>
+    <string name="create_group">Создать</string>
+    <string name="create_channel_photo">Установить фото канала</string>
+    <string name="create_channel_name">Название канала</string>
+    <string name="create_channel_name_error">Введите название канала.</string>
+    <string name="create_channel_description">Описание (необязательно)</string>
+    <string name="create_channel_description_note">Расскажите, о чём ваш канал.</string>
+    <string name="create_channel_type">Тип канала</string>
+    <string name="create_private">Частный</string>
+    <string name="create_public">Публичный</string>
+    <string name="create_private_note">Присоединиться смогут только люди со ссылкой-приглашением.</string>
+    <string name="create_public_note">Любой пользователь сможет найти канал через поиск и подписаться на него.</string>
+    <string name="create_link">Ссылка</string>
+    <string name="create_link_prefix" translatable="false">t.me/</string>
+    <string name="create_link_note">Этой ссылкой можно поделиться, чтобы люди могли найти ваш канал.</string>
+    <string name="create_link_checking">Проверка…</string>
+    <string name="create_link_check_failed">Не удалось проверить ссылку. Вы всё равно можете попробовать её использовать.</string>
+    <plurals name="create_link_too_short">
+        <item quantity="one">Ссылка должна содержать не менее %d символа.</item>
+        <item quantity="few">Ссылка должна содержать не менее %d символов.</item>
+        <item quantity="many">Ссылка должна содержать не менее %d символов.</item>
+        <item quantity="other">Ссылка должна содержать не менее %d символа.</item>
+    </plurals>
+    <plurals name="create_link_too_long">
+        <item quantity="one">Ссылка должна содержать не более %d символа.</item>
+        <item quantity="few">Ссылка должна содержать не более %d символов.</item>
+        <item quantity="many">Ссылка должна содержать не более %d символов.</item>
+        <item quantity="other">Ссылка должна содержать не более %d символа.</item>
+    </plurals>
+    <string name="create_link_characters">Используйте только латинские буквы a–z, цифры 0–9 и символы подчёркивания.</string>
+    <string name="create_link_first_letter">Ссылка должна начинаться с буквы.</string>
+    <string name="create_link_ends_with_underscore">Ссылка не может заканчиваться символом подчёркивания.</string>
+    <string name="create_link_consecutive_underscores">В ссылке не может быть двух символов подчёркивания подряд.</string>
+    <string name="create_link_available">Ссылка t.me/%1$s доступна.</string>
+    <string name="create_link_invalid">Telegram не принимает эту ссылку.</string>
+    <string name="create_link_taken">Эта ссылка уже занята.</string>
+    <string name="create_link_for_sale">Эта ссылка продаётся на Fragment.</string>
+    <string name="create_link_unavailable">Эту ссылку нельзя использовать. Возможно, у вас уже слишком много публичных ссылок.</string>
+    <string name="create_link_loading">Загрузка ссылки-приглашения</string>
+    <string name="create_link_copy">Копировать</string>
+    <string name="create_link_share">Поделиться</string>
+    <string name="create_link_copied">Ссылка скопирована</string>
+    <string name="create_channel_members">Добавить подписчиков</string>
+    <string name="add_members_title">Добавить участников</string>
+    <plurals name="create_not_added_title">
+        <item quantity="one">Не удалось добавить %d человека</item>
+        <item quantity="few">Не удалось добавить %d человек</item>
+        <item quantity="many">Не удалось добавить %d человек</item>
+        <item quantity="other">Не удалось добавить %d человека</item>
+    </plurals>
+    <string name="create_not_added_text">Настройки конфиденциальности этих пользователей не позволяют добавлять их в группы. Вместо этого вы можете отправить им ссылку-приглашение.</string>
+    <string name="create_not_added_text_channel">Настройки конфиденциальности этих пользователей не позволяют добавлять их в каналы. Вместо этого вы можете отправить им ссылку-приглашение.</string>
+    <string name="create_not_added_share">Поделиться ссылкой-приглашением</string>
+    <string name="create_not_added_ok">ОК</string>
+    <string name="stories_your_story">Ваша история</string>
+    <string name="stories_add_story">Добавить историю</string>
+    <string name="stories_posting_percent">Публикация: %1$d%%</string>
+    <string name="stories_posting">Публикация…</string>
+    <string name="stories_not_posted">Не опубликовано</string>
+    <plurals name="stories_upload_title">
+        <item quantity="one">Публикация %1$d истории</item>
+        <item quantity="few">Публикация %1$d историй</item>
+        <item quantity="many">Публикация %1$d историй</item>
+        <item quantity="other">Публикация %1$d истории</item>
+    </plurals>
+    <string name="stories_upload_title_one">Публикация вашей истории</string>
+    <plurals name="stories_upload_failed_title">
+        <item quantity="one">Не удалось опубликовать %1$d историю</item>
+        <item quantity="few">Не удалось опубликовать %1$d истории</item>
+        <item quantity="many">Не удалось опубликовать %1$d историй</item>
+        <item quantity="other">Не удалось опубликовать %1$d истории</item>
+    </plurals>
+    <string name="stories_upload_failed_title_one">Не удалось опубликовать вашу историю</string>
+    <string name="stories_upload_sent">Отправлено: %1$d%%</string>
+    <string name="stories_upload_waiting">Ожидание отправки</string>
+    <string name="stories_upload_note">Продолжайте пользоваться Pingogram, пока идёт публикация. При остановке неопубликованные материалы будут удалены.</string>
+    <string name="stories_upload_stop">Остановить публикацию</string>
+    <string name="stories_upload_remove">Удалить</string>
+    <string name="stories_upload_view">Посмотреть свою историю</string>
+    <plurals name="stories_count">
+        <item quantity="one">%d история</item>
+        <item quantity="few">%d истории</item>
+        <item quantity="many">%d историй</item>
+        <item quantity="other">%d истории</item>
+    </plurals>
+    <string name="stories_a11y_unseen">не просмотрена</string>
+    <string name="stories_a11y_seen">просмотрена</string>
+    <string name="chat_list_focus_pill">Фокус: %1$s</string>
+    <string name="chat_list_focus_pill_until">Фокус: %1$s · до %2$s</string>
+    <string name="chat_list_focus_pill_spoken">%1$s. Нажмите, чтобы переключить.</string>
+    <string name="chat_list_focus_switch">Переключить режим фокусировки</string>
+    <string name="chat_list_focus_title">Фокусировка</string>
+    <string name="chat_list_focus_manage">Управление</string>
+    <string name="chat_list_focus_off">Выключено</string>
+    <string name="chat_list_focus_off_summary">Все уведомления работают как обычно</string>
+    <string name="chat_list_focus_until_schedule">До %1$s (по расписанию)</string>
+    <string name="chat_list_focus_until">До %1$s</string>
+    <string name="chat_list_focus_until_off">Пока вы не выключите режим</string>
+    <string name="chat_list_focus_starts">Начнётся в %1$s</string>
+    <string name="chat_list_focus_by_hand">Вручную</string>
+    <string name="chat_list_focus_keep">Оставить включённым</string>
+    <string name="chat_list_focus_keep_until">До %1$s</string>
+    <string name="chat_list_focus_keep_hour">1 час</string>
+    <string name="chat_list_focus_keep_off">Пока я не выключу режим</string>
+    <plurals name="catch_up_chip">
+        <item quantity="one">Разобрать · %d чат</item>
+        <item quantity="few">Разобрать · %d чата</item>
+        <item quantity="many">Разобрать · %d чатов</item>
+        <item quantity="other">Разобрать · %d чата</item>
+    </plurals>
+    <plurals name="catch_up_chip_description">
+        <item quantity="one">Разобрать, %d непрочитанный чат</item>
+        <item quantity="few">Разобрать, %d непрочитанных чата</item>
+        <item quantity="many">Разобрать, %d непрочитанных чатов</item>
+        <item quantity="other">Разобрать, %d непрочитанного чата</item>
+    </plurals>
+    <string name="catch_up_title">Разобрать непрочитанное</string>
+    <string name="catch_up_close">Закрыть режим разбора</string>
+    <string name="catch_up_settings">Настройки разбора</string>
+    <string name="catch_up_position">%1$d из %2$d · %3$s</string>
+    <plurals name="catch_up_minutes_left">
+        <item quantity="one">осталась примерно %d минута</item>
+        <item quantity="few">осталось примерно %d минуты</item>
+        <item quantity="many">осталось примерно %d минут</item>
+        <item quantity="other">осталось примерно %d минуты</item>
+    </plurals>
+    <string name="catch_up_progress">Чат %1$d из %2$d</string>
+    <plurals name="catch_up_card">
+        <item quantity="one">%1$s, %2$d непрочитанное</item>
+        <item quantity="few">%1$s, %2$d непрочитанных</item>
+        <item quantity="many">%1$s, %2$d непрочитанных</item>
+        <item quantity="other">%1$s, %2$d непрочитанного</item>
+    </plurals>
+    <plurals name="catch_up_unread">
+        <item quantity="one">%d непрочитанное</item>
+        <item quantity="few">%d непрочитанных</item>
+        <item quantity="many">%d непрочитанных</item>
+        <item quantity="other">%d непрочитанного</item>
+    </plurals>
+    <plurals name="catch_up_mentions">
+        <item quantity="one">%d упоминание</item>
+        <item quantity="few">%d упоминания</item>
+        <item quantity="many">%d упоминаний</item>
+        <item quantity="other">%d упоминания</item>
+    </plurals>
+    <string name="catch_up_since">с %s</string>
+    <string name="catch_up_separator">" · "</string>
+    <plurals name="catch_up_earlier">
+        <item quantity="one">%d более раннее сообщение</item>
+        <item quantity="few">%d более ранних сообщения</item>
+        <item quantity="many">%d более ранних сообщений</item>
+        <item quantity="other">%d более раннего сообщения</item>
+    </plurals>
+    <string name="catch_up_mark_as_read">Отметить как прочитанное</string>
+    <string name="catch_up_reply">Ответить, не выходя из режима</string>
+    <string name="catch_up_reply_placeholder">Ответить</string>
+    <string name="catch_up_reply_to">Ответить пользователю %s</string>
+    <string name="catch_up_reply_to_message">Ответить на это сообщение</string>
+    <string name="catch_up_reply_cancel">Отменить ответ</string>
+    <string name="catch_up_send_and_next">Отправить и перейти дальше</string>
+    <string name="catch_up_reply_note">После отправки чат будет отмечен как прочитанный, и вы перейдёте к следующему.</string>
+    <string name="catch_up_open_chat">Открыть чат</string>
+    <string name="catch_up_skip">Пропустить</string>
+    <string name="catch_up_stamp_read">ПРОЧИТАНО</string>
+    <string name="catch_up_stamp_skip">ПРОПУСТИТЬ</string>
+    <string name="catch_up_swipe_hint">Смахните в сторону, чтобы отметить как прочитанное, или обратно, чтобы пропустить</string>
+    <string name="catch_up_done_title">Всё просмотрено</string>
+    <plurals name="catch_up_done_summary">
+        <item quantity="one">%1$d чат за %2$s. Отлично!</item>
+        <item quantity="few">%1$d чата за %2$s. Отлично!</item>
+        <item quantity="many">%1$d чатов за %2$s. Отлично!</item>
+        <item quantity="other">%1$d чата за %2$s. Отлично!</item>
+    </plurals>
+    <string name="catch_up_done_holidays">Pingogram поздравляет вас с праздниками</string>
+    <plurals name="catch_up_done_minutes">
+        <item quantity="one">%d минута</item>
+        <item quantity="few">%d минуты</item>
+        <item quantity="many">%d минут</item>
+        <item quantity="other">%d минуты</item>
+    </plurals>
+    <plurals name="catch_up_done_read">
+        <item quantity="one">%1$d прочитан</item>
+        <item quantity="few">%1$d прочитано</item>
+        <item quantity="many">%1$d прочитано</item>
+        <item quantity="other">%1$d прочитано</item>
+    </plurals>
+    <plurals name="catch_up_done_replied">
+        <item quantity="one">%1$d ответ</item>
+        <item quantity="few">%1$d ответа</item>
+        <item quantity="many">%1$d ответов</item>
+        <item quantity="other">%1$d ответа</item>
+    </plurals>
+    <plurals name="catch_up_done_skipped">
+        <item quantity="one">%1$d пропущен</item>
+        <item quantity="few">%1$d пропущено</item>
+        <item quantity="many">%1$d пропущено</item>
+        <item quantity="other">%1$d пропущено</item>
+    </plurals>
+    <string name="catch_up_back">Вернуться к чатам</string>
+    <plurals name="catch_up_review_skipped">
+        <item quantity="one">Просмотреть %d пропущенный чат</item>
+        <item quantity="few">Просмотреть %d пропущенных чата</item>
+        <item quantity="many">Просмотреть %d пропущенных чатов</item>
+        <item quantity="other">Просмотреть %d пропущенного чата</item>
+    </plurals>
+    <string name="catch_up_empty_title">Нечего просматривать</string>
+    <string name="catch_up_empty_body">Нет чатов с непрочитанными сообщениями. Чаты и каналы с отключёнными уведомлениями не учитываются, если вы не включите их отдельно.</string>
+    <string name="catch_up_settings_title">Разбор непрочитанного</string>
+    <string name="catch_up_include_muted">Включать чаты и каналы без уведомлений</string>
+    <string name="catch_up_include_muted_summary">Они тоже будут отображаться в режиме разбора. Настройка сохраняется на этом устройстве.</string>
+    <string name="restore_prompt_title_folder">Восстановить данные из резервной копии от %1$s?</string>
+    <string name="restore_prompt_title_file">Восстановить настройки из резервной копии?</string>
+    <string name="restore_prompt_body">Ваши настройки, закладки, напоминания, уведомления по ключевым словам и фрагменты текста. Эти данные хранятся только на этом телефоне.</string>
+    <string name="restore_prompt_not_now">Не сейчас</string>
+    <string name="restore_prompt_restore">Восстановить</string>
+    <string name="restore_prompt_choose">Выбрать файл</string>
 </resources>
