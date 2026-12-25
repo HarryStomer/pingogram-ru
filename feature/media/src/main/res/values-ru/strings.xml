@@ -83,4 +83,74 @@
     <string name="media_delete_for_everyone">Удалить у всех</string>
     <string name="media_delete_confirm">Удалить</string>
     <string name="media_delete_cancel">Отмена</string>
+    <string name="story_viewer_title">Истории</string>
+    <string name="story_viewer_loading">Загрузка историй</string>
+    <string name="story_yours">Ваша история</string>
+    <string name="story_a11y_photo">Фотоистория от %1$s, %2$s</string>
+    <string name="story_a11y_video">Видеоистория от %1$s, %2$s</string>
+    <string name="story_a11y_live">Прямая трансляция от %1$s, %2$s</string>
+    <string name="story_a11y_story">История от %1$s, %2$s</string>
+    <string name="story_a11y_place">История %1$d из %2$d</string>
+    <string name="story_next">Следующая история</string>
+    <string name="story_previous">Предыдущая история</string>
+    <string name="story_loading">Загрузка истории…</string>
+    <string name="story_release_to_continue">Отпустите, чтобы продолжить</string>
+    <string name="story_pause">Пауза</string>
+    <string name="story_resume">Продолжить</string>
+    <string name="story_close">Закрыть</string>
+    <string name="story_mute">Выключить звук</string>
+    <string name="story_unmute">Включить звук</string>
+    <string name="story_age_now">сейчас</string>
+    <string name="story_reply_placeholder">Ответить лично…</string>
+    <string name="story_send">Отправить ответ</string>
+    <string name="story_reply_sent">Ответ отправлен</string>
+    <plurals name="story_views">
+        <item quantity="one">%d просмотр</item><item quantity="few">%d просмотра</item><item quantity="many">%d просмотров</item><item quantity="other">%d просмотра</item>
+    </plurals>
+    <string name="story_views_with_reactions">%1$s · ❤ %2$d</string>
+    <plurals name="story_views_description">
+        <item quantity="one">Просмотрено: %d</item><item quantity="few">Просмотрено: %d</item><item quantity="many">Просмотрено: %d</item><item quantity="other">Просмотрено: %d</item>
+    </plurals>
+    <plurals name="story_reactions">
+        <item quantity="one">%d реакция</item><item quantity="few">%d реакции</item><item quantity="many">%d реакций</item><item quantity="other">%d реакции</item>
+    </plurals>
+    <string name="story_views_pill_description">%1$s, %2$s. Открывает список зрителей</string>
+    <plurals name="story_viewers_title">
+        <item quantity="one">%d зритель</item><item quantity="few">%d зрителя</item><item quantity="many">%d зрителей</item><item quantity="other">%d зрителя</item>
+    </plurals>
+    <string name="story_viewers_search">Поиск зрителей</string>
+    <string name="story_viewers_all">Все %1$d</string>
+    <string name="story_viewers_reactions">Реакции %1$d</string>
+    <string name="story_viewers_contacts">Контакты</string>
+    <string name="story_viewers_empty">Пока никто не посмотрел историю</string>
+    <string name="story_viewers_none_found">Зрители не найдены</string>
+    <string name="story_viewers_try_again">Повторить</string>
+    <string name="story_viewers_note">Списки зрителей хранятся в течение 24 часов после окончания истории. Просмотр этих списков позже доступен с Telegram Premium.</string>
+    <string name="story_viewer_reacted">%1$s, %2$s, поставил(а) реакцию %3$s</string>
+    <string name="story_viewer_row">%1$s, %2$s</string>
+    <string name="story_more">Другие действия</string>
+    <string name="story_delete">Удалить</string>
+    <string name="story_delete_title">Удалить эту историю?</string>
+    <string name="story_delete_body">Она исчезнет у всех, кто может её видеть, вместе с просмотрами и реакциями.</string>
+    <string name="story_delete_confirm">Удалить</string>
+    <string name="story_delete_cancel">Отмена</string>
+    <string name="story_deleted">История удалена</string>
+    <string name="story_react">Поставить реакцию</string>
+    <string name="story_share">Поделиться историей</string>
+    <string name="story_reaction_chosen">Ваша реакция: %1$s. Изменить реакцию</string>
+    <string name="story_playback_failed">Не удалось воспроизвести это видео</string>
+    <string name="story_live_title">Прямой эфир</string>
+    <string name="story_live_body">Смотрите эфир на экране голосового чата. Другие зрители могут увидеть, что вы присоединились.</string>
+    <string name="story_live_watch">Смотреть эфир</string>
+    <string name="story_live_chip">LIVE</string>
+    <string name="story_live_skip">Пропустить прямой эфир</string>
+    <string name="story_live_is_live_title">%1$s в прямом эфире: %2$s</string>
+    <string name="story_live_is_live">%1$s ведёт прямой эфир</string>
+    <plurals name="story_live_watching">
+        <item quantity="one">%d зритель</item><item quantity="few">%d зрителя</item><item quantity="many">%d зрителей</item><item quantity="other">%d зрителя</item>
+    </plurals>
+    <string name="story_unsupported_title">Не удаётся показать эту историю</string>
+    <string name="story_unsupported_body">Pingogram пока не поддерживает отображение историй этого типа.</string>
+    <string name="story_unavailable_title">История недоступна</string>
+    <string name="story_unavailable_body">История была удалена, срок её действия истёк или автор изменил настройки доступа. Переход к следующей истории…</string>
 </resources>
