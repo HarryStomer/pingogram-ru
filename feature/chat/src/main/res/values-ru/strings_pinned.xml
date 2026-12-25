@@ -1,3 +1,28 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+<string name="pinned_short">Закреплено</string>
+<string name="pinned_short_of">Закреплено · %1$d&#160;из&#160;%2$d</string>
+<string name="pinned_show">Показать в чате</string>
+<string name="pinned_list">Все закреплённые сообщения</string>
+<string name="pinned_unpin">Открепить сообщение</string>
+<string name="pinned_hide">Скрыть закреплённые сообщения</string>
+<string name="pinned_hidden">Закреплённые сообщения скрыты. Они снова появятся, когда будет закреплено новое сообщение.</string>
+<string name="pinned_page_title">Закреплённые сообщения</string>
+<plurals name="pinned_page_count">
+<item quantity="one">%1$d сообщение</item><item quantity="few">%1$d сообщения</item><item quantity="many">%1$d сообщений</item><item quantity="other">%1$d сообщения</item>
+</plurals>
+<string name="pinned_back">Вернуться в чат</string>
+<string name="pinned_search">Поиск закреплённых сообщений</string>
+<string name="pinned_unpin_all">Открепить все</string>
+<string name="pinned_jump">Перейти к сообщению</string>
+<string name="pinned_empty_title">Нет закреплённых сообщений</string>
+<string name="pinned_empty_body">Закреплённые в этом чате сообщения будут отображаться здесь.</string>
+<string name="pinned_none_found_title">Закреплённые сообщения не найдены</string>
+<string name="pinned_none_found_body">Попробуйте другие слова.</string>
+<string name="pinned_error_title">Не удалось загрузить закреплённые сообщения</string>
+<string name="pinned_unpin_all_title">Открепить все сообщения?</string>
+<string name="pinned_unpin_all_body">Они останутся в чате, но будут откреплены для всех.</string>
+<string name="pinned_unpin_all_confirm">Открепить все</string>
+<string name="pinned_unpin_all_cancel">Отмена</string>
+<string name="pinned_unpinned_all">Все сообщения откреплены</string>
 </resources>
