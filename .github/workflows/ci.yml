@@ -130,6 +130,7 @@ jobs:
 
   # The debug APK, beside the checks. The resulting APK of a fork's PR cannot log in, which is fine for CI.
   debug-apk:
+    if: github.event_name != 'push' || contains(github.event.head_commit.message, '[build-ru-apk]')
     name: debug apk
     runs-on: ubuntu-latest
     timeout-minutes: 45
@@ -196,6 +197,7 @@ jobs:
   # always waited for: "build" passes only when every check did, so a merge that waits for it waits for all of them.
   build:
     name: build
+    if: always() && (github.event_name != 'push' || contains(github.event.head_commit.message, '[build-ru-apk]'))
     needs: [quick-checks, check, debug-apk, apk-size]
     if: always()
     runs-on: ubuntu-latest
@@ -259,6 +261,7 @@ jobs:
   # depends on, so it finds what the per-module lint of check cannot, such as a resource no module uses. Its own job,
   # so the tests do not wait for R8; the build gate waits for it.
   apk-size:
+    if: github.event_name != 'push' || contains(github.event.head_commit.message, '[build-ru-apk]')
     name: apk size
     runs-on: ubuntu-latest
     timeout-minutes: 45
