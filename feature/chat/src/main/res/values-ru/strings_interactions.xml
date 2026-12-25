@@ -1,3 +1,43 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+<string name="message_action_seen_by">Просмотрели</string>
+<string name="message_action_reactions">Реакции</string>
+<string name="interactions_title_seen">Просмотрели</string>
+<string name="interactions_title_reactions">Реакции</string>
+<string name="interactions_tab_seen">Просмотры</string>
+<string name="interactions_tab_all">Все</string>
+<plurals name="interactions_tab_seen_count">
+<item quantity="one">Просмотрел %1$d человек</item><item quantity="few">Просмотрели %1$d человека</item><item quantity="many">Просмотрели %1$d человек</item><item quantity="other">Просмотрели %1$d человека</item>
+</plurals>
+<plurals name="interactions_tab_all_count">
+<item quantity="one">Все реакции, %1$d</item><item quantity="few">Все реакции, %1$d</item><item quantity="many">Все реакции, %1$d</item><item quantity="other">Все реакции, %1$d</item>
+</plurals>
+<plurals name="interactions_tab_reaction_count">
+<item quantity="one">%1$s, %2$d реакция</item><item quantity="few">%1$s, %2$d реакции</item><item quantity="many">%1$s, %2$d реакций</item><item quantity="other">%1$s, %2$d реакции</item>
+</plurals>
+<string name="interactions_seen_today">Просмотрено в %1$s</string>
+<string name="interactions_seen_yesterday">Просмотрено вчера в %1$s</string>
+<string name="interactions_seen_on">Просмотрено %1$s в %2$s</string>
+<string name="interactions_reacted_today">Поставлена реакция в %1$s</string>
+<string name="interactions_reacted_yesterday">Реакция поставлена вчера в %1$s</string>
+<string name="interactions_reacted_on">Реакция поставлена %1$s в %2$s</string>
+<string name="interactions_reacted_with">поставил(а) реакцию %1$s</string>
+<string name="interactions_empty_seen_title">Пока никто не просмотрел сообщение</string>
+<string name="interactions_empty_seen_body">Здесь отображаются участники, прочитавшие сообщение, пока Telegram хранит эти данные.</string>
+<string name="interactions_empty_reactions_title">Нет реакций</string>
+<string name="interactions_empty_reactions_body">Реакции, которые были отменены, здесь не отображаются.</string>
+<string name="interactions_error_title">Не удалось загрузить список</string>
+<string name="interactions_retry">Повторить</string>
+<string name="interactions_loading">Загрузка</string>
+<string name="interactions_options_for">Действия для %1$s</string>
+<string name="interactions_remove_one">Удалить реакцию</string>
+<string name="interactions_remove_all">Удалить все недавние реакции</string>
+<string name="interactions_remove_one_title">Удалить реакцию пользователя %1$s?</string>
+<string name="interactions_remove_all_title">Удалить все недавние реакции пользователя %1$s?</string>
+<string name="interactions_remove_one_text">Реакция будет удалена из этого сообщения для всех.</string>
+<string name="interactions_remove_all_text">Недавние реакции пользователя будут удалены из всех сообщений этого чата для всех.</string>
+<string name="interactions_remove">Удалить</string>
+<string name="interactions_remove_cancel">Отмена</string>
+<string name="interactions_removed_one">Реакция удалена</string>
+<string name="interactions_removed_all">Недавние реакции удалены</string>
 </resources>
