@@ -124,5 +124,4 @@
     <string name="demo_bot_result_market">Рынок</string>
     <string name="demo_bot_result_market_description">Ряды на субботнем утреннем рынке.</string>
     <string name="demo_voice_chat_title">Вечер чтения</string>
-    <string name="demo_group_spanish" translatable="false">¿Alguien quiere café antes de la reunión?</string>
 </resources>
