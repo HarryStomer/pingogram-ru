@@ -285,4 +285,127 @@
     <string name="chat_info_filter_admins">Администраторы</string>
     <string name="chat_info_filter_restricted">С ограничениями</string>
     <string name="chat_info_filter_removed">Удалённые</string>
+    <string name="chat_info_section_administration">Управление</string>
+    <string name="chat_info_edit">Фото, название и описание</string>
+    <string name="chat_info_permissions">Разрешения</string>
+    <string name="chat_info_permissions_allowed">Разрешено: %1$s из %2$s</string>
+    <string name="chat_info_administrators">Администраторы</string>
+    <string name="chat_info_invite_links">Ссылки-приглашения</string>
+    <string name="chat_info_restricted">Пользователи с ограничениями</string>
+    <string name="chat_info_removed">Удалённые пользователи</string>
+    <string name="chat_info_save">Сохранить</string>
+    <string name="chat_info_saving">Сохранение</string>
+    <string name="chat_info_group_photo">Фотография группы</string>
+    <string name="chat_info_channel_photo">Фотография канала</string>
+    <string name="chat_info_remove_photo_title">Удалить фотографию группы?</string>
+    <string name="chat_info_remove_photo_title_channel">Удалить фотографию канала?</string>
+    <string name="chat_info_remove_photo_text">Вместо неё участники увидят инициалы группы.</string>
+    <string name="chat_info_remove_photo_text_channel">Вместо неё подписчики увидят инициалы канала.</string>
+    <string name="chat_info_remove_photo_confirm">Удалить</string>
+    <string name="chat_info_group_name">Название группы</string>
+    <string name="chat_info_channel_name">Название канала</string>
+    <string name="chat_info_description_note">Описание могут прочитать все, кто найдёт этот чат.</string>
+    <string name="chat_info_promote_title">Назначить администратором</string>
+    <string name="chat_info_rights_title">Права администратора</string>
+    <string name="chat_info_restrictions_title">Ограничения</string>
+    <string name="chat_info_rights_header">Что может делать этот администратор</string>
+    <string name="chat_info_restrictions_header">Что может делать этот участник</string>
+    <string name="chat_info_right_change_info">Изменять информацию о чате</string>
+    <string name="chat_info_right_post_messages">Публиковать сообщения</string>
+    <string name="chat_info_right_edit_messages">Изменять чужие сообщения</string>
+    <string name="chat_info_right_delete_messages">Удалять сообщения</string>
+    <string name="chat_info_right_restrict_members">Блокировать участников и ограничивать их права</string>
+    <string name="chat_info_right_invite_users">Приглашать пользователей</string>
+    <string name="chat_info_right_pin_messages">Закреплять сообщения</string>
+    <string name="chat_info_right_manage_video_chats">Управлять видеочатами</string>
+    <string name="chat_info_right_post_stories">Публиковать истории</string>
+    <string name="chat_info_right_edit_stories">Изменять чужие истории</string>
+    <string name="chat_info_right_delete_stories">Удалять чужие истории</string>
+    <string name="chat_info_right_manage_direct_messages">Управлять личными сообщениями канала</string>
+    <string name="chat_info_right_manage_tags">Изменять теги участников</string>
+    <string name="chat_info_right_send_welcome_messages">Управлять приветственными сообщениями</string>
+    <string name="chat_info_right_promote_members">Назначать администраторов</string>
+    <string name="chat_info_right_anonymous">Оставаться анонимным</string>
+    <string name="chat_info_permissions_header">Что могут делать участники</string>
+    <string name="chat_info_permission_send_messages">Отправлять сообщения</string>
+    <string name="chat_info_permission_send_photos">Отправлять фотографии</string>
+    <string name="chat_info_permission_send_videos">Отправлять видео</string>
+    <string name="chat_info_permission_send_files">Отправлять файлы</string>
+    <string name="chat_info_permission_send_music">Отправлять музыку</string>
+    <string name="chat_info_permission_send_voice">Отправлять голосовые сообщения</string>
+    <string name="chat_info_permission_send_video_messages">Отправлять видеосообщения</string>
+    <string name="chat_info_permission_send_stickers">Отправлять стикеры и GIF</string>
+    <string name="chat_info_permission_send_polls">Создавать опросы</string>
+    <string name="chat_info_permission_link_previews">Добавлять предпросмотр ссылок</string>
+    <string name="chat_info_permission_react">Ставить реакции на сообщения</string>
+    <string name="chat_info_permission_edit_tag">Устанавливать собственный тег</string>
+    <string name="chat_info_permission_add_members">Добавлять участников</string>
+    <string name="chat_info_add_members">Добавить участников</string>
+    <string name="chat_info_add_subscribers">Добавить подписчиков</string>
+    <string name="chat_info_permission_pin_messages">Закреплять сообщения</string>
+    <string name="chat_info_permission_change_info">Изменять информацию о чате</string>
+    <string name="chat_info_slow_mode">Медленный режим</string>
+    <string name="chat_info_slow_mode_summary">Время ожидания между сообщениями участников</string>
+    <string name="chat_info_slow_mode_off">Выключен</string>
+    <plurals name="chat_info_slow_mode_seconds">
+        <item quantity="one">Каждые %1$d секунду</item><item quantity="few">Каждые %1$d секунды</item><item quantity="many">Каждые %1$d секунд</item><item quantity="other">Каждые %1$d секунды</item>
+    </plurals>
+    <plurals name="chat_info_slow_mode_minutes">
+        <item quantity="one">Каждую %1$d минуту</item><item quantity="few">Каждые %1$d минуты</item><item quantity="many">Каждые %1$d минут</item><item quantity="other">Каждые %1$d минуты</item>
+    </plurals>
+    <string name="chat_info_slow_mode_minutes_one">Каждую минуту</string>
+    <plurals name="chat_info_slow_mode_hours">
+        <item quantity="one">Каждый %1$d час</item><item quantity="few">Каждые %1$d часа</item><item quantity="many">Каждые %1$d часов</item><item quantity="other">Каждые %1$d часа</item>
+    </plurals>
+    <string name="chat_info_slow_mode_hours_one">Каждый час</string>
+    <string name="chat_info_primary_link">Основная ссылка</string>
+    <string name="chat_info_your_links">Ваши ссылки</string>
+    <string name="chat_info_revoked_links">Отозванные ссылки</string>
+    <string name="chat_info_link_create">Создать новую ссылку</string>
+    <string name="chat_info_link_copy">Копировать</string>
+    <string name="chat_info_link_share">Поделиться</string>
+    <string name="chat_info_link_edit">Изменить</string>
+    <string name="chat_info_link_revoke">Отозвать ссылку</string>
+    <string name="chat_info_link_delete">Удалить</string>
+    <string name="chat_info_link_delete_named">Удалить %1$s</string>
+    <string name="chat_info_links_delete_all">Удалить все отозванные ссылки</string>
+    <plurals name="chat_info_link_joined">
+        <item quantity="one">Вступил(а) %1$d человек</item><item quantity="few">Вступили %1$d человека</item><item quantity="many">Вступили %1$d человек</item><item quantity="other">Вступили %1$d человека</item>
+    </plurals>
+    <plurals name="chat_info_link_requests">
+        <item quantity="one">Ожидает одобрения %1$d человек</item><item quantity="few">Ожидают одобрения %1$d человека</item><item quantity="many">Ожидают одобрения %1$d человек</item><item quantity="other">Ожидают одобрения %1$d человека</item>
+    </plurals>
+    <string name="chat_info_link_detail">%1$s · %2$s</string>
+    <string name="chat_info_link_expires">Истекает %1$s</string>
+    <string name="chat_info_link_state_expired">Истекла</string>
+    <string name="chat_info_link_state_full">Лимит достигнут</string>
+    <string name="chat_info_link_state_revoked">Отозвана</string>
+    <string name="chat_info_link_revoke_title">Отозвать эту ссылку?</string>
+    <string name="chat_info_link_revoke_text">По ней больше никто не сможет вступить. Уже вступившие участники останутся.</string>
+    <string name="chat_info_link_revoke_primary_text">По ней больше никто не сможет вступить, а вместо неё будет создана новая основная ссылка. Уже вступившие участники останутся.</string>
+    <string name="chat_info_link_revoke_confirm">Отозвать</string>
+    <string name="chat_info_link_delete_title">Удалить эту ссылку?</string>
+    <string name="chat_info_links_delete_all_title">Удалить все отозванные ссылки?</string>
+    <string name="chat_info_link_delete_text">Удалённые ссылки нельзя восстановить.</string>
+    <string name="chat_info_link_revoked">Ссылка отозвана</string>
+    <string name="chat_info_link_deleted">Ссылка удалена</string>
+    <string name="chat_info_links_deleted">Отозванные ссылки удалены</string>
+    <string name="chat_info_link_new_title">Новая ссылка-приглашение</string>
+    <string name="chat_info_link_edit_title">Изменить ссылку-приглашение</string>
+    <string name="chat_info_link_name">Название (необязательно)</string>
+    <string name="chat_info_link_name_note">Видно только администраторам. %1$d/%2$d</string>
+    <string name="chat_info_link_expires_header">Срок действия</string>
+    <string name="chat_info_link_never">Никогда</string>
+    <string name="chat_info_link_in_hour">Через 1 час</string>
+    <string name="chat_info_link_in_day">Через 1 день</string>
+    <string name="chat_info_link_in_week">Через 1 неделю</string>
+    <string name="chat_info_link_on">Дата: %1$s</string>
+    <string name="chat_info_link_limit_header">Ограничить количество участников</string>
+    <string name="chat_info_link_no_limit">Без ограничений</string>
+    <plurals name="chat_info_link_limit">
+        <item quantity="one">%1$s человек</item><item quantity="few">%1$s человека</item><item quantity="many">%1$s человек</item><item quantity="other">%1$s человека</item>
+    </plurals>
+    <string name="chat_info_link_requests_switch">Запрашивать одобрение администратора</string>
+    <string name="chat_info_link_requests_summary">Администраторы одобряют каждого, кто вступает по этой ссылке</string>
+    <string name="chat_info_link_create_button">Создать ссылку</string>
 </resources>
