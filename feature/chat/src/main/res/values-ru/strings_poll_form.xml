@@ -1,3 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+<string name="poll_description">Описание (необязательно)</string>
+<string name="poll_add_media">Добавить медиафайл</string>
+<string name="poll_change_media">Изменить медиафайл</string>
+<string name="poll_remove_media">Удалить фотографию</string>
+<string name="poll_media_photo">Фотография</string>
+<string name="poll_media_preparing">Подготовка фотографии…</string>
+<string name="poll_photo_only">В опросы можно добавлять только фотографии</string>
+<string name="poll_option_count">%1$d из %2$d</string>
+<string name="poll_option_link">Ссылка для варианта %1$d</string>
+<string name="poll_option_link_field">Ссылка</string>
+<string name="poll_reorder_option">Изменить порядок варианта %1$d</string>
+<string name="poll_move_up">Переместить вверх</string>
+<string name="poll_move_down">Переместить вниз</string>
+<string name="poll_explanation_field">Пояснение (необязательно)</string>
+<string name="poll_explanation_note">Показывается после того, как пользователь ответит</string>
+<string name="poll_revoting">Разрешить менять голос</string>
+<string name="poll_hide_results">Скрыть результаты</string>
+<string name="poll_hide_results_note">Участники увидят результаты после завершения опроса</string>
+<string name="poll_shuffle">Перемешать варианты</string>
+<string name="poll_adding_options">Разрешить участникам добавлять варианты</string>
+<string name="poll_adding_options_note">Только в публичных опросах вне каналов</string>
+<string name="poll_closes">Завершение</string>
+<string name="poll_closes_never">Никогда</string>
+<string name="poll_closes_hour">1 ч</string>
+<string name="poll_closes_day">1 день</string>
+<string name="poll_closes_custom">Свой срок</string>
 </resources>
