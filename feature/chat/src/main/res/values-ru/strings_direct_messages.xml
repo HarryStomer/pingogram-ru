@@ -1,3 +1,37 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <plurals name="direct_subtitle_people">
+        <item quantity="one">Написал %1$d человек</item>
+        <item quantity="few">Написали %1$d человека</item>
+        <item quantity="many">Написали %1$d человек</item>
+        <item quantity="other">Написали %1$d человека</item>
+    </plurals>
+    <plurals name="direct_subtitle_unread">
+        <item quantity="one">%1$s · %2$d непрочитанное</item>
+        <item quantity="few">%1$s · %2$d непрочитанных</item>
+        <item quantity="many">%1$s · %2$d непрочитанных</item>
+        <item quantity="other">%1$s · %2$d непрочитанного</item>
+    </plurals>
+    <string name="direct_search">Поиск по именам</string>
+    <string name="direct_filter_all">Все</string>
+    <string name="direct_filter_unread">Непрочитанные</string>
+    <string name="direct_filter_paid">Платные</string>
+    <string name="direct_filter_count">%1$s · %2$d</string>
+    <string name="direct_sender_unknown">Неизвестный отправитель</string>
+    <string name="direct_menu">Открыть параметры</string>
+    <string name="direct_mark_read">Отметить как прочитанное</string>
+    <string name="direct_mark_unread">Отметить как непрочитанное</string>
+    <string name="direct_paid">Платит за каждое сообщение</string>
+    <string name="direct_marked_unread">Отмечено как непрочитанное</string>
+    <plurals name="direct_unread">
+        <item quantity="one">%1$d непрочитанное сообщение</item>
+        <item quantity="few">%1$d непрочитанных сообщения</item>
+        <item quantity="many">%1$d непрочитанных сообщений</item>
+        <item quantity="other">%1$d непрочитанного сообщения</item>
+    </plurals>
+    <string name="direct_empty_title">Пока нет сообщений</string>
+    <string name="direct_empty_body">Когда люди будут писать каналу, их переписки появятся здесь.</string>
+    <string name="direct_empty_filtered_title">Здесь никого нет</string>
+    <string name="direct_empty_filtered_body">Нет переписок, соответствующих этому фильтру или запросу.</string>
+    <string name="direct_error_title">Не удалось загрузить сообщения</string>
 </resources>
