@@ -1724,7 +1724,6 @@
     <string name="settings_downloads_keep_out_of_gallery">Не показывать в галерее</string>
     <string name="settings_downloads_keep_out_of_gallery_summary">Фотографии и видео, сохранённые в эту папку, не отображаются в приложениях-галереях</string>
     <string name="settings_downloads_choose_folder_first">Сначала выберите папку</string>
-    <string name="settings_about_app_name" translatable="false">Pingogram</string>
     <string name="settings_unified_push_summary">Приложение push-уведомлений пробуждает Pingogram при новых сообщениях без Google и с небольшим расходом батареи</string>
     <string name="settings_unified_push_needs_distributor">Требуется приложение-дистрибьютор UnifiedPush, например ntfy</string>
     <string name="settings_unified_push_get_ntfy">Установить ntfy из F-Droid</string>
