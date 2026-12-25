@@ -363,7 +363,6 @@
     <string name="make_sticker_new_set_about">Ваш стикер станет первым в наборе. Telegram сделает набор общедоступным по ссылке, и любой пользователь сможет добавить его.</string>
     <string name="make_sticker_set_title">Название</string>
     <string name="make_sticker_set_link">Ссылка</string>
-    <string name="make_sticker_link_prefix" translatable="false">t.me/addstickers/</string>
     <string name="make_sticker_link_checking">Проверка…</string>
     <string name="make_sticker_link_free">Доступно</string>
     <string name="make_sticker_link_taken">Эта ссылка уже занята другим набором</string>
