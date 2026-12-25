@@ -1708,7 +1708,6 @@
     <string name="settings_chat_header_compact_summary">Название чата сверху, действия в меню «Ещё»</string>
     <string name="settings_chat_header_detailed_summary">Увеличенная шапка с участниками группы и кнопками чата</string>
     <string name="settings_color_theme_chat_wallpaper_none">В обоях вашего чата пока нет цветов для выбора, поэтому отображается последний основной цвет.</string>
-    <string name="settings_color_theme_pingogram" translatable="false">Pingogram</string>
     <string name="settings_section_downloads">Загрузки</string>
     <string name="settings_downloads_page">Загрузки</string>
     <string name="settings_downloads_counts">%1$s · %2$s</string>
