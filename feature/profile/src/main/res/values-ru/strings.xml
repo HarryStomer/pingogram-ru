@@ -33,7 +33,6 @@
     <string name="profile_birthday_suggest_confirm">Предложить</string>
     <string name="profile_birthday_suggested">День рождения предложен пользователю %1$s</string>
     <string name="profile_note">Заметка</string>
-    <string name="profile_note_separator" translatable="false">·</string>
     <string name="profile_note_private">Видно только вам</string>
     <string name="profile_note_add">Добавить заметку</string>
     <string name="profile_note_edit">Изменить заметку</string>
