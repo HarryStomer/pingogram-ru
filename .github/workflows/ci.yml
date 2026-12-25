@@ -1,6 +1,7 @@
 name: CI
 
 on:
+  workflow_dispatch:
   pull_request:
   push:
     branches: [main]
@@ -220,7 +221,6 @@ jobs:
     needs: build
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    # About 2 minutes per 100 MB uploaded (0.85 MB/s from GitHub's runners, 2026-10-29).
     timeout-minutes: 40
     continue-on-error: true
     steps:
@@ -242,7 +242,6 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_DEBUG_CHANNEL_ID: ${{ secrets.TELEGRAM_DEBUG_CHANNEL_ID }}
-          # Not posted to: only compared, so nothing is posted when the debug secret names the releases channel.
           TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
           TELEGRAM_UPLOAD_API_ID: ${{ secrets.TELEGRAM_UPLOAD_API_ID }}
           TELEGRAM_UPLOAD_API_HASH: ${{ secrets.TELEGRAM_UPLOAD_API_HASH }}
@@ -256,8 +255,8 @@ jobs:
 
   # The APK size budget (docs/PERFORMANCE.md §1, §8): the foss APKs built as a release is (R8, resource shrinking),
   # signed with the debug key so no release credentials are needed; arm64-v8a at most 53 MB, universal 128 MB. First,
-  # the release lint the release workflow runs (lintVitalFossRelease): one pass over the app and every module it
-  # depends on, so it finds what the per-module lint of `check` cannot, such as a resource no module uses. Its own job,
+  # the release lint the release workflow runs (lintVitalFossRelease), one pass over the app and every module it
+  # depends on, so it finds what the per-module lint of check cannot, such as a resource no module uses. Its own job,
   # so the tests do not wait for R8; the build gate waits for it.
   apk-size:
     name: apk size
@@ -273,7 +272,6 @@ jobs:
           distribution: temurin
           java-version: ${{ env.JAVA_VERSION }}
 
-      # As in the check job: this job's own entry of the downloaded dependencies, saved by main.
       - name: Restore the Gradle dependencies
         id: gradle-deps
         uses: actions/cache/restore@v6
@@ -290,7 +288,6 @@ jobs:
         with:
           cache-disabled: true
 
-      # Placeholders: the size does not depend on the values, and secrets are unavailable to forks.
       - name: Write secrets.properties
         run: |
           printf 'TELEGRAM_API_ID=%s\nTELEGRAM_API_HASH=%s\n' 0 00000000000000000000000000000000 > secrets.properties
@@ -318,7 +315,6 @@ jobs:
             !~/.gradle/caches/modules-2/*.lock
             ~/.gradle/wrapper/dists
           key: ${{ steps.gradle-deps.outputs.cache-primary-key }}
-
       - name: Upload the size report
         if: always()
         uses: actions/upload-artifact@v7
