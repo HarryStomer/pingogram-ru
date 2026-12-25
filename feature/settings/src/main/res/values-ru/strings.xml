@@ -1766,7 +1766,6 @@
         <item quantity="one">%1$d уже есть в вашем списке</item><item quantity="few">%1$d уже есть в вашем списке</item><item quantity="many">%1$d уже есть в вашем списке</item><item quantity="other">%1$d уже есть в вашем списке</item>
     </plurals>
     <string name="settings_proxy_pasted_both">%1$s · %2$s</string>
-    <string name="settings_proxy_address" translatable="false">%1$s:%2$s</string>
     <string name="settings_proxy_auto_switch_summary">Если используемый прокси перестанет подключаться, автоматически выбрать самый быстрый из остальных прокси для всех аккаунтов</string>
     <string name="settings_privacy_screen_summary">Размывать текст сообщений и фотографии в чатах, пока вы не нажмёте на них. Удобно для чтения в общественных местах</string>
     <string name="settings_share_phone_number">Показывать мой номер телефона новым контактам</string>
