@@ -112,4 +112,5 @@
     <string name="auth_demo_text">Здесь показаны примеры чатов, сохранённые на этом телефоне. Аккаунт Telegram не требуется.</string>
     <string name="auth_demo_cancel">Отмена</string>
     <string name="auth_demo_open">Открыть</string>
+    <string name="auth_welcome_title" translatable="false">Pingogram</string>
 </resources>
