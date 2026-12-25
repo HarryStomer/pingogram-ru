@@ -237,4 +237,82 @@
     <string name="new_story_limit_live">Ваша история в прямом эфире ещё активна. Опубликовать новую можно после её завершения.</string>
     <string name="new_story_limit_other">Сейчас Telegram не разрешает вам публиковать истории.</string>
     <string name="new_story_checking">Проверка возможности публикации…</string>
+    <string name="story_albums_header">Альбомы · %1$d</string>
+    <string name="story_album_cover_description">%1$s, альбом историй</string>
+    <string name="story_album_open">Открыть альбом</string>
+    <string name="story_album_back">Назад</string>
+    <plurals name="story_album_subtitle">
+        <item quantity="one">%1$s · %2$d история</item><item quantity="few">%1$s · %2$d истории</item><item quantity="many">%1$s · %2$d историй</item><item quantity="other">%1$s · %2$d истории</item>
+    </plurals>
+    <string name="story_album_story_description">История от %1$s</string>
+    <string name="story_album_video_description">Видеоистория от %1$s</string>
+    <string name="story_album_play">Воспроизвести историю</string>
+    <string name="story_album_empty">Здесь пока нет историй</string>
+    <string name="story_album_empty_body">Истории, добавленные в этот альбом, будут отображаться здесь.</string>
+    <string name="story_album_error">Не удалось загрузить этот альбом</string>
+    <string name="story_album_try_again">Повторить</string>
+    <plurals name="story_album_cover_count">
+        <item quantity="one">%1$d история</item><item quantity="few">%1$d истории</item><item quantity="many">%1$d историй</item><item quantity="other">%1$d истории</item>
+    </plurals>
+    <plurals name="story_album_cover_description_count">
+        <item quantity="one">%1$s, альбом историй, %2$d история</item><item quantity="few">%1$s, альбом историй, %2$d истории</item><item quantity="many">%1$s, альбом историй, %2$d историй</item><item quantity="other">%1$s, альбом историй, %2$d истории</item>
+    </plurals>
+    <string name="story_album_more">Другие действия</string>
+    <string name="story_album_rename">Переименовать</string>
+    <string name="story_album_add_stories">Добавить истории</string>
+    <string name="story_album_remove_stories">Удалить истории</string>
+    <string name="story_album_delete">Удалить альбом</string>
+    <string name="story_album_delete_title">Удалить этот альбом?</string>
+    <string name="story_album_delete_body">Истории останутся в вашем профиле.</string>
+    <string name="story_album_delete_confirm">Удалить</string>
+    <string name="story_album_rename_title">Переименовать альбом</string>
+    <string name="story_album_name_label">Название альбома</string>
+    <string name="story_album_save">Сохранить</string>
+    <string name="story_album_cancel">Отмена</string>
+    <string name="story_album_picker_title">Выбрать истории</string>
+    <string name="story_album_picker_create_title">Новый альбом</string>
+    <string name="story_album_picker_add_title">Добавить истории</string>
+    <string name="story_album_picker_remove_title">Удалить истории</string>
+    <plurals name="story_album_picked">
+        <item quantity="one">Выбрана %1$d история</item><item quantity="few">Выбрано %1$d истории</item><item quantity="many">Выбрано %1$d историй</item><item quantity="other">Выбрано %1$d истории</item>
+    </plurals>
+    <string name="story_album_picker_close">Закрыть</string>
+    <string name="story_album_picker_create">Создать альбом</string>
+    <string name="story_album_picker_add">Добавить в альбом</string>
+    <string name="story_album_picker_remove">Удалить из альбома</string>
+    <string name="story_album_picker_none">Нет историй для выбора</string>
+    <string name="story_album_picker_none_body">Здесь отображаются истории, которые вы сохранили в профиле.</string>
+    <string name="story_album_picker_error">Не удалось загрузить ваши истории</string>
+    <string name="profile_stories_loading">Загрузка историй</string>
+    <string name="story_album_new">Новый альбом</string>
+    <string name="story_album_new_title">Новый альбом</string>
+    <string name="story_album_new_next">Далее</string>
+    <string name="profile_stories_empty">Пока нет историй</string>
+    <string name="profile_stories_empty_body">Здесь отображаются истории, сохранённые в этом профиле.</string>
+    <string name="profile_stories_error">Не удалось загрузить истории</string>
+    <string name="profile_music_header">Музыка профиля</string>
+    <string name="profile_music_open_playlist">Открыть плейлист</string>
+    <string name="profile_music_play">Воспроизвести</string>
+    <string name="profile_music_pause">Пауза</string>
+    <string name="profile_music_next">Следующая песня</string>
+    <string name="profile_music_position">Позиция воспроизведения</string>
+    <string name="profile_music_place">%1$d из %2$d</string>
+    <string name="profile_music_by_place">%1$s · %2$d из %3$d</string>
+    <string name="profile_music_cannot_play">Не удалось воспроизвести эту песню</string>
+    <string name="profile_music_empty_body">Добавьте песни, которые смогут слушать все посетители вашего профиля.</string>
+    <string name="profile_music_add">Добавить музыку</string>
+    <plurals name="profile_music_count">
+        <item quantity="one">%d песня</item><item quantity="few">%d песни</item><item quantity="many">%d песен</item><item quantity="other">%d песни</item>
+    </plurals>
+    <plurals name="profile_music_own_count">
+        <item quantity="one">%d песня · доступна всем посетителям профиля</item><item quantity="few">%d песни · доступны всем посетителям профиля</item><item quantity="many">%d песен · доступны всем посетителям профиля</item><item quantity="other">%d песни · доступны всем посетителям профиля</item>
+    </plurals>
+    <string name="profile_music_options">Действия для %1$s</string>
+    <string name="profile_music_move_up">Переместить вверх</string>
+    <string name="profile_music_move_down">Переместить вниз</string>
+    <string name="profile_music_remove">Удалить</string>
+    <string name="profile_music_playing">Воспроизводится</string>
+    <string name="profile_music_track_line">%1$s · %2$s</string>
+    <string name="profile_music_play_song">Воспроизвести %1$s</string>
+    <string name="profile_music_no_picker">На этом телефоне нет приложения для выбора песни</string>
 </resources>
