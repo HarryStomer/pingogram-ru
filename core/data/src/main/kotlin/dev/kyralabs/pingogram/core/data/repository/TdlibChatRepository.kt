@@ -254,6 +254,10 @@ class TdlibChatRepository
             return client.request(TdApi.CloseChat(chatId)).map {}
         }
 
+        /** `openMessageContent`: marks voice notes as listened and sends the content-read receipt. */
+        override suspend fun openMessageContent(chatId: Long, messageId: Long): Outcome<Unit> =
+            client.request(TdApi.OpenMessageContent(chatId, messageId)).map {}
+
         /**
          * `viewMessages` from the chat's history without `force_read`: TDLib reads them because the chat is open,
          * as the official apps do while the conversation shows; from a forum topic's or a message thread's history in
