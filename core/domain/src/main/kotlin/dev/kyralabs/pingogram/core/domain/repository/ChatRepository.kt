@@ -169,6 +169,12 @@ interface ChatRepository {
     suspend fun closeChat(chatId: Long): Outcome<Unit>
 
     /**
+     * Tells TDLib that the content of message [messageId] in chat [chatId] was opened, e.g. a voice note was listened
+     * to. TDLib updates the message's listened state and sends the read receipt for its content.
+     */
+    suspend fun openMessageContent(chatId: Long, messageId: Long): Outcome<Unit>
+
+    /**
      * Tells TDLib that messages [messageIds] of chat [chatId] are on screen in its conversation, which must be open
      * ([openChat]): TDLib marks incoming ones read, counts views in channels, and updates the chat's unread counts.
      * Report each message once per time the conversation shows it, a batch at a time (`docs/PERFORMANCE.md` §3). In a
