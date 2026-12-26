@@ -331,6 +331,13 @@ class ChatPlayback internal constructor(
                 player.play(file.path, media.kind, (session.progress.floatValue * media.durationMillis).toLong())
                 session.startTicker(scope, player)
                 publish()
+                if (!message.isOutgoing && message.content is MessageContent.VoiceNote) {
+                    scope.launch {
+                        account.openContent(message.chatId, message.id).onFailure { error ->
+                            log.warn("Opening voice message content failed: ${error::class.simpleName}")
+                        }
+                    }
+                }
             }
     }
 

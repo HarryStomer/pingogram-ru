@@ -1,5 +1,6 @@
 package dev.kyralabs.pingogram.feature.chat.ui.player
 
+import dev.kyralabs.pingogram.core.common.result.Outcome
 import dev.kyralabs.pingogram.core.common.result.getOrNull
 import dev.kyralabs.pingogram.core.domain.model.AuthStep
 import dev.kyralabs.pingogram.core.domain.model.DeviceAccount
@@ -32,6 +33,7 @@ internal class PlaybackAccount(
     val files: () -> FileRepository,
     val media: () -> SharedMediaRepository,
     val origin: suspend (Message) -> MessageOrigin,
+    val openContent: suspend (chatId: Long, messageId: Long) -> Outcome<Unit>,
     val ends: () -> Flow<Unit>,
 )
 

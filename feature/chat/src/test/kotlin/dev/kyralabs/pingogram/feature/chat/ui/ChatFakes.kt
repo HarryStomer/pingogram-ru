@@ -106,6 +106,9 @@ class FakeChatRepository : ChatRepository {
     /** The topic of every [viewMessages] call, in order. */
     val viewedIn = mutableListOf<MessageTopic?>()
 
+    /** Every voice-note content opened for listening, in order. */
+    val openedContents = mutableListOf<Pair<Long, Long>>()
+
     var onViewMessages: suspend (List<Long>) -> Outcome<Unit> = { Outcome.Success(Unit) }
 
     /** Every [getChat] call. */
@@ -147,6 +150,11 @@ class FakeChatRepository : ChatRepository {
 
     override suspend fun closeChat(chatId: Long): Outcome<Unit> {
         openCalls += "close:$chatId"
+        return Outcome.Success(Unit)
+    }
+
+    override suspend fun openMessageContent(chatId: Long, messageId: Long): Outcome<Unit> {
+        openedContents += chatId to messageId
         return Outcome.Success(Unit)
     }
 
@@ -1097,6 +1105,9 @@ internal class FakePlaybackAccount(
 ) {
     private val ends = MutableSharedFlow<Unit>(extraBufferCapacity = 1)
 
+    /** The content opened for listening, in order. */
+    val openedContents = mutableListOf<Pair<Long, Long>>()
+
     /** Where each message comes from: account 0, sent by `User <sender>` in `Chat <chat>`. */
     val account =
         PlaybackAccount(
@@ -1105,6 +1116,10 @@ internal class FakePlaybackAccount(
             origin = { message ->
                 val sender = (message.sender as? MessageSender.User)?.userId
                 MessageOrigin(0, sender?.let { UiText.Plain("User $it") }, "Chat ${message.chatId}")
+            },
+            openContent = { chatId, messageId ->
+                openedContents += chatId to messageId
+                Outcome.Success(Unit)
             },
             ends = { ends },
         )

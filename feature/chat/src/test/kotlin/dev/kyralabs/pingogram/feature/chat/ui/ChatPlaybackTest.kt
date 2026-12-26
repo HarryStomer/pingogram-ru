@@ -83,6 +83,16 @@ class ChatPlaybackTest : ChatViewModelHarness() {
         }
 
     @Test
+    fun `playing a voice note tells TDLib that its content was opened`() =
+        runViewModelTest {
+            val viewModel = chatWithAudio()
+
+            send(viewModel, play(1))
+
+            assertEquals(listOf(ChatFixtures.PRIVATE_CHAT to 1L), playbackAccount.openedContents)
+        }
+
+    @Test
     fun `a song plays as music`() =
         runViewModelTest {
             val viewModel = chatWithAudio()
