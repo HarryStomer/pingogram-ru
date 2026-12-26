@@ -6,6 +6,7 @@ import dagger.Provides
 import dagger.hilt.InstallIn
 import dagger.hilt.components.SingletonComponent
 import dev.kyralabs.pingogram.core.domain.repository.AuthRepository
+import dev.kyralabs.pingogram.core.domain.repository.ChatRepository
 import dev.kyralabs.pingogram.core.domain.repository.DeviceAccountsRepository
 import dev.kyralabs.pingogram.core.domain.repository.FileRepository
 import dev.kyralabs.pingogram.core.domain.repository.PlaybackSettingsRepository
@@ -41,6 +42,7 @@ internal interface PlayerModule {
             files: Provider<FileRepository>,
             media: Provider<SharedMediaRepository>,
             origins: MessageOrigins,
+            chats: Provider<ChatRepository>,
             auth: Provider<AuthRepository>,
             accounts: DeviceAccountsRepository,
         ): PlaybackAccount =
@@ -48,6 +50,7 @@ internal interface PlayerModule {
                 files = files::get,
                 media = media::get,
                 origin = origins::of,
+                openContent = { chatId, messageId -> chats.get().openMessageContent(chatId, messageId) },
                 ends = { accountEnds(auth.get().authStep, accounts.accounts) },
             )
 
